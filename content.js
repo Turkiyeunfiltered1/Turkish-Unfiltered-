@@ -78,7 +78,16 @@ const stories = [
     ],
     "interviewVideos": [],
     "documentary": [],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Title: Original reporting, interviews and field research by Adele Bazzi — UNFILTERED",
+        "url": "https://turkiyeunfiltered1.github.io/Turkish-Unfiltered-/?utm_source=chatgpt.com"
+      },
+      {
+        "title": "Title: USHAŞ — International Health Services Inc. | Türkiye Health Tourism Statistics",
+        "url": "https://www.ushas.com.tr/?utm_source=chatgpt.com"
+      }
+    ],
     "about": {
       "name": "Adele Bazzi",
       "role": "Founder · Student Journalist",
