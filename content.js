@@ -32,7 +32,50 @@ const stories = [
     ],
     "voices": [],
     "gallery": [],
-    "data": [],
+    "data": [
+      {
+        "title": "Türkiye’s Health Tourism Industry in Numbers",
+        "unit": "Billion USD",
+        "source": "USHAŞ – International Health Services Inc. & Turkish Statistical Institute (TÜİK)",
+        "url": "https://www.ushas.com.tr/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2015",
+            "value": 0.746
+          },
+          {
+            "label": "2019",
+            "value": 1.459
+          },
+          {
+            "label": "2020",
+            "value": 1.371
+          },
+          {
+            "label": "2023",
+            "value": 3.006
+          },
+          {
+            "label": "2024",
+            "value": 3.023
+          }
+        ]
+      },
+      {
+        "kind": "infographic",
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/a7ed6c1a-0de8-44b9-a3a7-d409c2665369.png",
+        "caption": "Türkiye’s Health Tourism Industry in Numbers",
+        "credit": "UNFILTERED | USHAŞ & TÜİK statistics.",
+        "alt": "Türkiye’s Health Tourism Industry in Numbers"
+      },
+      {
+        "kind": "infographic",
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/6fa59efd-54f2-4eb7-ae7d-1d7d6f133054.png",
+        "caption": "Türkiye’s Health Tourism Industry in Numbers",
+        "credit": "UNFILTERED | USHAŞ & TÜİK statistics.",
+        "alt": "Türkiye’s Health Tourism Industry in Numbers"
+      }
+    ],
     "interviewVideos": [],
     "documentary": [],
     "sources": [],
