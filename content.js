@@ -5,7 +5,7 @@ const stories = [
     "status": "Draft",
     "title": "Behind the perfect smile.",
     "summary": "Investigating the economics, quality and aftercare of dental tourism in Türkiye.",
-    "image": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=1200&auto=format&fit=crop",
+    "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/501d3c11-bb34-4ec2-9e33-88377c66011b.jpg",
     "alt": "Dental treatment equipment",
     "credit": "Illustrative placeholder — replace with original reporting photograph.",
     "byline": "UNFILTERED editorial project",
