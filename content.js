@@ -162,22 +162,22 @@ const stories = [
     "interviewVideos": [
       {
         "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b607cc63-8943-48ed-82a2-7d7b94c93691.mp4",
-        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "caption": "An exclusive interview with a dental clinic manager exploring Türkiye’s dental tourism industry, economic impact, treatment quality and the challenges of international patient care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       },
       {
         "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/patient-interview.mp4%20(2).mp4",
-        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "caption": "An international patient shares their personal experience with dental treatment in Türkiye, discussing affordability, trust, treatment expectations and quality of care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       },
       {
         "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/patient-interview.mp4.mp4",
-        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "caption": "An international patient shares their personal experience with dental treatment in Türkiye, discussing affordability, trust, treatment expectations and quality of care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       },
       {
         "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/-%20dental-documentary.mp4.mp4",
-        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "caption": "An international patient shares their personal experience with dental treatment in Türkiye, discussing affordability, trust, treatment expectations and quality of care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       }
     ],
