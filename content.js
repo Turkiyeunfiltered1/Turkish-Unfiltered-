@@ -76,7 +76,28 @@ const stories = [
         "alt": "Türkiye’s Health Tourism Industry in Numbers"
       }
     ],
-    "interviewVideos": [],
+    "interviewVideos": [
+      {
+        "src": "",
+        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "",
+        "caption": "An international patient shares their personal dental tourism experience in Türkiye, offering a patient’s perspective on travelling abroad for dental treatment.",
+        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "An international patient shares their personal dental tourism experience in Türkiye, offering a patient’s perspective on travelling abroad for dental treatment.",
+        "caption": "",
+        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "",
+        "caption": "An international patient reveals her new smile following dental treatment in Türkiye, showcasing the final aesthetic results.",
+        "credit": "Filmed by The Clinic | UNFILTERED."
+      }
+    ],
     "documentary": [],
     "sources": [
       {
