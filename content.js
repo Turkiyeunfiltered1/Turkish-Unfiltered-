@@ -81,15 +81,24 @@ const stories = [
         "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b607cc63-8943-48ed-82a2-7d7b94c93691.mp4",
         "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
-      }
-    ],
-    "documentary": [
+      },
       {
-        "src": "",
-        "caption": "",
-        "credit": ""
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/patient-interview.mp4%20(2).mp4",
+        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/patient-interview.mp4.mp4",
+        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/-%20dental-documentary.mp4.mp4",
+        "caption": "An exclusive interview exploring Türkiye’s dental tourism industry, treatment quality, economic impact and international patient care.",
+        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       }
     ],
+    "documentary": [],
     "sources": [
       {
         "title": "Title: Original reporting, interviews and field research by Adele Bazzi — UNFILTERED",
