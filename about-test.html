@@ -1,8 +1,8 @@
-
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About — UNFILTERED.</title>
 <style>
@@ -29,6 +29,10 @@ header,main,footer{padding:16px}
 .profile{grid-template-columns:1fr;gap:20px}
 nav{gap:14px}
 }
+html,body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none}
+@media print{body{display:none!important}}
+.copyright-protection{font:11px Arial,sans-serif;color:#777;line-height:1.7;margin-top:20px;padding:15px;border-top:1px solid #ddd}
 </style>
 </head>
 <body>
@@ -44,17 +48,15 @@ nav{gap:14px}
 <a href="about-test.html"><strong>About</strong></a>
 </nav>
 </header>
-
 <main>
 <div class="eyebrow">Behind the publication</div>
 <h2>About UNFILTERED.</h2>
 <p id="purpose"></p>
-
 <div class="section">
 <div class="eyebrow">Meet the journalist</div>
 <div class="profile">
 <div>
-<img class="portrait" id="portrait" alt="Founder and student journalist" hidden>
+<img class="portrait" id="portrait" alt="Founder and student journalist" hidden draggable="false">
 </div>
 <div>
 <h3 id="name"></h3>
@@ -63,20 +65,18 @@ nav{gap:14px}
 </div>
 </div>
 </div>
-
 <div class="section">
 <div class="eyebrow">Our values</div>
 <h3>Editorial principles.</h3>
 <p id="principles"></p>
 </div>
 </main>
-
 <footer>
 <h3>UNFILTERED.</h3>
 <p>Independent student journalism · Graduation project</p>
 <small>Investigations / Interviews / Data / Documentaries</small>
+<div class="copyright-protection">© 2026 UNFILTERED — Adele Bazzi. All rights reserved. Unauthorized reproduction or distribution is prohibited.</div>
 </footer>
-
 <script src="content.js"></script>
 <script>
 const a = stories[0].about || {};
@@ -107,6 +107,13 @@ img.src = a.portrait;
 img.hidden = false;
 }
 </script>
+<script>
+for (const event of ['contextmenu','copy','cut','dragstart']) {
+ document.addEventListener(event, e => e.preventDefault());
+}
+document.addEventListener('keydown', e => {
+ if ((e.ctrlKey || e.metaKey) && ['c','x','s','p','a'].includes(e.key.toLowerCase())) e.preventDefault();
+});
+</script>
 </body>
 </html>
-
