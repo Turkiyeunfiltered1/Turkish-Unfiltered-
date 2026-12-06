@@ -138,5 +138,11 @@ new MutationObserver(enhance).observe(app,{childList:true,subtree:true});enhance
 #app > .story > h2 + p{font-size:17px;line-height:1.65}
 @media(max-width:700px){#app > .lead h2{font-size:28px}#app > .lead h3{font-size:24px}#app > .story > h2{font-size:32px}}
 </style>
+<style>
+/* UNFILTERED 6.2.1 — explicit compact homepage typography */
+#app > .lead > article > a > h2 {font-size:34px !important;line-height:1.18 !important;letter-spacing:-.025em;margin:10px 0 8px !important;}
+#app > .lead > .side > article > a > h3 {font-size:25px !important;line-height:1.2 !important;margin:9px 0 8px !important;}
+@media(max-width:700px){#app > .lead > article > a > h2{font-size:28px !important;}#app > .lead > .side > article > a > h3{font-size:23px !important;}}
+</style>
 </body>
 </html>
