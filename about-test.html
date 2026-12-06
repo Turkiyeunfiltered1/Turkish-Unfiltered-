@@ -1,119 +1,142 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About — UNFILTERED.</title>
+<!doctype html><html lang="en"><head> <meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UNFILTERED — Independent Journalism</title><style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#171717;font:17px Georgia,serif}header,main,footer{max-width:1250px;margin:auto;padding:20px 28px}header{text-align:center}.eyebrow,nav,small,button,.tag{font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}h1{font-size:clamp(48px,10vw,116px);letter-spacing:-.065em;margin:12px 0;line-height:1}nav{border-top:2px solid;border-bottom:1px solid;padding:16px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}.lead{display:grid;grid-template-columns:2fr 1fr;gap:30px;border-bottom:1px solid;padding-bottom:28px}.side{border-left:1px solid #aaa;padding-left:25px}img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#eee}h2{font-size:clamp(32px,5vw,58px);line-height:1.05;margin:12px 0}h3{font-size:29px;line-height:1.1;margin:10px 0}p{line-height:1.65}button{background:#171717;color:white;border:0;padding:12px 16px;cursor:pointer}article{scroll-margin-top:20px}.side article+article{border-top:1px solid #aaa;margin-top:24px;padding-top:24px}.story{max-width:780px;margin:30px auto}.tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid;padding-bottom:12px}.tabs button{background:white;color:black;border:1px solid}.tabs button.active{background:black;color:white}footer{border-top:2px solid;text-align:center} .note{color:#666;font:12px Arial,sans-serif} @media(max-width:700px){header,main,footer{padding:16px}.lead{grid-template-columns:1fr}.side{border-left:0;padding-left:0;border-top:1px solid;padding-top:20px}nav{gap:14px}}figure{margin:24px 0}figcaption{font:13px Arial,sans-serif;color:#555;margin-top:8px}video,iframe{width:100%;aspect-ratio:16/9;border:0} .entry{border-bottom:1px solid #ddd;padding:16px 0}.bar{background:#222;height:18px}.bartrack{background:#eee;margin:8px 0 20px}.tabs button:focus-visible{outline:3px solid #888}.statistics-image img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:white}</style></head><body><header><div class="eyebrow">Independent digital journalism · Türkiye</div><h1><a href="#home">UNFILTERED.</a></h1><p>Stay curious. Think deeper.</p><nav><a href="#home">Home</a><a href="#dental">Healthcare</a><a href="#salary">Economy</a><a href="#boycott">Society</a><a href="about-test.html">About</a></nav></header><main id="app"></main><footer id="about"><h3>UNFILTERED.</h3><p>Independent student journalism · Graduation project</p><small>Investigations / Interviews / Data / Documentaries</small></footer><script src="content.js"></script><script>const app=document.querySelector('#app');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function photo(s){return `<img src="${esc(s.image)}" alt="${esc(s.alt)}" onerror="this.style.display='none'"><div class="note">${esc(s.credit)}</div>`}function card(s,main){return `<article><div class="tag">${esc(s.category)} / ${esc(s.status)}</div><a href="#${s.id}">${photo(s)}<${main?'h2':'h3'}>${esc(s.title)}</${main?'h2':'h3'}></a><p>${esc(s.summary)}</p><a href="#${s.id}"><small>Explore investigation →</small></a></article>`}function uf61Inline(text){return esc(text).replace(/\*\*([^*\n]+)\*\*/g,'<strong>$1</strong>').replace(/__([^_\n]+)__/g,'<strong>$1</strong>').replace(/\*([^*\n]+)\*/g,'<em>$1</em>').replace(/`([^`\n]+)`/g,'<code>$1</code>');}
+function uf61Article(items){
+ const lines=items.flatMap(x=>String(typeof x==='string'?x:x?.text??'').replace(/\r\n?/g,'\n').split('\n').concat(''));
+ let out='',list='',paragraph=[],first=true;
+ function flush(){if(paragraph.length){out+='<p'+(first?' class="uf61-opening"':'')+'>'+uf61Inline(paragraph.join(' '))+'</p>';first=false;paragraph=[];}}
+ function closeList(){if(list){out+='</'+list+'>';list='';}}
+ for(let i=0;i<lines.length;i++){const t=lines[i].trim();if(!t){flush();closeList();continue;}
+ const heading=t.match(/^(#{1,6})\s+(.+)$/);const bullet=t.match(/^([-+*]|\d+[.)])\s+(.+)$/);
+ if(heading){flush();closeList();const tag=heading[1].length===1?'h2':'h3';out+='<'+tag+'>'+uf61Inline(heading[2])+'</'+tag+'>';continue;}
+ if(bullet){flush();const kind=/^\d/.test(bullet[1])?'ol':'ul';if(list!==kind){closeList();list=kind;out+='<'+list+'>';}out+='<li>'+uf61Inline(bullet[2])+'</li>';continue;}
+ closeList();if(/^>\s?/.test(t)){flush();out+='<blockquote>'+uf61Inline(t.replace(/^>\s?/,''))+'</blockquote>';continue;}
+ if(/^([-*_])\1{2,}$/.test(t)){flush();out+='<hr>';continue;}
+ // Existing Studio articles often store plain standalone subheadings without Markdown.
+ if(!first&&!paragraph.length&&t.length<=85&&t.split(/\s+/).length<=12&&(!/[.!;:,]$/.test(t))&&(!/^[*`]/.test(t))&&(!lines[i+1]||!lines[i+1].trim())){out+='<h3>'+uf61Inline(t)+'</h3>';continue;}
+ paragraph.push(t);
+ }flush();closeList();return out?'<div class="uf61-prose">'+out+'</div>':'';
+}
+function render(){let s=stories.find(x=>'#'+x.id===location.hash);if(!s){app.innerHTML=`<div class="eyebrow" style="margin-bottom:20px">The investigations</div><div class="lead">${card(stories[0],true)}<div class="side">${stories.slice(1).map(x=>card(x,false)).join('')}</div></div>`;return}app.innerHTML=`<article class="story"><a href="#home">← All investigations</a><p class="tag">${esc(s.category)} / ${esc(s.status)}</p><h2>${esc(s.title)}</h2><p>${esc(s.summary)}</p>${photo(s)}<p class="note">${esc(s.byline)}</p><div class="tabs">${['Article','Video interviews','Written interviews','Photos','Statistics','Documentary','Sources'].map((t,i)=>`<button data-tab="${i}">${t}</button>`).join('')}</div><section id="panel"></section></article>`;const keys=['article','interviewVideos','voices','gallery','data','documentary','sources'];function safe(u){try{let v=new URL(u,location.href);return ['http:','https:'].includes(v.protocol)?esc(v.href):''}catch{return ''}}function media(m,video){let u=safe(m.src);if(!u)return '';return `<figure>${video?`<video controls preload="metadata" src="${u}"></video>`:`<img loading="lazy" src="${u}" alt="${esc(m.alt||m.caption)}">`}<figcaption>${esc(m.caption)} ${esc(m.credit)}</figcaption></figure>`}function entry(x,i){if(typeof x==='string')return `<p>${esc(x)}</p>`;if(i===1||i===5)return media(x,true);if(i===3)return media(x,false);if(i===2)return `<div class="entry"><h3>${esc(x.person)}</h3>${(x.questions||[]).map(q=>`<p><strong>${esc(q.question)}</strong></p><p>${esc(q.answer)}</p>`).join('')}</div>`;if(i===4){if(x.kind==='infographic')return x.src?`<div class="entry statistics-image">${media(x,false)}</div>`:'';let values=x.values||[],max=Math.max(1,...values.map(v=>Number(v.value)||0));return `<div class="entry"><h3>${esc(x.title)}</h3>${values.map(v=>`<div>${esc(v.label)} — ${esc(v.value)} ${esc(x.unit)}</div><div class="bartrack"><div class="bar" style="width:${Math.max(0,Math.min(100,Number(v.value)/max*100))}%"></div></div>`).join('')}<p class="note">${esc(x.source)} ${x.url?`<a href="${safe(x.url)}" target="_blank" rel="noopener">Source ↗</a>`:''}</p></div>`}if(i===6)return `<p><a href="${safe(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a></p>`;return `<p>${esc(x.text)}</p>`}function tab(i){document.querySelectorAll('[data-tab]').forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',String(i===j))});document.querySelector('#panel').dataset.mediaGrid=[1,3,5].includes(i)?'true':'false';document.querySelector('#panel').innerHTML=`<h3>${esc(['The investigation','Video interviews','Written interviews','Photo gallery','Statistics and data','Documentary footage','Sources and references'][i])}</h3>`+((i===0?uf61Article(s.article||[]):(s[keys[i]]||[]).map(x=>entry(x,i)).join(''))||'<p>Original reporting will be added here.</p>')}document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(Number(b.dataset.tab)));tab(0)}window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});render();</script> <style> html, body {   -webkit-user-select: none;   -moz-user-select: none;   user-select: none;   -webkit-touch-callout: none; }  img, video {   -webkit-user-drag: none;   -webkit-touch-callout: none;   user-select: none; }  input, textarea {   user-select: text;   -webkit-user-select: text; }  @media print {   body {     display: none !important;   } }  .copyright-protection {   font: 11px Arial, sans-serif;   color: #777;   line-height: 1.7;   margin-top: 20px;   padding: 15px;   border-top: 1px solid #ddd; } </style>  <script> document.addEventListener('contextmenu', e => {   e.preventDefault(); });  document.addEventListener('copy', e => {   e.preventDefault(); });  document.addEventListener('cut', e => {   e.preventDefault(); });  document.addEventListener('dragstart', e => {   e.preventDefault(); });  document.addEventListener('keydown', e => {   const key = e.key.toLowerCase();   if ((e.ctrlKey || e.metaKey) &&       ['c', 'x', 's', 'p', 'a'].includes(key)) {     e.preventDefault();   } });  function protectMedia() {   document.querySelectorAll('img').forEach(img => {     img.draggable = false;   });    document.querySelectorAll('video').forEach(video => {     video.setAttribute('controlsList', 'nodownload');   }); }  const observer = new MutationObserver(protectMedia);  observer.observe(document.getElementById('app'), {   childList: true,   subtree: true });  protectMedia();  const copyright = document.createElement('div'); copyright.className = 'copyright-protection'; copyright.textContent =   '© 2026 UNFILTERED — Adele Bazzi. All rights reserved. Unauthorized reproduction or distribution is prohibited.';  document.querySelector('footer').appendChild(copyright); </script>   <style> /* UNFILTERED 2.0 */  body {   transition: background-color .25s, color .25s; }  body.dark-mode {   background: #101010;   color: #eeeeee; }  .dark-mode .note, .dark-mode figcaption, .dark-mode .copyright-protection {   color: #b5b5b5; }  .dark-mode .tabs button {   background: #191919;   color: #eeeeee; }  .dark-mode .tabs button.active {   background: #eeeeee;   color: #111111; }  .dark-mode .entry, .dark-mode .side, .dark-mode .copyright-protection {   border-color: #444444; }  .dark-mode .bartrack {   background: #333333; }  .dark-mode .bar {   background: #eeeeee; }  .theme-switch {   display: flex;   justify-content: flex-end;   margin-bottom: 12px; }  #theme-toggle {   border: 1px solid currentColor;   background: transparent;   color: inherit;   border-radius: 30px;   padding: 9px 15px; }  .news-ticker {   display: flex;   align-items: center;   background: #111111;   color: white;   overflow: hidden;   margin-top: 15px;   font: 12px Arial, sans-serif; }  .ticker-label {   background: #b51e25;   color: white;   padding: 15px;   font-weight: bold;   letter-spacing: 1px;   flex-shrink: 0; }  .ticker-window {   overflow: hidden;   flex: 1; }  .ticker-track {   display: flex;   width: max-content;   animation: ticker-scroll 35s linear infinite; }  .ticker-group {   display: flex;   align-items: center;   flex-shrink: 0; }  .ticker-group a {   padding: 12px 28px;   white-space: nowrap; }  .news-ticker:hover .ticker-track, .news-ticker:focus-within .ticker-track, .news-ticker.paused .ticker-track {   animation-play-state: paused; }  .ticker-pause {   background: transparent;   color: white;   padding: 10px; }  @keyframes ticker-scroll {   from { transform: translateX(0); }   to { transform: translateX(-50%); } }  .interactive-bar {   display: block;   width: 100%;   padding: 0;   background: transparent;   color: inherit;   text-align: left;   text-transform: none;   letter-spacing: normal;   border: 0; }  .interactive-bar .bar {   border-radius: 3px;   transition: opacity .2s; }  .interactive-bar:hover .bar, .interactive-bar:focus-visible .bar {   opacity: .65; }  .stat-detail {   padding: 12px;   border: 1px solid currentColor;   margin: 10px 0;   font: 13px Arial, sans-serif; }  @media (prefers-reduced-motion: reduce) {   .ticker-track {     animation: none;   }    .ticker-window {     overflow-x: auto;   }    body {     transition: none;   } }  @media(max-width:700px) {   .ticker-label {     padding: 12px 8px;     font-size: 10px;   }    .ticker-group a {     padding: 10px 18px;   } } </style>  <script> (function () {    /* DARK MODE */    const themeBox = document.createElement('div');   themeBox.className = 'theme-switch';    const themeButton = document.createElement('button');   themeButton.id = 'theme-toggle';    themeBox.appendChild(themeButton);   document.querySelector('header').prepend(themeBox);    function setTheme(dark) {     document.body.classList.toggle('dark-mode', dark);     themeButton.textContent =       dark ? '☀' : '☾';
+    themeButton.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    themeButton.title = dark ? 'Light mode' : 'Dark mode';     themeButton.setAttribute('aria-pressed', String(dark));      try {       localStorage.setItem(         'unfiltered-theme',         dark ? 'dark' : 'light'       );     } catch (e) {}   }    let savedTheme = 'light';    try {     savedTheme =       localStorage.getItem('unfiltered-theme') || 'light';   } catch (e) {}    setTheme(savedTheme === 'dark');    themeButton.addEventListener('click', function () {     setTheme(       !document.body.classList.contains('dark-mode')     );   });     /* LIVE HEADLINE TICKER */    const ticker = document.createElement('div');   ticker.className = 'news-ticker';    const label = document.createElement('span');   label.className = 'ticker-label';   label.textContent = 'LATEST';    const tickerWindow = document.createElement('div');   tickerWindow.className = 'ticker-window';    const track = document.createElement('div');   track.className = 'ticker-track';    const group = document.createElement('div');   group.className = 'ticker-group';    stories.forEach(function (story) {     if (!story.title) return;      const status = String(story.status || '');      if (/draft|coming soon|unpublished/i.test(status)) {       return;     }      const link = document.createElement('a');     link.href = '#' + story.id;     link.textContent = story.title + '  •';     group.appendChild(link);   });    if (!group.children.length) {     const link = document.createElement('a');     link.href = '#home';     link.textContent = 'Explore our investigations  •';     group.appendChild(link);   }    const duplicate = group.cloneNode(true);   duplicate.setAttribute('aria-hidden', 'true');    duplicate.querySelectorAll('a').forEach(function (a) {     a.tabIndex = -1;   });    track.appendChild(group);   track.appendChild(duplicate);   tickerWindow.appendChild(track);    const pause = document.createElement('button');   pause.className = 'ticker-pause';   pause.textContent = 'Ⅱ';   pause.setAttribute('aria-label', 'Pause headlines');    pause.addEventListener('click', function () {     const paused = ticker.classList.toggle('paused');     pause.textContent = paused ? '▶' : 'Ⅱ';     pause.setAttribute(       'aria-label',       paused ? 'Resume headlines' : 'Pause headlines'     );   });    ticker.appendChild(label);   ticker.appendChild(tickerWindow);   ticker.appendChild(pause);    document.querySelector('header').appendChild(ticker);     /* INTERACTIVE STATISTICS */    function upgradeStatistics() {     document.querySelectorAll('#panel .bartrack')       .forEach(function (track) {          if (track.dataset.interactive) return;          const label = track.previousElementSibling;         if (!label) return;          track.dataset.interactive = 'true';          const value = label.textContent.trim();          const button = document.createElement('button');         button.className = 'interactive-bar';         button.setAttribute('aria-label', value);         button.setAttribute('aria-expanded', 'false');          track.parentNode.insertBefore(button, track);         button.appendChild(track);          const detail = document.createElement('div');         detail.className = 'stat-detail';         detail.textContent = value;         detail.hidden = true;          button.after(detail);          button.addEventListener('click', function () {           detail.hidden = !detail.hidden;           button.setAttribute(             'aria-expanded',             String(!detail.hidden)           );         });        });   }    const statisticsObserver =     new MutationObserver(upgradeStatistics);    statisticsObserver.observe(     document.getElementById('app'),     { childList: true, subtree: true }   );    upgradeStatistics();  })(); </script>   <style> .uf-clock {   font: 11px Arial, sans-serif;   letter-spacing: 1px;   text-transform: uppercase;   border-bottom: 1px solid #8885;   padding: 10px 0;   margin-bottom: 15px; }  .uf-search {   margin: 15px 0; }  .uf-search input {   width: 100%;   padding: 13px;   border: 1px solid #888;   background: transparent;   color: inherit;   font: 14px Arial, sans-serif;   border-radius: 5px; }  .uf-results {   text-align: left;   font: 14px Arial, sans-serif; }  .uf-results a {   display: block;   padding: 12px;   border-bottom: 1px solid #8885; }  .uf-audio {   border: 1px solid #8885;   border-radius: 8px;   padding: 15px;   margin: 20px 0;   font: 14px Arial, sans-serif; }  .uf-audio button {   margin: 8px 5px 0 0;   border-radius: 5px;   border: 1px solid currentColor; }  .dark-mode .uf-audio button {   background: #eee;   color: #111; }  .uf-appear {   animation: ufFade .45s ease-out; }  @keyframes ufFade {   from {     opacity: 0;     transform: translateY(8px);   }   to {     opacity: 1;     transform: translateY(0);   } }  @media(prefers-reduced-motion: reduce) {   .uf-appear {     animation: none;   } } </style>  <script> (function () {    const header = document.querySelector('header');   const app = document.getElementById('app');    /* LIVE ISTANBUL CLOCK */    const clock = document.createElement('div');   clock.className = 'uf-clock';   header.prepend(clock);    function updateClock() {     const now = new Date();      const date = new Intl.DateTimeFormat('en-GB', {       timeZone: 'Europe/Istanbul',       weekday: 'long',       day: 'numeric',       month: 'long',       year: 'numeric'     }).format(now);      const time = new Intl.DateTimeFormat('en-GB', {       timeZone: 'Europe/Istanbul',       hour: '2-digit',       minute: '2-digit',       second: '2-digit',       hour12: false     }).format(now);      clock.textContent =       date + '  |  ISTANBUL · ' + time;   }    updateClock();   setInterval(updateClock, 1000);     /* SMART SEARCH */    const search = document.createElement('div');   search.className = 'uf-search';    const input = document.createElement('input');   input.type = 'search';   input.placeholder = 'Search UNFILTERED...';   input.setAttribute('aria-label', 'Search investigations');    const results = document.createElement('div');   results.className = 'uf-results';   results.setAttribute('aria-live', 'polite');    search.append(input, results);   header.appendChild(search);    input.addEventListener('input', function () {      const query = input.value.trim().toLowerCase();     results.replaceChildren();      if (!query) return;      const matches = stories.filter(function (s) {       if (/draft|coming soon|unpublished/i.test(s.status || '')) {         return false;       }        return JSON.stringify([         s.title,         s.summary,         s.category,         s.article,         s.voices       ]).toLowerCase().includes(query);     });      if (!matches.length) {       results.textContent = 'No investigations found.';       return;     }      matches.forEach(function (s) {       const link = document.createElement('a');       link.href = '#' + s.id;       link.textContent = s.title;        link.addEventListener('click', function () {         input.value = '';         results.replaceChildren();       });        results.appendChild(link);     });    });     /* AUDIO ARTICLES */    function addAudio() {      const panel = document.getElementById('panel');     const active = document.querySelector('.tabs button.active');      if (!panel || !active) return;     if (active.dataset.tab !== '0') return;     if (panel.querySelector('.uf-audio')) return;     if (!('speechSynthesis' in window)) return;      const story = stories.find(function (s) {       return '#' + s.id === location.hash;     });      if (!story || !story.article || !story.article.length) return;      const articleText = [       story.title,       ...story.article.map(function (item) {         return typeof item === 'string'           ? item           : item.text || '';       })     ].join('. ');      const audio = document.createElement('div');     audio.className = 'uf-audio';      audio.innerHTML = `       <strong>🎧 Listen to this investigation</strong>       <div style="margin-top:6px;opacity:.7">         UNFILTERED · Audio article       </div>       <button data-audio="play">▶ Play</button>       <button data-audio="pause">Ⅱ Pause</button>       <button data-audio="resume">Resume</button>       <button data-audio="stop">■ Stop</button>     `;      panel.prepend(audio);      let chunks = [];     let position = 0;     let generation = 0;      function speakNext(token) {       if (token !== generation || position >= chunks.length) return;        const speech = new SpeechSynthesisUtterance(chunks[position]);       speech.lang = 'en-GB';       speech.rate = 0.95;        speech.onend = function () {         if (token !== generation) return;         position++;         speakNext(token);       };        window.speechSynthesis.speak(speech);     }      audio.querySelectorAll('button').forEach(function (button) {        button.addEventListener('click', function () {          const synth = window.speechSynthesis;          switch (button.dataset.audio) {            case 'play':             generation++;             synth.cancel();             chunks = articleText.match(/[^.!?]+[.!?]*|[.!?]+/g) || [articleText];             position = 0;             speakNext(generation);             break;            case 'pause':             synth.pause();             break;            case 'resume':             synth.resume();             break;            case 'stop':             generation++;             synth.cancel();             break;          }        });      });    }     /* SMOOTH PAGE ANIMATIONS */    function animatePage() {     app.classList.remove('uf-appear');     void app.offsetWidth;     app.classList.add('uf-appear');   }    window.addEventListener('hashchange', function () {     if ('speechSynthesis' in window) {       window.speechSynthesis.cancel();     }     animatePage();     addAudio();   });    app.addEventListener('click', function (event) {     if (event.target.closest('[data-tab]')) {       if ('speechSynthesis' in window) {         window.speechSynthesis.cancel();       }     }   });    const featureObserver = new MutationObserver(addAudio);    featureObserver.observe(app, {     childList: true,     subtree: true   });    addAudio();   animatePage();  })(); </script>   <!-- Cloudflare Web Analytics --> <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2d54f4bbac948b8824c1febf6ddf1c0"}'></script> <!-- End Cloudflare Web Analytics -->
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#fff;color:#171717;font:17px Georgia,serif}
-header,main,footer{max-width:1250px;margin:auto;padding:20px 28px}
-header{text-align:center}
-.eyebrow,nav,small,.label{font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
-h1{font-size:clamp(48px,10vw,116px);letter-spacing:-.065em;margin:12px 0;line-height:1}
-nav{border-top:2px solid;border-bottom:1px solid;padding:16px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
-a{color:inherit;text-decoration:none}
-a:hover{text-decoration:underline}
-h2{font-size:clamp(32px,5vw,58px);margin:16px 0}
-h3{font-size:30px;margin:12px 0}
-p{line-height:1.65}
-.profile{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:30px 0}
-.portrait{width:100%;max-width:340px;object-fit:cover}
-.section{border-top:1px solid #aaa;padding:25px 0}
-.details{border-bottom:1px solid #ddd;padding:12px 0}
-.details p{margin:5px 0}
-footer{border-top:2px solid;text-align:center}
-@media(max-width:700px){
-header,main,footer{padding:16px}
-.profile{grid-template-columns:1fr;gap:20px}
-nav{gap:14px}
-}
-html,body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
-img{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none}
-@media print{body{display:none!important}}
-.copyright-protection{font:11px Arial,sans-serif;color:#777;line-height:1.7;margin-top:20px;padding:15px;border-top:1px solid #ddd}
+.uf4-tools{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.uf4-tools button,.uf4-tools a,.uf4-saved-toggle{font:12px Arial,sans-serif;letter-spacing:.5px;border:1px solid currentColor;background:transparent;color:inherit;padding:10px 12px;border-radius:4px;text-decoration:none;cursor:pointer}.uf4-tools button:hover,.uf4-tools a:hover{opacity:.65}.uf4-saved{margin:12px 0;text-align:left;font:14px Arial,sans-serif}.uf4-saved a{display:block;padding:10px;border-bottom:1px solid #8885}.uf4-section{border-top:1px solid #8887;margin:30px 0;padding-top:20px}.uf4-section details{border-left:2px solid #b51e25;padding:12px 16px;margin:8px 0;background:#8881}.uf4-section summary{cursor:pointer;font-weight:bold}.uf4-related a{display:block;padding:12px 0;border-bottom:1px solid #8885}.uf4-top{position:fixed;bottom:20px;right:20px;z-index:100;background:#171717;color:white;border:1px solid #888;border-radius:50%;width:44px;height:44px;padding:0;font-size:20px}.dark-mode .uf4-top{background:#eee;color:#111}.uf4-status{font:12px Arial,sans-serif;min-height:16px}.uf4-saved-toggle{margin:8px 0}
 </style>
-</head>
-<body>
-<header>
-<div class="eyebrow">Independent digital journalism · Türkiye</div>
-<h1><a href="./">UNFILTERED.</a></h1>
-<p>Stay curious. Think deeper.</p>
-<nav>
-<a href="./#home">Home</a>
-<a href="./#dental">Healthcare</a>
-<a href="./#salary">Economy</a>
-<a href="./#boycott">Society</a>
-<a href="about-test.html"><strong>About</strong></a>
-</nav>
-</header>
-<main>
-<div class="eyebrow">Behind the publication</div>
-<h2>About UNFILTERED.</h2>
-<p id="purpose"></p>
-<div class="section">
-<div class="eyebrow">Meet the journalist</div>
-<div class="profile">
-<div>
-<img class="portrait" id="portrait" alt="Founder and student journalist" hidden draggable="false">
-</div>
-<div>
-<h3 id="name"></h3>
-<p id="role"></p>
-<div id="details"></div>
-</div>
-</div>
-</div>
-<div class="section">
-<div class="eyebrow">Our values</div>
-<h3>Editorial principles.</h3>
-<p id="principles"></p>
-</div>
-</main>
-<footer>
-<h3>UNFILTERED.</h3>
-<p>Independent student journalism · Graduation project</p>
-<small>Investigations / Interviews / Data / Documentaries</small>
-<div class="copyright-protection">© 2026 UNFILTERED — Adele Bazzi. All rights reserved. Unauthorized reproduction or distribution is prohibited.</div>
-</footer>
-<script src="content.js"></script>
 <script>
-const a = stories[0].about || {};
-for(const key of ['name','role','purpose','principles']){
-document.getElementById(key).textContent = a[key] || '';
+(function(){
+const app=document.getElementById('app'), header=document.querySelector('header');
+const published=s=>!/draft|coming soon|unpublished/i.test(s.status||'');
+let saved=[];try{const v=JSON.parse(localStorage.getItem('uf4-saved')||'[]');if(Array.isArray(v))saved=v;}catch(e){}
+function el(tag,parent,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;parent.append(e);return e;}
+function button(parent,text,fn,cls){const b=el('button',parent,text,cls);b.type='button';b.addEventListener('click',fn);return b;}
+function link(parent,text,url){const a=el('a',parent,text);a.href=url;return a;}
+const savedToggle=button(header,'☆ Saved articles',()=>{savedPanel.hidden=!savedPanel.hidden;savedToggle.setAttribute('aria-expanded',String(!savedPanel.hidden));},'uf4-saved-toggle');
+const savedPanel=el('div',header,undefined,'uf4-saved');savedPanel.hidden=true;savedToggle.setAttribute('aria-expanded','false');
+function drawSaved(){savedPanel.replaceChildren();const items=stories.filter(s=>saved.includes(s.id));savedToggle.textContent='☆ Saved articles ('+items.length+')';if(!items.length)el('p',savedPanel,'No saved investigations yet.');items.forEach(s=>{const a=link(savedPanel,s.title,'#'+s.id);a.onclick=()=>{savedPanel.hidden=true;savedToggle.setAttribute('aria-expanded','false');};});}
+drawSaved();
+const top=button(document.body,'↑',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}),'uf4-top');top.setAttribute('aria-label','Back to top');function scrollCheck(){top.hidden=window.scrollY<350;}window.addEventListener('scroll',scrollCheck,{passive:true});scrollCheck();
+const svg=p=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';const icons={bookmark:svg('<path d="M6 3h12v18l-6-4-6 4z"/>'),WhatsApp:svg('<path d="M20 11a8 8 0 0 1-12 7l-4 1 1-4a8 8 0 1 1 15-4z"/><path d="M9 8c-2 2 3 7 5 5l1-1"/>'),Facebook:svg('<path d="M14 21v-9h3l1-4h-4V6c0-1 1-2 3-2h1V1h-3c-4 0-5 2-5 5v2H7v4h3v9"/>'),X:svg('<path d="M4 4h4l12 16h-4zM20 4 4 20"/>'),copy:svg('<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/>'),share:svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4M9 14l6 4"/>')};function iconOnly(e,name,icon){e.innerHTML=icon;e.title=name;e.setAttribute('aria-label',name);return e;}
+function renderExtras(){const article=app.querySelector('.story'),s=stories.find(x=>'#'+x.id===location.hash);if(!article||!s)return;
+const tools=document.createElement('div');tools.className='uf4-tools';article.querySelector('.tabs').before(tools);
+const save=button(tools,'',()=>{saved=saved.includes(s.id)?saved.filter(id=>id!==s.id):[...saved,s.id];try{localStorage.setItem('uf4-saved',JSON.stringify(saved));status.textContent='';}catch(e){status.textContent='Saved for this session only.';}updateSave();drawSaved();});
+function updateSave(){const yes=saved.includes(s.id);save.innerHTML=icons.bookmark+'<span>'+(yes?'Saved':'Save')+'</span>';save.title=yes?'Remove saved article':'Save article';save.setAttribute('aria-label',save.title);save.setAttribute('aria-pressed',String(yes));}updateSave();
+const url=new URL(location.href);url.hash=s.id;const u=encodeURIComponent(url.href),t=encodeURIComponent(s.title);
+[['WhatsApp','https://wa.me/?text='+encodeURIComponent(s.title+' '+url.href)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u],['X','https://twitter.com/intent/tweet?text='+t+'&url='+u]].forEach(([name,href])=>{const a=iconOnly(link(tools,name,href),name,icons[name]);a.target='_blank';a.rel='noopener noreferrer';});
+const copyButton=button(tools,'Copy link',async()=>{try{await navigator.clipboard.writeText(url.href);status.textContent='Link copied.';}catch(e){status.textContent='Copy this address: '+url.href;}});
+iconOnly(copyButton,'Copy link',icons.copy);
+if(navigator.share){const shareButton=button(tools,'Share…',async()=>{try{await navigator.share({title:s.title,url:url.href});}catch(e){if(e.name!=='AbortError')status.textContent='Sharing unavailable.';}});iconOnly(shareButton,'Share',icons.share);}
+const status=document.createElement('div');status.className='uf4-status';status.setAttribute('role','status');tools.after(status);
+const related=el('section',article,undefined,'uf4-section uf4-related');el('h3',related,'Related investigations');const others=stories.filter(x=>x.id!==s.id);others.forEach(x=>{const a=link(related,x.title,'#'+x.id);if(!published(x))el('small',a,' — Coming soon');});
 }
-const fields = {
-university:'University',
-faculty:'Faculty',
-department:'Department',
-year:'Academic year',
-advisor:'Academic advisor'
-};
-for(const [key,label] of Object.entries(fields)){
-if(!a[key]) continue;
-const div = document.createElement('div');
-div.className = 'details';
-const title = document.createElement('small');
-title.textContent = label;
-const value = document.createElement('p');
-value.textContent = a[key];
-div.append(title,value);
-document.getElementById('details').appendChild(div);
-}
-if(a.portrait && /^https?:\/\//i.test(a.portrait)){
-const img = document.getElementById('portrait');
-img.src = a.portrait;
-img.hidden = false;
-}
+window.addEventListener('hashchange',renderExtras);renderExtras();
+})();
 </script>
+
+
+<style>
+.uf5-glance{border-top:3px solid currentColor;border-bottom:1px solid #8887;padding:14px 0;margin:24px 0}.uf5-glance h3{font-size:23px}.uf5-glance li{margin:8px 0;line-height:1.5}.uf5-dates{font:12px Arial,sans-serif;opacity:.75;line-height:1.6}.uf5-photo{display:block;background:transparent;padding:0;width:100%;color:inherit;text-align:left;letter-spacing:normal;text-transform:none}.uf5-photo img{cursor:zoom-in}.uf5-view{background:#101010;color:white;border:0;max-width:none;max-height:none;width:100%;height:100%;margin:0;padding:20px;box-sizing:border-box}.uf5-view::backdrop{background:#101010}.uf5-view[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}.uf5-view img{width:auto;max-width:100%;height:auto;max-height:70vh;object-fit:contain;aspect-ratio:auto;background:transparent}.uf5-view button{border:1px solid #777;border-radius:4px}.uf5-view p{text-align:center;margin:0;font:14px Arial,sans-serif}.uf5-close{position:absolute;top:12px;right:12px}.uf5-loader{position:fixed;inset:0;background:#111;color:white;z-index:99999;display:grid;place-content:center;text-align:center;pointer-events:none;animation:uf5-out .35s .65s both}.uf5-loader strong{font: bold clamp(35px,9vw,90px) Georgia,serif;letter-spacing:-.06em;animation:uf5-in .5s both}.uf5-loader small{margin-top:12px}.uf5-loader i{height:2px;background:white;margin-top:20px;transform-origin:left;animation:uf5-line .65s both}@keyframes uf5-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes uf5-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes uf5-out{to{opacity:0;visibility:hidden}}@media(prefers-reduced-motion:reduce){.uf5-loader{display:none}}
+</style>
 <script>
-for (const event of ['contextmenu','copy','cut','dragstart']) {
- document.addEventListener(event, e => e.preventDefault());
-}
-document.addEventListener('keydown', e => {
- if ((e.ctrlKey || e.metaKey) && ['c','x','s','p','a'].includes(e.key.toLowerCase())) e.preventDefault();
-});
+(function(){
+const make=(tag,parent,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;if(parent)parent.append(e);return e;};
+const favicon=make('link',document.head);favicon.rel='icon';favicon.type='image/svg+xml';favicon.href='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#111"/><text x="32" y="47" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="bold" fill="white">U</text><circle cx="53" cy="51" r="4" fill="white"/></svg>');
+const loader=make('div',document.body,undefined,'uf5-loader');loader.setAttribute('aria-hidden','true');make('strong',loader,'UNFILTERED.');make('small',loader,'Independent digital journalism');make('i',loader);setTimeout(()=>loader.remove(),1100);
+const app=document.getElementById('app');
+const dialog=make('dialog',document.body,undefined,'uf5-view');dialog.setAttribute('aria-label','Full-screen photo gallery');const close=make('button',dialog,'Close ×','uf5-close');const picture=make('img',dialog);const caption=make('p',dialog);const nav=make('div',dialog);const prev=make('button',nav,'← Previous');const next=make('button',nav,'Next →');let photos=[],pos=0,trigger=null;
+function show(){const p=photos[pos];if(!p)return;picture.src=p.src;picture.alt=p.alt;caption.textContent=(pos+1)+' / '+photos.length+' — '+p.caption;prev.disabled=next.disabled=photos.length<2;}
+function move(n){if(photos.length){pos=(pos+n+photos.length)%photos.length;show();}}prev.onclick=()=>move(-1);next.onclick=()=>move(1);close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(trigger&&trigger.isConnected)trigger.focus();});dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();move(-1);}if(e.key==='ArrowRight'){e.preventDefault();move(1);}});
+function upgrade(){const story=stories.find(s=>'#'+s.id===location.hash);const article=app.querySelector('.story');if(!story||!article)return;
+const panel=article.querySelector('#panel');const active=article.querySelector('.tabs button.active');if(panel&&active&&active.dataset.tab==='0'&&!panel.querySelector('.uf5-glance')&&(story.article||[]).length){const glance=make('section',null,undefined,'uf5-glance');make('h3',glance,'Investigation at a glance');const points=Array.isArray(story.highlights)?story.highlights.filter(x=>typeof x==='string'&&x.trim()).slice(0,3):[];if(points.length){const ul=make('ul',glance);points.forEach(x=>make('li',ul,x));}else if(story.summary){make('p',glance,story.summary);}else{return;}panel.prepend(glance);}
+article.querySelectorAll('img').forEach(img=>{if(img.closest('.uf5-photo')||img.closest('.uf4-related'))return;const button=make('button',null,undefined,'uf5-photo');button.type='button';button.setAttribute('aria-label','Enlarge photo: '+(img.alt||'Investigation photograph'));img.before(button);button.append(img);button.onclick=()=>{const imgs=[...article.querySelectorAll('.uf5-photo img')].filter(x=>x.src&&x.style.display!=='none');photos=imgs.map(x=>({src:x.currentSrc||x.src,alt:x.alt,caption:x.closest('figure')?.querySelector('figcaption')?.textContent||x.closest('.uf5-photo')?.nextElementSibling?.matches('.note')&&x.closest('.uf5-photo').nextElementSibling.textContent||x.alt||''}));pos=imgs.indexOf(img);if(pos<0)return;trigger=button;show();if(!dialog.open)dialog.showModal();};});}
+new MutationObserver(upgrade).observe(app,{childList:true,subtree:true});window.addEventListener('hashchange',()=>{if(dialog.open)dialog.close();upgrade();});upgrade();
+})();
 </script>
+
+<style>
+.theme-switch {position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom, 0px));margin:0;z-index:900;}
+#theme-toggle {width:48px;height:48px;padding:0;display:grid;place-items:center;border-radius:50%;background:#171717;color:#fff;border:1px solid #777;box-shadow:0 3px 12px #0003;font:26px Arial,sans-serif;letter-spacing:0;}
+body.dark-mode #theme-toggle {background:#eee;color:#111;}
+#theme-toggle:focus-visible {outline:3px solid #888;outline-offset:3px;}
+</style>
+<style>
+/* UNFILTERED 5.3 — compact editorial controls */
+.story .uf4-tools{align-items:center;gap:8px;margin:12px 0 18px;flex-wrap:wrap}
+.story .uf4-tools button,.story .uf4-tools a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:6px 9px;border:0;border-radius:3px;background:transparent;color:inherit;font:13px Arial,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none}
+.story .uf4-tools button:first-child{margin-right:auto}
+.story .uf4-tools svg{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.story .uf4-tools button[aria-pressed=true] svg{fill:currentColor}
+.story .uf4-tools button:hover,.story .uf4-tools a:hover{background:#8882;opacity:1}
+.story .tabs{display:flex;flex-wrap:nowrap;gap:16px;overflow-x:auto;scrollbar-width:thin;border-bottom:1px solid #8887;padding:0;margin:0;align-items:stretch}
+.story .tabs button,.dark-mode .story .tabs button{flex:0 0 auto;white-space:nowrap;background:transparent;color:inherit;border:0;border-bottom:2px solid transparent;padding:12px 0 10px;font:11px Arial,sans-serif;letter-spacing:.35px}
+.story .tabs button.active,.dark-mode .story .tabs button.active{background:transparent;color:inherit;border-bottom-color:#b51e25;font-weight:bold}
+.story .tabs button:hover{opacity:.7}.story .tabs button:focus-visible,.story .uf4-tools :focus-visible{outline:2px solid #888;outline-offset:-2px}
+@media(max-width:700px){.story .tabs{gap:14px}.story .uf4-tools{gap:3px}.story .uf4-tools button,.story .uf4-tools a{min-height:40px;padding:6px 8px}}
+</style>
+<style>
+/* UNFILTERED 5.4 — responsive media gallery */
+#panel[data-media-grid="true"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;align-items:start;padding-top:12px}
+#panel[data-media-grid="true"] > :not(figure){grid-column:1/-1}
+#panel[data-media-grid="true"] > h3{margin:0}
+#panel[data-media-grid="true"] > figure{margin:0;min-width:0;overflow-wrap:anywhere}
+#panel[data-media-grid="true"] > figure video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:3px}
+#panel[data-media-grid="true"] > figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
+#panel[data-media-grid="true"] > figure .uf5-photo{display:block;width:100%;padding:0}
+#panel[data-media-grid="true"] > figure figcaption{line-height:1.5;margin-top:9px}
+@media(max-width:600px){#panel[data-media-grid="true"]{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<style>
+/* UNFILTERED 6.0 — editorial edition */
+#app > .lead{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:36px;padding-bottom:36px}#app > .lead > article img{aspect-ratio:16/10}#app > .lead .side img{aspect-ratio:16/9}#app > .lead .tag{color:#a51e26;font-weight:bold;letter-spacing:1.2px;margin:0 0 12px}.dark-mode #app > .lead .tag{color:#ff8589}#app > .lead h2{font-size:clamp(36px,5vw,64px);letter-spacing:-.045em}#app > .lead h3{letter-spacing:-.025em}#app > .lead p{margin:10px 0 18px}#app > .lead article a small{font-weight:bold;letter-spacing:.7px}#app > .lead .side article+article{margin-top:26px;padding-top:26px}#app > .lead img{transition:opacity .2s}#app > .lead a:hover img{opacity:.88}
+#panel.uf6-interviews .entry{padding:24px 0 30px}#panel.uf6-interviews .entry h3{font-size:30px;border-bottom:2px solid currentColor;padding-bottom:14px;margin-bottom:22px} .uf6-question{display:flex;gap:12px;align-items:baseline;font-size:19px;line-height:1.5;margin-top:24px}.uf6-question::before{content:attr(data-number);font: bold 12px Arial,sans-serif;color:#a51e26;flex-shrink:0}.dark-mode .uf6-question::before{color:#ff8589}.uf6-answer{padding-left:28px;margin-top:8px}.uf6-quote{margin:18px 0 24px 28px;padding:12px 18px;border-left:3px solid #b51e25;font:italic 23px/1.5 Georgia,serif}.uf6-quote::before{content:'“';display:block;color:#b51e25;font:48px/.8 Georgia,serif}.uf6-quote cite{display:block;font:12px/1.5 Arial,sans-serif;margin-top:10px;opacity:.75}
+#panel.uf6-data .entry{border:1px solid #8885;border-top:3px solid currentColor;padding:22px;margin:20px 0;border-radius:3px}#panel.uf6-data .entry h3{font-size:25px;margin:0 0 20px}#panel.uf6-data .bartrack{height:12px;border-radius:3px;overflow:hidden;margin:9px 0 20px}#panel.uf6-data .bar{height:12px;background:#a51e26}.dark-mode #panel.uf6-data .bar{background:#ed777d}#panel.uf6-data .note{border-top:1px solid #8885;padding-top:12px;line-height:1.6}#panel.uf6-data .statistics-image img{height:auto;object-fit:contain}
+footer.uf6-footer{max-width:none;background:#111;color:#eee;padding:40px max(28px,calc((100% - 1194px)/2));border-top:0;text-align:left}footer.uf6-footer h3{font-size:clamp(38px,7vw,70px);letter-spacing:-.06em;text-align:center;margin:0} .uf6-motto{text-align:center;color:#bbb;font-style:italic;margin:8px 0 26px}.uf6-footer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;border-block:1px solid #555;padding:24px 0}.uf6-footer-grid h4{font: bold 11px Arial,sans-serif;letter-spacing:1.5px;margin:0 0 14px}.uf6-footer-grid a,.uf6-footer-grid span{display:block;font:14px/1.8 Arial,sans-serif;color:#ccc}.uf6-footer-grid a:hover{color:white}.uf6-footer .copyright-protection{color:#bbb;text-align:center;border-color:#555}.uf6-footer-note{text-align:center;font:12px/1.6 Arial,sans-serif;color:#bbb;margin-top:20px}.uf6-tab-enter{animation:uf6-enter .28s ease-out}@keyframes uf6-enter{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:none}}@media(max-width:700px){#app > .lead{grid-template-columns:1fr;gap:24px}.uf6-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.uf6-quote{font-size:20px;margin-left:0}.uf6-answer{padding-left:0}#panel.uf6-data .entry{padding:15px}}@media(prefers-reduced-motion:reduce){.uf6-tab-enter{animation:none}#app > .lead img{transition:none}}
+</style>
+<script>
+(function(){
+const footer=document.querySelector('footer');const copyright=footer.querySelector('.copyright-protection');footer.classList.add('uf6-footer');footer.innerHTML=`<h3>UNFILTERED.</h3><p class="uf6-motto">Stay curious. Think deeper.</p><div class="uf6-footer-grid"><section><h4>EXPLORE</h4><a href="#dental">Healthcare</a><a href="#salary">Economy</a><a href="#boycott">Society</a></section><section><h4>UNFILTERED</h4><a href="about-test.html">About</a><a href="#home">Our investigations</a><a href="#home" id="uf6-saved-link">Saved articles</a></section><section><h4>THE PROJECT</h4><span>Adele Bazzi</span><span>Beykent University</span><span>New Media (EN)</span><span>2026–2027</span></section></div><p class="uf6-footer-note">Independent student journalism · Istanbul, Türkiye</p>`;if(copyright)footer.append(copyright);
+document.getElementById('uf6-saved-link').addEventListener('click',e=>{e.preventDefault();const b=document.querySelector('.uf4-saved-toggle');if(b){if(b.getAttribute('aria-expanded')!=='true')b.click();b.scrollIntoView({block:'center'});b.focus();}});
+const app=document.getElementById('app');let lastPanel=null,lastTab=null,lastContent=null;
+function enhance(){const panel=app.querySelector('#panel'),active=app.querySelector('.tabs button.active');if(!panel||!active)return;const tab=active.dataset.tab;const first=panel.querySelector('h3');if(panel!==lastPanel||tab!==lastTab||first!==lastContent){panel.classList.remove('uf6-tab-enter');void panel.offsetWidth;panel.classList.add('uf6-tab-enter');lastPanel=panel;lastTab=tab;lastContent=first;}panel.classList.toggle('uf6-interviews',tab==='2');panel.classList.toggle('uf6-data',tab==='4');if(tab!=='2')return;panel.querySelectorAll('.entry').forEach(entry=>{if(entry.dataset.uf6)return;entry.dataset.uf6='1';const name=entry.querySelector('h3')?.textContent||'';let n=0;const paragraphs=[...entry.querySelectorAll(':scope > p')];paragraphs.forEach(p=>{if(p.querySelector('strong')){p.classList.add('uf6-question');p.dataset.number=String(++n).padStart(2,'0');}else{p.classList.add('uf6-answer');}});const story=stories.find(s=>'#'+s.id===location.hash);const voice=(story?.voices||[]).find(v=>v.person===name);if(!voice)return;/* Highlight only explicitly selected, verbatim excerpts. */(voice.questions||[]).forEach((q,i)=>{if(typeof q.highlight!=='string'||!q.highlight.trim()||typeof q.answer!=='string'||!q.answer.includes(q.highlight))return;const answer=paragraphs[i*2+1];if(!answer)return;const quote=document.createElement('blockquote');quote.className='uf6-quote';quote.textContent=q.highlight;const cite=document.createElement('cite');cite.textContent='— '+name;quote.append(cite);answer.after(quote);});/* If no selected excerpt exists, emphasize the first actual answer in place, without inventing a quote. */if(!entry.querySelector('.uf6-quote')){const answer=entry.querySelector('.uf6-answer');if(answer&&answer.textContent.trim()){answer.classList.add('uf6-quote');const cite=document.createElement('cite');cite.textContent='— '+name;answer.append(cite);}}});}
+new MutationObserver(enhance).observe(app,{childList:true,subtree:true});enhance();
+})();
+</script>
+<style>
+/* UNFILTERED 6.1 — magazine article typography */
+.uf61-prose{max-width:680px;margin:26px auto 40px;font:clamp(17px,2vw,19px)/1.78 Georgia,serif;overflow-wrap:break-word}
+.uf61-prose h2{font-size:clamp(29px,4vw,42px);line-height:1.16;letter-spacing:-.035em;margin:0 0 28px;font-weight:700}
+.uf61-prose h2:after{content:'';display:block;width:48px;height:3px;background:#b51e25;margin-top:18px}
+.uf61-prose h3{font-size:clamp(22px,3vw,27px);line-height:1.3;letter-spacing:-.015em;margin:34px 0 14px;padding-left:13px;border-left:3px solid #b51e25;font-weight:700}
+.uf61-prose p{line-height:inherit;margin:0 0 19px}.uf61-prose .uf61-opening:first-letter{float:left;font-size:3.65em;line-height:.83;font-weight:700;margin:7px 9px 0 0;color:#a51e26}.dark-mode .uf61-prose .uf61-opening:first-letter{color:#ff8589}
+.uf61-prose blockquote{border-left:3px solid #b51e25;margin:26px 0;padding:10px 18px;font-size:1.15em;font-style:italic}.uf61-prose ul,.uf61-prose ol{padding-left:25px;margin:0 0 22px}.uf61-prose li{margin:6px 0}.uf61-prose hr{border:0;border-top:1px solid #8885;margin:30px 0}.uf61-prose code{font-size:.85em}.uf61-prose strong{font-weight:700}
+@media(max-width:600px){.uf61-prose{margin:20px auto 30px;line-height:1.7}.uf61-prose h3{margin-top:27px}}
+</style>
+<style>
+/* UNFILTERED 6.2 — balanced editorial headlines */
+#app > .lead h2{font-size:38px;line-height:1.16;letter-spacing:-.035em;margin:12px 0 10px}
+#app > .lead h3{font-size:26px;line-height:1.2;letter-spacing:-.025em;margin:10px 0 8px}
+#app > .lead article > p{font-size:17px;line-height:1.6;margin:10px 0 16px}
+#app > .story > h2{font-size:42px;line-height:1.16;letter-spacing:-.035em;margin:14px 0 12px}
+#app > .story > h2 + p{font-size:17px;line-height:1.65}
+@media(max-width:700px){#app > .lead h2{font-size:28px}#app > .lead h3{font-size:24px}#app > .story > h2{font-size:32px}}
+</style>
 </body>
 </html>
