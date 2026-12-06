@@ -17,14 +17,16 @@ const savedPanel=el('div',header,undefined,'uf4-saved');savedPanel.hidden=true;s
 function drawSaved(){savedPanel.replaceChildren();const items=stories.filter(s=>saved.includes(s.id));savedToggle.textContent='☆ Saved articles ('+items.length+')';if(!items.length)el('p',savedPanel,'No saved investigations yet.');items.forEach(s=>{const a=link(savedPanel,s.title,'#'+s.id);a.onclick=()=>{savedPanel.hidden=true;savedToggle.setAttribute('aria-expanded','false');};});}
 drawSaved();
 const top=button(document.body,'↑',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}),'uf4-top');top.setAttribute('aria-label','Back to top');function scrollCheck(){top.hidden=window.scrollY<350;}window.addEventListener('scroll',scrollCheck,{passive:true});scrollCheck();
+const svg=p=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';const icons={bookmark:svg('<path d="M6 3h12v18l-6-4-6 4z"/>'),WhatsApp:svg('<path d="M20 11a8 8 0 0 1-12 7l-4 1 1-4a8 8 0 1 1 15-4z"/><path d="M9 8c-2 2 3 7 5 5l1-1"/>'),Facebook:svg('<path d="M14 21v-9h3l1-4h-4V6c0-1 1-2 3-2h1V1h-3c-4 0-5 2-5 5v2H7v4h3v9"/>'),X:svg('<path d="M4 4h4l12 16h-4zM20 4 4 20"/>'),copy:svg('<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/>'),share:svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4M9 14l6 4"/>')};function iconOnly(e,name,icon){e.innerHTML=icon;e.title=name;e.setAttribute('aria-label',name);return e;}
 function renderExtras(){const article=app.querySelector('.story'),s=stories.find(x=>'#'+x.id===location.hash);if(!article||!s)return;
 const tools=document.createElement('div');tools.className='uf4-tools';article.querySelector('.tabs').before(tools);
 const save=button(tools,'',()=>{saved=saved.includes(s.id)?saved.filter(id=>id!==s.id):[...saved,s.id];try{localStorage.setItem('uf4-saved',JSON.stringify(saved));status.textContent='';}catch(e){status.textContent='Saved for this session only.';}updateSave();drawSaved();});
-function updateSave(){const yes=saved.includes(s.id);save.textContent=yes?'★ Saved — remove':'☆ Save article';save.setAttribute('aria-pressed',String(yes));}updateSave();
+function updateSave(){const yes=saved.includes(s.id);save.innerHTML=icons.bookmark+'<span>'+(yes?'Saved':'Save')+'</span>';save.title=yes?'Remove saved article':'Save article';save.setAttribute('aria-label',save.title);save.setAttribute('aria-pressed',String(yes));}updateSave();
 const url=new URL(location.href);url.hash=s.id;const u=encodeURIComponent(url.href),t=encodeURIComponent(s.title);
-[['WhatsApp','https://wa.me/?text='+encodeURIComponent(s.title+' '+url.href)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u],['X','https://twitter.com/intent/tweet?text='+t+'&url='+u]].forEach(([name,href])=>{const a=link(tools,name,href);a.target='_blank';a.rel='noopener noreferrer';});
-button(tools,'Copy link',async()=>{try{await navigator.clipboard.writeText(url.href);status.textContent='Link copied.';}catch(e){status.textContent='Copy this address: '+url.href;}});
-if(navigator.share)button(tools,'Share…',async()=>{try{await navigator.share({title:s.title,url:url.href});}catch(e){if(e.name!=='AbortError')status.textContent='Sharing unavailable.';}});
+[['WhatsApp','https://wa.me/?text='+encodeURIComponent(s.title+' '+url.href)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+u],['X','https://twitter.com/intent/tweet?text='+t+'&url='+u]].forEach(([name,href])=>{const a=iconOnly(link(tools,name,href),name,icons[name]);a.target='_blank';a.rel='noopener noreferrer';});
+const copyButton=button(tools,'Copy link',async()=>{try{await navigator.clipboard.writeText(url.href);status.textContent='Link copied.';}catch(e){status.textContent='Copy this address: '+url.href;}});
+iconOnly(copyButton,'Copy link',icons.copy);
+if(navigator.share){const shareButton=button(tools,'Share…',async()=>{try{await navigator.share({title:s.title,url:url.href});}catch(e){if(e.name!=='AbortError')status.textContent='Sharing unavailable.';}});iconOnly(shareButton,'Share',icons.share);}
 const status=document.createElement('div');status.className='uf4-status';status.setAttribute('role','status');tools.after(status);
 const related=el('section',article,undefined,'uf4-section uf4-related');el('h3',related,'Related investigations');const others=stories.filter(x=>x.id!==s.id);others.forEach(x=>{const a=link(related,x.title,'#'+x.id);if(!published(x))el('small',a,' — Coming soon');});
 }
@@ -57,6 +59,20 @@ new MutationObserver(upgrade).observe(app,{childList:true,subtree:true});window.
 #theme-toggle {width:48px;height:48px;padding:0;display:grid;place-items:center;border-radius:50%;background:#171717;color:#fff;border:1px solid #777;box-shadow:0 3px 12px #0003;font:26px Arial,sans-serif;letter-spacing:0;}
 body.dark-mode #theme-toggle {background:#eee;color:#111;}
 #theme-toggle:focus-visible {outline:3px solid #888;outline-offset:3px;}
+</style>
+<style>
+/* UNFILTERED 5.3 — compact editorial controls */
+.story .uf4-tools{align-items:center;gap:8px;margin:12px 0 18px;flex-wrap:wrap}
+.story .uf4-tools button,.story .uf4-tools a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:6px 9px;border:0;border-radius:3px;background:transparent;color:inherit;font:13px Arial,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none}
+.story .uf4-tools button:first-child{margin-right:auto}
+.story .uf4-tools svg{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.story .uf4-tools button[aria-pressed=true] svg{fill:currentColor}
+.story .uf4-tools button:hover,.story .uf4-tools a:hover{background:#8882;opacity:1}
+.story .tabs{display:flex;flex-wrap:nowrap;gap:16px;overflow-x:auto;scrollbar-width:thin;border-bottom:1px solid #8887;padding:0;margin:0;align-items:stretch}
+.story .tabs button,.dark-mode .story .tabs button{flex:0 0 auto;white-space:nowrap;background:transparent;color:inherit;border:0;border-bottom:2px solid transparent;padding:12px 0 10px;font:11px Arial,sans-serif;letter-spacing:.35px}
+.story .tabs button.active,.dark-mode .story .tabs button.active{background:transparent;color:inherit;border-bottom-color:#b51e25;font-weight:bold}
+.story .tabs button:hover{opacity:.7}.story .tabs button:focus-visible,.story .uf4-tools :focus-visible{outline:2px solid #888;outline-offset:-2px}
+@media(max-width:700px){.story .tabs{gap:14px}.story .uf4-tools{gap:3px}.story .uf4-tools button,.story .uf4-tools a{min-height:40px;padding:6px 8px}}
 </style>
 </body>
 </html>
