@@ -5,7 +5,7 @@ const stories = [
     "status": "Not ready yet",
     "title": "Behind the perfect smile.",
     "summary": "Behind Türkiye’s affordable dental treatments lies a growing industry that brings economic opportunities but also raises important questions about treatment quality, patient safety and long-term aftercare.",
-    "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/0600feb8-dcbc-4e24-ad46-4d4ecea2f438.png",
+    "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1c82849d-ca1b-4ae1-9138-b2906edc3ae3.png",
     "alt": "An investigation into Türkiye’s growing dental tourism industry, exploring affordable treatments, economic benefits, patient safety and the challenges behind the promise of a perfect smile. Copy",
     "credit": "By Adele Bazzi | UNFILTERED",
     "byline": "UNFILTERED editorial project",
@@ -98,7 +98,23 @@ const stories = [
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       }
     ],
-    "documentary": [],
+    "documentary": [
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/eb5ab8ea-10a4-4417-891f-b54b95a57038.mp4",
+        "caption": "An inside look at a dental clinic in Istanbul, showcasing the clinical environment, treatment facilities and infrastructure behind Türkiye’s growing dental tourism industry.",
+        "credit": "Filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/dfbb7080-e10d-439f-b8bf-c0eb6b4fcf4f.mp4",
+        "caption": "An inside look at a dental clinic in Istanbul, showcasing the clinical environment, treatment facilities and infrastructure behind Türkiye’s growing dental tourism industry.",
+        "credit": "Filmed by Adele Bazzi | UNFILTERED."
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/e8c934fe-33ed-4995-a012-855d5a5209e6.mp4",
+        "caption": "An inside look at a dental clinic in Istanbul, showcasing the clinical environment, treatment facilities and infrastructure behind Türkiye’s growing dental tourism industry.",
+        "credit": "Filmed by Adele Bazzi | UNFILTERED."
+      }
+    ],
     "sources": [
       {
         "title": "Title: Original reporting, interviews and field research by Adele Bazzi — UNFILTERED",
