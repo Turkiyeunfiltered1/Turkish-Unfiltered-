@@ -93,7 +93,28 @@ const stories = [
         ]
       }
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/Add%20dental%20tourism%20photos%20(1).jpeg",
+        "caption": "",
+        "credit": ""
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/Add%20dental%20tourism%20photos%20(2).jpeg",
+        "caption": "",
+        "credit": ""
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/Add%20dental%20tourism%20photos%20(3).jpeg",
+        "caption": "",
+        "credit": ""
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/Add%20dental%20tourism%20photos%20(4).jpeg",
+        "caption": "",
+        "credit": ""
+      }
+    ],
     "data": [
       {
         "title": "Türkiye’s Health Tourism Industry in Numbers",
