@@ -32,7 +32,7 @@ const stories = [
     ],
     "voices": [
       {
-        "person": "ADEL BAZZI - DR KHATAB HAMDANI ",
+        "person": "ADEL BAZZI - DR KATAB ",
         "questions": [
           {
             "question": "Q1. Why has Türkiye become such a popular destination for international dental patients?",
