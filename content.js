@@ -95,7 +95,7 @@ const stories = [
     ],
     "gallery": [
       {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/Add%20dental%20tourism%20photos%20(1).jpeg",
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/Add%20dental%20tourism%20photos.jpeg",
         "caption": "",
         "credit": ""
       },
