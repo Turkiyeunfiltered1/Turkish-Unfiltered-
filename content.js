@@ -227,7 +227,7 @@ const stories = [
     "status": "Coming soon",
     "title": "Living on the edge of payday.",
     "summary": "How wages and living costs shape everyday life in Türkiye.",
-    "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/boycott-cover.jpg.jpg",
+    "image": "",
     "alt": "Food market",
     "credit": "Illustrative placeholder — replace with original photograph.",
     "byline": "UNFILTERED editorial project",
