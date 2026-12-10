@@ -434,7 +434,18 @@ const stories = [
       }
     ],
     "interviewVideos": [],
-    "documentary": [],
+    "documentary": [
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/402cd4ca-cf1d-4846-870b-30bfd88d9bb5.mp4",
+        "caption": "Documentary Footage 01 — Behind the Debate Behind-the-scenes footage of Mary and Jane discussing opposing perspectives on the Israel–Palestine conflict and the boycott movement. Filmed by Adele Bazzi | UNFILTERED",
+        "credit": "ADEL BAZZI "
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b6c9bd44-0f9e-4cc1-b358-4522e01154f5.mp4",
+        "caption": "Documentary Footage 02 — Two Voices, Opposing Views A closer look at the discussion between two participants exploring political solidarity, consumer responsibility and the economic consequences of boycotting. Filmed by Adele Bazzi | UNFILTERED",
+        "credit": "ADEL BAZZI "
+      }
+    ],
     "sources": []
   }
 ];
