@@ -326,7 +326,56 @@ const stories = [
         ]
       }
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/0f482a81-c936-46f4-9f01-f5a63a5fc495.webp",
+        "caption": "A Divided Public Pro-Palestinian and pro-Israeli demonstrators express opposing positions during a public protest. ",
+        "credit": "Google Images ",
+        "alt": "Demonstrators express opposing positions during a public protest. "
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/ec5bb3d5-e229-47eb-a2f9-c7be7b51c76b.jpg",
+        "caption": "Standing with Israel Pro-Israeli demonstrators display banners expressing solidarity with Israel and condemning Hamas. ",
+        "credit": "Source: Google Images ",
+        "alt": "Banners expressing solidarity with Israel and condemning Hamas. "
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1a9d0cfa-2a1a-4b10-a6a5-6b50eb69a1ab.webp",
+        "caption": "Bring Them Home Demonstrators gather in solidarity with Israeli hostages, demanding their release. ",
+        "credit": "Source: Google Images",
+        "alt": "Solidarity with Israeli hostages, demanding their release. "
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/5d8e7b02-870e-4967-9b4e-5a31d319009f.jpg",
+        "caption": "A Sea of Israeli Flags A large public gathering displays Israeli flags in a collective demonstration.",
+        "credit": " Source: Google Images ",
+        "alt": " Israeli flags in a collective demonstration."
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1a8dfc65-2295-464a-be9e-86b3b140bed9.webp",
+        "caption": "Boycott as a Form of Resistance Pro-Palestinian protesters call for an economic boycott of Israel. ",
+        "credit": "Source: Google Images ",
+        "alt": " Protesters call for an economic boycott of Israel. "
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/e6ff1dd3-d4f7-415a-a9cf-8aafd766812e.jpg",
+        "caption": "The Growing Boycott Movement Boycott campaign posters target international brands amid the war in Gaza",
+        "credit": "Source: Al Jazeera News",
+        "alt": "Campaign posters target international brands amid the war in Gaza"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b067cda3-f483-4574-9ced-2b74019d1afa.webp",
+        "caption": "The Reality of War Fire and thick smoke rise among buildings during an explosion in an urban area.",
+        "credit": "Source: Google Images ",
+        "alt": "Buildings during an explosion in an urban area."
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/78e4379a-4f7b-4b27-9bfd-71b856743b26.jpg",
+        "caption": "Resistance Through Consumer Choices A wall mural calls for a boycott of Israel and encourages support for local products.",
+        "credit": "Source: Google Images",
+        "alt": " Boycott of Israel and encourages support for local products."
+      }
+    ],
     "data": [],
     "interviewVideos": [],
     "documentary": [],
