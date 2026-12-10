@@ -376,7 +376,63 @@ const stories = [
         "alt": " Boycott of Israel and encourages support for local products."
       }
     ],
-    "data": [],
+    "data": [
+      {
+        "title": "Berjaya Food: Revenue Decline Amid Boycotts",
+        "unit": "Million MYR",
+        "source": "Berjaya Food Annual Report 2024",
+        "url": "https://financialfilings.com/filings/berjaya-food-berhad/annual-report/2024/61327166/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2023",
+            "value": 1115.966
+          },
+          {
+            "label": "2024",
+            "value": 750.702
+          }
+        ]
+      },
+      {
+        "title": "McDonald's International Franchise Sales Decline",
+        "unit": "Million USD",
+        "source": "McDonald's Q3 2024 Financial Report",
+        "url": "https://financialfilings.com/filings/mcdonalds-corp/interim-quarterly-report/2024/9125891/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "Q3 2023",
+            "value": 8387
+          },
+          {
+            "label": "Q3 2024",
+            "value": 8106
+          }
+        ]
+      },
+      {
+        "title": "Israeli Imports of Turkish Goods: Impact of the Trade Embargo",
+        "unit": "Million USD",
+        "source": "Bank of Israel Annual Report 2024",
+        "url": "https://www.boi.org.il/en/communication-and-publications/press-releases/box-from-the-forthcoming-bank-of-israel-annual-report-for-2024-the-impact-of-the-turkish-embargo-on-israels-economy/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2023",
+            "value": 5271
+          },
+          {
+            "label": "2024",
+            "value": 2868
+          }
+        ]
+      },
+      {
+        "kind": "infographic",
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/7d5e4ef8-0dc5-4513-97b7-b0548247301e.png",
+        "caption": "A statistical comparison of declining business revenues, international franchise sales and Türkiye–Israel trade between 2023 and 2024.",
+        "credit": "UNFILTERED | Compiled by Adele Bazzi — AI-assisted infographic.",
+        "alt": "The figures highlight economic pressures experienced by businesses and international trade amid the Israel–Palestine conflict. However, these declines cannot be attributed entirely to consumer boycotts, and their political effectiveness remains uncertain."
+      }
+    ],
     "interviewVideos": [],
     "documentary": [],
     "sources": []
