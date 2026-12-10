@@ -4,7 +4,7 @@ const stories = [
     "category": "Healthcare",
     "status": "Not ready yet",
     "title": "Behind the perfect smile.",
-    "summary": "Behind Türkiye’s affordable dental treatments lies a growing industry that brings economic opportunities but also raises important questions about treatment quality, patient safety and long-term aftercare.",
+    "summary": "Exploring Türkiye’s booming dental tourism industry, its economic benefits, treatment quality and patient safety. What is the real price of a perfect smile?",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1c82849d-ca1b-4ae1-9138-b2906edc3ae3.png",
     "alt": "An investigation into Türkiye’s growing dental tourism industry, exploring affordable treatments, economic benefits, patient safety and the challenges behind the promise of a perfect smile. Copy",
     "credit": "By Adele Bazzi | UNFILTERED",
