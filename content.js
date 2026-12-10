@@ -279,23 +279,23 @@ const stories = [
         "person": "MARI - ALGERIAN ",
         "questions": [
           {
-            "question": "Q1. Why do you believe boycotting Israel is a moral responsibility rather than a personal choice? MARI ",
+            "question": "Q1. Why do you believe boycotting Israel is a moral responsibility rather than a personal choice? ",
             "answer": "I cannot watch innocent people suffer and continue supporting companies that I believe contribute to that suffering. For me, boycotting is a peaceful form of resistance. People cannot claim to support human rights only when it is convenient for them"
           },
           {
-            "question": " Would you sacrifice your own salary if your employer had proven financial connections with Israel? MARI",
+            "question": " Would you sacrifice your own salary if your employer had proven financial connections with Israel?",
             "answer": "If there was clear evidence that my employer was directly financing actions that harmed Palestinian civilians, I would consider leaving. I understand that losing a salary is difficult, but solidarity becomes meaningless if we are never willing to sacrifice anything."
           },
           {
-            "question": "Q3. How do you justify boycotts if innocent Turkish workers lose their jobs? MARI",
+            "question": "Q3. How do you justify boycotts if innocent Turkish workers lose their jobs? ",
             "answer": "I do not want Turkish workers to suffer. However, companies must also take responsibility for their commercial decisions. Consumers have the right to decide where their money goes. Why should consumers carry all the responsibility while corporations escape criticism?"
           },
           {
-            "question": "Q4. What would you say to Jane, who believes your boycott is ineffective? MARI",
+            "question": "Q4. What would you say to Jane, who believes your boycott is ineffective? ",
             "answer": "I would ask her what she considers effective. Should we remain silent until governments decide to act? Boycotting may not end a war immediately, but collective pressure can influence businesses and raise awareness."
           },
           {
-            "question": "Q5. Do you believe people who refuse to boycott are morally responsible for Palestinian suffering? MARI",
+            "question": "Q5. Do you believe people who refuse to boycott are morally responsible for Palestinian suffering?",
             "answer": "Not automatically. However, when people have credible evidence of harmful corporate activities and deliberately ignore it, I believe their choices deserve criticism. Nobody should be forced to boycott, but nobody should be afraid to question those decisions either."
           }
         ]
