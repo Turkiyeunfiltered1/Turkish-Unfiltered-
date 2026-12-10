@@ -215,7 +215,7 @@ const stories = [
       "faculty": "Communication",
       "department": "New Media (English)",
       "year": "2026–2027",
-      "advisor": "",
+      "advisor": "Birsen Çetin",
       "portrait": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/82378bbb-7989-4b7a-b8c7-68f1af6cd565.jpg",
       "purpose": "UNFILTERED is a student digital journalism project created as part of the New Media graduation project at Beykent University. It explores healthcare, economic and social issues in Türkiye through original reporting, interviews, photography, video and verified information.",
       "principles": "Independent and balanced reporting. Original interviews and multimedia. Fact-checking and reliable sources. Respect for privacy and journalistic ethics."
