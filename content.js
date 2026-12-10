@@ -226,7 +226,7 @@ const stories = [
     "category": "Economy",
     "status": "Coming soon",
     "title": "Working to Survive: Is a Salary Still Enough in Türkiye?",
-    "summary": "This investigation explores Türkiye’s salary and cost-of-living crisis, focusing on how rising rent, food prices and inflation affect ordinary workers in Istanbul.\n\nThrough interviews, economic data and real-life experiences, the investigation examines the gap between salaries and living expenses, questioning whether working full-time is still enough to afford a decent life.\n\nIt raises a fundamental question: Are people working to live, or simply working to survive?",
+    "summary": "Exploring how rising prices, rent and inflation affect workers in Istanbul. Is a monthly salary still enough to live a decent life?",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/5148764f-2254-40d6-8f09-7f3b6fa87a44.png",
     "alt": "Food market",
     "credit": "Illustrative placeholder — replace with original photograph.",
