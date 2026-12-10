@@ -244,7 +244,7 @@ const stories = [
     "category": "Society",
     "status": "Coming soon",
     "title": "The Boycott Ripple: Who Really Pays the Price?",
-    "summary": "This investigation explores the economic and social impact of boycotts linked to the Israel–Palestine conflict since October 2023. It examines how consumer choices affect international brands, local businesses and workers in Türkiye.\n\nThrough a debate between two individuals with opposing views, the investigation questions whether boycotting is an effective form of solidarity or an economic weapon that may harm the wrong people.\n\nThe aim is to present both perspectives and allow readers to form their own opinions.",
+    "summary": "Exploring how boycotts linked to the Israel – Palestine conflict affect businesses, workers and consumers in Türkiye. Who really pays the price?",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/90b9cb00-1963-44c2-86af-8e92f56752b5.jpg",
     "alt": "Retail shopping shelves",
     "credit": "Illustrative placeholder — replace with original photograph.",
