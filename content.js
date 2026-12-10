@@ -436,13 +436,23 @@ const stories = [
     "interviewVideos": [],
     "documentary": [
       {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/402cd4ca-cf1d-4846-870b-30bfd88d9bb5.mp4",
-        "caption": "Documentary Footage 01 — Behind the Debate Behind-the-scenes footage of Mary and Jane discussing opposing perspectives on the Israel–Palestine conflict and the boycott movement. Filmed by Adele Bazzi | UNFILTERED",
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/7f8085e8-2e21-4a6e-ab8a-fd006331366f.mp4",
+        "caption": "Movments Across The Globe ",
+        "credit": "YOUTUBE"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/d57fde86-cf84-4586-85e6-c370e2a5e8e4.mp4",
+        "caption": "Movments Across The Globe ",
+        "credit": "YOUTUBE"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/8e5e69c9-415d-4903-a4c1-3ed273e8ae95.mp4",
+        "caption": "DURING THE DEBATE - UNFILTERED ",
         "credit": "ADEL BAZZI "
       },
       {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b6c9bd44-0f9e-4cc1-b358-4522e01154f5.mp4",
-        "caption": "Documentary Footage 02 — Two Voices, Opposing Views A closer look at the discussion between two participants exploring political solidarity, consumer responsibility and the economic consequences of boycotting. Filmed by Adele Bazzi | UNFILTERED",
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/cfd00074-be9d-4386-959e-f57a63f9a666.mp4",
+        "caption": "DURING THE DEBATE - UNFILTERED ",
         "credit": "ADEL BAZZI "
       }
     ],
