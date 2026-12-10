@@ -446,6 +446,31 @@ const stories = [
         "credit": "ADEL BAZZI "
       }
     ],
-    "sources": []
+    "sources": [
+      {
+        "title": "Berjaya Food — Annual Report 2024",
+        "url": "https://www.berjaya.com/pdf/bfood/annual-reports/bfood24.pdf"
+      },
+      {
+        "title": "McDonald’s — Q3 2024 Financial Report",
+        "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000156/mcd-20240930.htm"
+      },
+      {
+        "title": "Bank of Israel — The Impact of the Turkish Embargo on Israel’s Economy",
+        "url": "https://boi.org.il/en/communication-and-publications/press-releases/box-from-the-forthcoming-bank-of-israel-annual-report-for-2024-the-impact-of-the-turkish-embargo-on-israels-economy/"
+      },
+      {
+        "title": "Reuters — Turkish Parliament Removes Brands Over Alleged Israel Support",
+        "url": "https://finance.yahoo.com/news/turkish-parliament-removes-brands-menu-124414097.html"
+      },
+      {
+        "title": "İLKE Foundation — Consumer Boycott Research Report",
+        "url": "https://ilke.org.tr/files/netstk/50/web/115/5246/dosyalar/boykot_raporu_en.pdf"
+      },
+      {
+        "title": "Cogent Social Sciences — Research on Boycotts and Misinformation",
+        "url": "https://doi.org/10.1080/23311886.2025.2538728"
+      }
+    ]
   }
 ];
