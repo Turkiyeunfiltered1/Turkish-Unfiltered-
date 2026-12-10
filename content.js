@@ -274,7 +274,58 @@ const stories = [
       "Social media has made boycott campaigns easier to organise and spread. A single video, photograph or post can reach thousands of consumers within hours.",
       "However, not every claim shared online is accurate. Companies may appear on boycott lists without clear evidence"
     ],
-    "voices": [],
+    "voices": [
+      {
+        "person": "MARI - ALGERIAN ",
+        "questions": [
+          {
+            "question": "Q1. Why do you believe boycotting Israel is a moral responsibility rather than a personal choice? MARI ",
+            "answer": "I cannot watch innocent people suffer and continue supporting companies that I believe contribute to that suffering. For me, boycotting is a peaceful form of resistance. People cannot claim to support human rights only when it is convenient for them"
+          },
+          {
+            "question": " Would you sacrifice your own salary if your employer had proven financial connections with Israel? MARI",
+            "answer": "If there was clear evidence that my employer was directly financing actions that harmed Palestinian civilians, I would consider leaving. I understand that losing a salary is difficult, but solidarity becomes meaningless if we are never willing to sacrifice anything."
+          },
+          {
+            "question": "Q3. How do you justify boycotts if innocent Turkish workers lose their jobs? MARI",
+            "answer": "I do not want Turkish workers to suffer. However, companies must also take responsibility for their commercial decisions. Consumers have the right to decide where their money goes. Why should consumers carry all the responsibility while corporations escape criticism?"
+          },
+          {
+            "question": "Q4. What would you say to Jane, who believes your boycott is ineffective? MARI",
+            "answer": "I would ask her what she considers effective. Should we remain silent until governments decide to act? Boycotting may not end a war immediately, but collective pressure can influence businesses and raise awareness."
+          },
+          {
+            "question": "Q5. Do you believe people who refuse to boycott are morally responsible for Palestinian suffering? MARI",
+            "answer": "Not automatically. However, when people have credible evidence of harmful corporate activities and deliberately ignore it, I believe their choices deserve criticism. Nobody should be forced to boycott, but nobody should be afraid to question those decisions either."
+          }
+        ]
+      },
+      {
+        "person": "JANE - MOROCAN ",
+        "questions": [
+          {
+            "question": "Q1. How can you defend your support for Israel despite the suffering of Palestinian civilians?",
+            "answer": " Supporting Israel does not mean celebrating Palestinian suffering. I support Israel's right to exist and protect its citizens, but I do not automatically defend every government decision. Palestinian civilians also deserve safety, dignity and human rights."
+          },
+          {
+            "question": "Q2. If a company was proven to finance military actions harming innocent civilians, would you still buy its products?",
+            "answer": "I would reconsider my purchases if there was credible evidence. My problem is with people spreading accusations without proof. I refuse to let social media decide which companies I should hate or which products I should buy."
+          },
+          {
+            "question": "Q3. Do you believe the boycott movement is hypocritical?",
+            "answer": "Some participants appear selective about which human rights violations deserve attention. I also find it contradictory when people demand economic sacrifices from others but refuse to make similar sacrifices themselves. Activism should be consistent."
+          },
+          {
+            "question": "Q4. What would you say directly to Mary about her boycott campaign?",
+            "answer": "I would tell her that good intentions do not guarantee good results. If her campaign destroys the livelihood of a Turkish worker without influencing Israeli policy, what has she achieved? She should demonstrate the effectiveness of her actions rather than questioning my morality."
+          },
+          {
+            "question": "Q5. If you were a Palestinian civilian living in Gaza, would you still oppose the boycott?",
+            "answer": "My personal experience would probably change my perspective. However, I would still want solutions that produce meaningful results. I believe humanitarian assistance, diplomacy and targeted political pressure can be more constructive than indiscriminate economic boycotts."
+          }
+        ]
+      }
+    ],
     "gallery": [],
     "data": [],
     "interviewVideos": [],
