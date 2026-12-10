@@ -182,5 +182,35 @@ function enhanceMedia(){const panel=app.querySelector('#panel');if(!panel||!pane
 new MutationObserver(enhanceMedia).observe(app,{childList:true,subtree:true});enhanceMedia();
 })();
 </script>
+
+<!-- UNFILTERED 6.5 — Journalism in Numbers -->
+<style>
+#app > .lead > article > .uf65-numbers{margin-top:34px;padding:18px 0 12px;border-top:2px solid currentColor;border-bottom:1px solid #8886}
+.uf65-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;font:bold 11px/1.5 Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase}
+.uf65-heading strong{color:#a51e26}.dark-mode .uf65-heading strong,.dark-mode .uf65-metric:first-child .uf65-value{color:#ff8589}
+.uf65-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0;gap:0}
+.uf65-metric{padding:14px 16px 14px 0;border-bottom:1px solid #8885;transition:background .2s}
+.uf65-metric:nth-child(even){border-left:1px solid #8885;padding-left:20px}.uf65-metric:nth-child(n+3){border-bottom:0}
+.uf65-metric:hover{background:#8881}.uf65-value{display:block;font:bold clamp(30px,4vw,48px)/1 Georgia,serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-bottom:7px}.uf65-metric:first-child .uf65-value{color:#a51e26}
+.uf65-label{display:block;font:bold 16px/1.3 Georgia,serif}.uf65-description{display:block;font:12px/1.5 Arial,sans-serif;opacity:.75;margin-top:4px}.uf65-foot{border-top:1px solid #8885;padding-top:10px;font:10px/1.5 Arial,sans-serif;letter-spacing:1px;text-align:center}
+@media(max-width:700px){#app > .lead > article > .uf65-numbers{margin-top:26px}.uf65-metric:nth-child(even){padding-left:12px}.uf65-heading{letter-spacing:.6px}.uf65-label{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.uf65-metric{transition:none}}
+</style>
+<script>
+(function(){
+ const app=document.getElementById('app');
+ function addNumbers(){
+  const lead=app.querySelector(':scope > .lead > article');
+  if(!lead||lead.querySelector('.uf65-numbers'))return;
+  const section=document.createElement('section');section.className='uf65-numbers';section.setAttribute('aria-label','UNFILTERED in numbers');
+  section.innerHTML=`<div class="uf65-heading"><strong>● UNFILTERED IN NUMBERS</strong><span>2026–2027</span></div><div class="uf65-grid"><div class="uf65-metric"><span class="uf65-value" data-count="3">03</span><strong class="uf65-label">Investigations</strong><span class="uf65-description">Three stories shaping Türkiye.</span></div><div class="uf65-metric"><span class="uf65-value" data-count="6">06</span><strong class="uf65-label">Planned interviews</strong><span class="uf65-description">Real voices. Different perspectives.</span></div><div class="uf65-metric"><span class="uf65-value" data-count="1">01</span><strong class="uf65-label">Student journalist</strong><span class="uf65-description">Independent reporting.</span></div><div class="uf65-metric"><span class="uf65-value">100%</span><strong class="uf65-label">Editorial commitment</strong><span class="uf65-description">A commitment to independent journalism.</span></div></div><div class="uf65-foot">UNFILTERED. — BEYOND THE HEADLINES.</div>`;
+  lead.append(section);
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const observer=new IntersectionObserver(entries=>{if(!entries.some(e=>e.isIntersecting))return;observer.disconnect();const values=[...section.querySelectorAll('[data-count]')];const start=performance.now();function tick(now){const progress=Math.min(1,(now-start)/650);values.forEach(el=>el.textContent=String(Math.round(Number(el.dataset.count)*progress)).padStart(2,'0'));if(progress<1&&section.isConnected)requestAnimationFrame(tick);}requestAnimationFrame(tick);},{threshold:.2});observer.observe(section);
+ }
+ window.addEventListener('hashchange',addNumbers);addNumbers();
+})();
+</script>
+
 </body>
 </html>
