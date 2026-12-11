@@ -161,7 +161,7 @@ const stories = [
     ],
     "interviewVideos": [
       {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b607cc63-8943-48ed-82a2-7d7b94c93691.mp4",
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/ADEL%20AND%20RHITA.mp4",
         "caption": "An exclusive interview with a dental clinic manager exploring Türkiye’s dental tourism industry, economic impact, treatment quality and the challenges of international patient care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       },
