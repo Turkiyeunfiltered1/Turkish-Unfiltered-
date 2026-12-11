@@ -433,7 +433,13 @@ const stories = [
         "alt": "The figures highlight economic pressures experienced by businesses and international trade amid the Israel–Palestine conflict. However, these declines cannot be attributed entirely to consumer boycotts, and their political effectiveness remains uncertain."
       }
     ],
-    "interviewVideos": [],
+    "interviewVideos": [
+      {
+        "src": "https://pub-7250abb1a050409bacf270fd877e7c69.r2.dev/BOYCOT.mp4",
+        "caption": "Mary and Jane engage in a debate about the Israel–Palestine boycott movement, challenging each other's perspectives on political solidarity, moral responsibility and the economic consequences of consumer boycotts.",
+        "credit": "Moderated and filmed by Adele Bazzi | UNFILTERED — Beyond the Headlines."
+      }
+    ],
     "documentary": [
       {
         "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/7f8085e8-2e21-4a6e-ab8a-fd006331366f.mp4",
