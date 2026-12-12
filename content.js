@@ -178,17 +178,7 @@ const stories = [
     ],
     "documentary": [
       {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/eb5ab8ea-10a4-4417-891f-b54b95a57038.mp4",
-        "caption": "An inside look at a dental clinic in Istanbul, showcasing the clinical environment, treatment facilities and infrastructure behind Türkiye’s growing dental tourism industry.",
-        "credit": "Filmed by Adele Bazzi | UNFILTERED."
-      },
-      {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/dfbb7080-e10d-439f-b8bf-c0eb6b4fcf4f.mp4",
-        "caption": "An inside look at a dental clinic in Istanbul, showcasing the clinical environment, treatment facilities and infrastructure behind Türkiye’s growing dental tourism industry.",
-        "credit": "Filmed by Adele Bazzi | UNFILTERED."
-      },
-      {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/e8c934fe-33ed-4995-a012-855d5a5209e6.mp4",
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/202612121505.mp4",
         "caption": "An inside look at a dental clinic in Istanbul, showcasing the clinical environment, treatment facilities and infrastructure behind Türkiye’s growing dental tourism industry.",
         "credit": "Filmed by Adele Bazzi | UNFILTERED."
       }
