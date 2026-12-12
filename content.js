@@ -166,7 +166,7 @@ const stories = [
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       },
       {
-        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/patient-interview.mp4%20(2).mp4",
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/una.mp4",
         "caption": "An international patient shares their personal experience with dental treatment in Türkiye, discussing affordability, trust, treatment expectations and quality of care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       },
