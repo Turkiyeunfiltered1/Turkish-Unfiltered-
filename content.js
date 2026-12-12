@@ -174,11 +174,6 @@ const stories = [
         "src": "https://unfiltered-video.adelsalibi16.workers.dev/kate.mp4",
         "caption": "An international patient shares their personal experience with dental treatment in Türkiye, discussing affordability, trust, treatment expectations and quality of care.",
         "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
-      },
-      {
-        "src": "",
-        "caption": "An international patient shares their personal experience with dental treatment in Türkiye, discussing affordability, trust, treatment expectations and quality of care.",
-        "credit": "Interviewed and filmed by Adele Bazzi | UNFILTERED."
       }
     ],
     "documentary": [
