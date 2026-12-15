@@ -527,38 +527,6 @@ const stories = [
           "caption": "An overview of consumer boycott participation and recent campaign activities in Türkiye during 2026.",
           "credit": "KONDA — January 2026 Barometer and BoycoPact campaign records, November–December 2026.",
           "alt": "Statistical infographic showing reported boycott participation and recent campaign listings in Istanbul, Çorum and Siirt."
-        },
-        {
-          "title": "Beyond Türkiye: Are Boycotted Businesses Recovering?",
-          "unit": "Million MYR",
-          "source": "Berjaya Food — Quarterly Financial Report, 30 September 2026.",
-          "url": "https://www.berjaya.com/pdf/bfood/quarterly-reports/bfood_q1_2027.pdf?utm_source=chatgpt.com#page=9",
-          "values": [
-            {
-              "label": "September 2025 — Pre-tax loss",
-              "value": 15.49
-            },
-            {
-              "label": "September 2026 — Pre-tax loss",
-              "value": 5.64
-            }
-          ]
-        },
-        {
-          "title": "Berjaya Food — Quarterly Revenue Comparison",
-          "unit": "Million MYR",
-          "source": "Berjaya Food — September 2026 Quarterly Financial Report.",
-          "url": "https://www.berjaya.com/berjaya-food/?utm_source=chatgpt.com",
-          "values": [
-            {
-              "label": "September 2025 — Revenue",
-              "value": 128.25
-            },
-            {
-              "label": "September 2026 — Revenue",
-              "value": 128.54
-            }
-          ]
         }
       ],
       "gallery": [],
@@ -580,6 +548,84 @@ const stories = [
           "url": "https://boycopact.com/tr/istanbul/actions?utm_source=chatgpt.com"
         }
       ]
-    }
+    },
+    "latestUpdates": [
+      {
+        "title": "Three Years Later: Is the Boycott Still Alive?",
+        "date": "15 December 2026",
+        "article": [
+          "More than three years after the boycott movement gained international attention in October 2023, campaigns supporting Palestine continue in Türkiye. Recent demonstrations and consumer research show that boycotting remains part of public and political life.",
+          "*Boycotts continue in December 2026*",
+          "On 14 December 2026, Çınar'ın Sesi reported that university students in Siirt had organised a protest outside Starbucks at Siirt Park Shopping Mall. The students announced plans to continue their demonstrations every Sunday.",
+          "The BoycoPact campaign platform also lists boycott activities in Çengelköy, Sarıyer, Çorum and Siirt during November and December 2026.",
+          "*What do the statistics reveal?*",
+          "According to KONDA's January 2026 report, political boycott movements reached 41% of Turkish society. However, this figure includes different political boycott movements, not only those supporting Palestine.",
+          "*Is the movement losing its influence?*",
+          "Recent demonstrations show that organised boycott campaigns remain active. However, the existence of protests does not necessarily mean that consumer participation is growing or that companies are experiencing greater financial losses.",
+          "Three years later, the boycott movement continues. The bigger question is whether long-term consumer pressure can produce meaningful political and economic change."
+        ],
+        "data": [
+          {
+            "title": "Consumer Boycott Participation in Türkiye — 2026",
+            "unit": "%",
+            "source": "KONDA — January 2026 Barometer, published 31 January 2026. Includes all political boycott movements.",
+            "url": "Population reached by boycott movements",
+            "values": [
+              {
+                "label": "Population reached by boycott movements",
+                "value": 41
+              }
+            ]
+          },
+          {
+            "title": "Recent Boycott Vigils in Türkiye — November–December 2026",
+            "unit": "Vigil listings",
+            "source": "BoycoPact campaign records, accessed 15 December 2026. Selected recent listings, not a nationwide count.",
+            "url": "https://boycopact.com/tr/actions?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Istanbul",
+                "value": 2
+              },
+              {
+                "label": "Çorum",
+                "value": 1
+              },
+              {
+                "label": "Çorum",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "kind": "infographic",
+            "title": "Boycott in Türkiye: The Numbers Today",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/044c8002-2432-45c7-b778-53ac5d49f2ff.png",
+            "caption": "An overview of consumer boycott participation and recent campaign activities in Türkiye during 2026.",
+            "credit": "KONDA — January 2026 Barometer and BoycoPact campaign records, November–December 2026.",
+            "alt": "Statistical infographic showing reported boycott participation and recent campaign listings in Istanbul, Çorum and Siirt."
+          }
+        ],
+        "gallery": [],
+        "sources": [
+          {
+            "title": "KONDA — Current Status of Boycotts in Türkiye (2026)",
+            "url": "https://kontent.konda.com.tr/report/YToyOntzOjE6InIiO2k6Mzk2O3M6MToicyI7aTozMDYzO30/preview?l=tr&utm_source=chatgpt.com"
+          },
+          {
+            "title": "Çınar'ın Sesi — Siirt University Students Launch Weekly Starbucks Boycott Protests",
+            "url": "https://www.cinarinsesi.com/service/amp/siirtte-ogrenciler-starbucks-onunde-boykot-baslatti-eylemler-her-hafta-surecek-304440h.htm?utm_source=chatgpt.com"
+          },
+          {
+            "title": "BoycoPact — Ongoing Boycott Campaigns Across Türkiye",
+            "url": "https://boycopact.com/actions?utm_source=chatgpt.com"
+          },
+          {
+            "title": "BoycoPact — Continuing Boycott Activities in Istanbul",
+            "url": "https://boycopact.com/tr/istanbul/actions?utm_source=chatgpt.com"
+          }
+        ]
+      }
+    ]
   }
 ];
