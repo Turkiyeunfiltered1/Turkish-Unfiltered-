@@ -251,7 +251,150 @@ const stories = [
       "portrait": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/82378bbb-7989-4b7a-b8c7-68f1af6cd565.jpg",
       "purpose": "UNFILTERED is a student digital journalism project created as part of the New Media graduation project at Beykent University. It explores healthcare, economic and social issues in Türkiye through original reporting, interviews, photography, video and verified information.",
       "principles": "Independent and balanced reporting. Original interviews and multimedia. Fact-checking and reliable sources. Respect for privacy and journalistic ethics."
-    }
+    },
+    "latestUpdates": [
+      {
+        "title": "The Future of Turkish Dental Tourism",
+        "draft": true,
+        "date": "15 December 2026",
+        "article": [
+          "## Beyond the Perfect Smile: What Comes Next?",
+          "Türkiye's health tourism industry has experienced significant growth over the past decade. Dental treatment has become part of this international market, attracting patients looking for affordable healthcare abroad.",
+          "## Fewer Visitors, Stable Revenue",
+          "Figures reported for 2025 indicate that health-related visits declined by approximately 7.2% compared with 2024. However, annual health tourism revenue remained close to $3.02 billion.",
+          "This suggests that attracting more visitors is not the only way the industry can maintain its economic performance.",
+          "## The Challenge of International Trust",
+          "The future of dental tourism depends on more than competitive prices. Treatment quality, patient safety, transparent communication and long-term aftercare are equally important.",
+          "British government travel advice encourages patients considering treatment in Türkiye to conduct independent research and consult their own healthcare professionals before travelling.",
+          "## Looking Ahead",
+          "As international competition increases, Turkish dental clinics face an important challenge: maintaining affordability while protecting treatment standards and patient confidence.",
+          "The future of the industry may depend not simply on how many patients arrive, but on how many return home satisfied with their treatment."
+        ],
+        "data": [
+          {
+            "title": "Health Tourism Visitors in Türkiye — 2023–202",
+            "unit": "Visitors",
+            "source": "USHAŞ / Reported 2025 industry figures",
+            "url": "https://www.picco.com.tr/en/turkey-health-tourism-statistics/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "2023",
+                "value": 1538643
+              },
+              {
+                "label": "2024",
+                "value": 1506442
+              },
+              {
+                "label": "2025",
+                "value": 1398580
+              }
+            ]
+          },
+          {
+            "title": "Health Tourism Revenue — 2023–2025",
+            "unit": "Million USD",
+            "source": "USHAŞ / Reported 2025 industry figures",
+            "url": "https://www.picco.com.tr/en/turkey-health-tourism-statistics/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "2023",
+                "value": 3006.092
+              },
+              {
+                "label": "2024",
+                "value": 3022.957
+              },
+              {
+                "label": "2025",
+                "value": 3022.452
+              }
+            ]
+          },
+          {
+            "title": "Estimated Health Tourism Revenue per Visitor",
+            "unit": "USD",
+            "source": "UNFILTERED calculations based on reported USHAŞ figures",
+            "url": "https://www.picco.com.tr/en/turkey-health-tourism-statistics/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "2023",
+                "value": 1953.73
+              },
+              {
+                "label": "2024",
+                "value": 2006.69
+              },
+              {
+                "label": "2025",
+                "value": 2161.09
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "Modern dental facilities in Türkiye.",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/c2e75a33-c4aa-497e-88a2-7b9ee91e9717.jpg",
+            "caption": "Modern dental facilities in Türkiye.",
+            "credit": "Google.com",
+            "alt": "International travel plays an important role in Türkiye's health tourism industry, supporting healthcare providers, hotels and transportation services."
+          },
+          {
+            "title": "Inside Türkiye's Dental Tourism Industry",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/549b0d50-4ab6-4b70-9eb3-f0a7eeb52cc8.jpg",
+            "caption": "Inside Türkiye's Dental Tourism Industry",
+            "credit": "google.com",
+            "alt": "Modern dental treatment facilities illustrate the healthcare infrastructure supporting Türkiye's growing international dental tourism market."
+          }
+        ],
+        "sources": [
+          {
+            "title": "USHAŞ — Official Health Tourism Statistics",
+            "url": "https://www.ushas.gov.tr/en/saglik-turizmi-verileri/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "USHAŞ — 2024 Annual Activity Report",
+            "url": "https://ushas.gov.tr/wp-content/uploads/2025/09/USHAS-2024-Faaliyet-Raporu-2024.pdf?utm_source=chatgpt.com#page=13"
+          },
+          {
+            "title": "UK Government — Medical Tourism and Patient Safety Advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/turkey/health?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Türkiye Health Tourism Statistics — December 2026 Analysis",
+            "url": "https://www.picco.com.tr/en/turkey-health-tourism-statistics/?utm_source=chatgpt.com"
+          }
+        ]
+      },
+      {
+        "title": "Is Cheap Dentistry Worth the Risk?",
+        "draft": true,
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [],
+        "sources": []
+      },
+      {
+        "title": "The Battle for International Patients",
+        "draft": true,
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [],
+        "sources": []
+      },
+      {
+        "title": "What Happens After Patients Return Home?",
+        "draft": true,
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [],
+        "sources": []
+      }
+    ]
   },
   {
     "id": "salary",
