@@ -572,7 +572,33 @@ const stories = [
       }
     ],
     "interviewVideos": [],
-    "documentary": [],
+    "documentary": [
+      {
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/SALATY%20REPORT%201.mp4",
+        "caption": "Thousands protest against rising living costs in Istanbul, demanding better wages and financial security.",
+        "credit": "Reuters — News footage."
+      },
+      {
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/REPORT%202.mp4",
+        "caption": "Turkish mine workers protest over unpaid wages and employment benefits.",
+        "credit": "Reuters — News footage."
+      },
+      {
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/REPORT%203.mp4",
+        "caption": "Workers protest against Türkiye's 2026 minimum wage, expressing concerns about rising living expenses.",
+        "credit": "ANKA News Agency."
+      },
+      {
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/report%206.mp4",
+        "caption": "Workers share their experiences of insufficient salaries and increasing financial pressure.",
+        "credit": "Mezopotamya Agency."
+      },
+      {
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/report%204.mp4?utm_source=chatgpt.com",
+        "caption": "This is Report 4 from our earlier list. Confirm the agency credit against the original video before publishing.",
+        "credit": "ANKA News Agency — Original news footage."
+      }
+    ],
     "sources": []
   },
   {
