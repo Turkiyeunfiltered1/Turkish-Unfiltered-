@@ -527,6 +527,38 @@ const stories = [
           "caption": "An overview of consumer boycott participation and recent campaign activities in Türkiye during 2026.",
           "credit": "KONDA — January 2026 Barometer and BoycoPact campaign records, November–December 2026.",
           "alt": "Statistical infographic showing reported boycott participation and recent campaign listings in Istanbul, Çorum and Siirt."
+        },
+        {
+          "title": "Beyond Türkiye: Are Boycotted Businesses Recovering?",
+          "unit": "Million MYR",
+          "source": "Berjaya Food — Quarterly Financial Report, 30 September 2026.",
+          "url": "https://www.berjaya.com/pdf/bfood/quarterly-reports/bfood_q1_2027.pdf?utm_source=chatgpt.com#page=9",
+          "values": [
+            {
+              "label": "September 2025 — Pre-tax loss",
+              "value": 15.49
+            },
+            {
+              "label": "September 2026 — Pre-tax loss",
+              "value": 5.64
+            }
+          ]
+        },
+        {
+          "title": "Berjaya Food — Quarterly Revenue Comparison",
+          "unit": "Million MYR",
+          "source": "Berjaya Food — September 2026 Quarterly Financial Report.",
+          "url": "https://www.berjaya.com/berjaya-food/?utm_source=chatgpt.com",
+          "values": [
+            {
+              "label": "September 2025 — Revenue",
+              "value": 128.25
+            },
+            {
+              "label": "September 2026 — Revenue",
+              "value": 128.54
+            }
+          ]
         }
       ],
       "gallery": [],
