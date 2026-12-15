@@ -709,8 +709,8 @@ const stories = [
         ]
       },
       {
-        "title": "",
-        "date": "",
+        "title": " Boycott Campaigns Taking Place Now ",
+        "date": "15 December 2026",
         "article": [],
         "data": [],
         "gallery": [
