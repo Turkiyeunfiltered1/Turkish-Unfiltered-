@@ -521,6 +521,54 @@ const stories = [
             "value": 44.95
           }
         ]
+      },
+      {
+        "title": "Minimum Wage Growth vs. Annual Inflation — 2026",
+        "unit": "%",
+        "source": "Ministry of Labour / TÜİK",
+        "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/temmuz-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "Minimum wage increase",
+            "value": 27.01
+          },
+          {
+            "label": "November annual inflation",
+            "value": 30.08
+          }
+        ]
+      },
+      {
+        "title": "National Inflation vs. Ankara Food Cost Inflation — November 2026",
+        "unit": "%",
+        "source": "TÜRK-İŞ / TÜİK",
+        "url": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "National annual inflation",
+            "value": 30.08
+          },
+          {
+            "label": "Ankara annual food cost inflation",
+            "value": 32.45
+          }
+        ]
+      },
+      {
+        "title": "Monthly Employer Costs Without Contribution Discounts — 2025 vs. 2026",
+        "unit": "TRY (₺)",
+        "source": "Ministry of Labour and Social Security",
+        "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/temmuz-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2025",
+            "value": 30621.43
+          },
+          {
+            "label": "2026",
+            "value": 40874.63
+          }
+        ]
       }
     ],
     "interviewVideos": [],
