@@ -10,25 +10,12 @@ const stories = [
     "credit": "By Adele Bazzi | UNFILTERED",
     "byline": "UNFILTERED editorial project",
     "article": [
-      "# Behind the Perfect Smile: The Reality of Dental Tourism in Türkiye",
-      "Türkiye has become a popular destination for international patients seeking affordable dental treatment. But behind the attractive prices and promises of perfect smiles, important questions remain about quality, patient safety and long-term care.",
-      "Every year, international patients travel to Türkiye for dental treatments such as implants, crowns and veneers. Many are attracted by lower prices compared with their home countries, particularly the United Kingdom and the United States.",
-      "A growing industry",
-      "Dental tourism is more than a healthcare service. It is also an economic activity that creates employment opportunities for dentists, medical consultants, translators, hotel employees and transportation companies.",
-      "International patients contribute to the local economy by spending money on accommodation, restaurants, shopping and other services during their stay.",
-      "Why is treatment cheaper?",
-      "Lower operating costs, labour costs and currency differences can make dental treatment in Türkiye more affordable for international patients.",
-      "However, a lower price does not automatically mean lower quality. The experience of the dentist, the materials used and the patient's individual treatment needs are important factors.",
-      "The other side of the perfect smile",
-      "Social media has played a major role in promoting dental tourism. Before-and-after photographs, influencer campaigns and attractive treatment packages encourage patients to travel abroad.",
-      "However, these advertisements do not always explain the possible complications, recovery process or long-term responsibilities of dental treatment.",
-      "Some patients may also face difficulties finding a dentist in their home country willing to manage complications from treatment performed abroad. This raises questions about professional responsibility and international aftercare.",
-      "Healthcare or business?",
-      "As competition between dental clinics increases, an important question emerges: are patients receiving treatments based entirely on their medical needs, or can commercial pressure influence treatment recommendations?",
-      "The challenge is finding a balance between economic growth, business interests and responsible healthcare.",
-      "Beyond the price",
-      "Dental tourism offers opportunities for both international patients and the Turkish economy. However, its long-term success depends on transparency, patient safety, ethical treatment and reliable aftercare.",
-      "A perfect smile should not only look good in a photograph. It should also protect the patient's health for years to come."
+      "## Fewer Visitors, Higher Spending: The Reality of Health Tourism in 2026",
+      "Türkiye has become an important destination for international medical treatment, including dental care.",
+      "In 2025, Türkiye recorded approximately 1.4 million health-related visits and $3.02 billion in health expenditure by visitors.",
+      "However, recent figures reveal an interesting change. Between July and September 2026, health expenditure by visitors increased by 23.6% compared with the same period in 2025, according to the Turkish Statistical Institute.",
+      "The economic benefits of medical tourism extend beyond clinics. International patients also create demand for hotels, transportation, restaurants and translation services.",
+      "However, financial growth does not automatically guarantee treatment quality. Patient safety, transparent pricing and long-term aftercare remain important concerns for the industry."
     ],
     "voices": [
       {
@@ -157,6 +144,66 @@ const stories = [
         "caption": "Türkiye’s Health Tourism Industry in Numbers",
         "credit": "UNFILTERED | USHAŞ & TÜİK statistics.",
         "alt": "Türkiye’s Health Tourism Industry in Numbers"
+      },
+      {
+        "title": "Health Tourism Visitors in Türkiye — 2019–2025",
+        "unit": "Health Tourism Visitors in Türkiye — 2019–2025",
+        "source": "USHAŞ and Med Panorama — Health Tourism Market Data",
+        "url": "https://medpanorama.com/en/market-data?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2019",
+            "value": 756926
+          },
+          {
+            "label": "2020",
+            "value": 435691
+          },
+          {
+            "label": "2021",
+            "value": 729592
+          },
+          {
+            "label": "2022",
+            "value": 1381807
+          },
+          {
+            "label": "2023",
+            "value": 1538643
+          },
+          {
+            "label": "2024",
+            "value": 1506442
+          },
+          {
+            "label": "2024",
+            "value": 1506443
+          },
+          {
+            "label": "2025",
+            "value": 1398580
+          }
+        ]
+      },
+      {
+        "title": "Fewer Visitors, Higher Average Spending",
+        "unit": "USD per visitor",
+        "source": "Med Panorama — Calculations based on USHAŞ annual data",
+        "url": "https://medpanorama.com/gundem/saglik-turizmi-geliri-uc-milyar-dolarda-sabit-ziyaretci-sayisi-dustu?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2023",
+            "value": 1954
+          },
+          {
+            "label": "2024",
+            "value": 2007
+          },
+          {
+            "label": "2025",
+            "value": 2161
+          }
+        ]
       }
     ],
     "interviewVideos": [
