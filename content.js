@@ -625,6 +625,88 @@ const stories = [
             "url": "https://boycopact.com/tr/istanbul/actions?utm_source=chatgpt.com"
           }
         ]
+      },
+      {
+        "title": "Beyond Türkiye: Is the Global Boycott Losing Its Power?",
+        "date": "15 December 2026",
+        "article": [
+          "More than three years after the boycott movement gained international attention in October 2023, questions remain about its long-term economic and political influence.",
+          "Signs of recovery in Malaysia",
+          "Malaysia offers an interesting example of how businesses are responding to economic pressure.",
+          "On 25 November 2026, Berjaya Food, the company operating Starbucks in Malaysia, published its latest quarterly financial results.",
+          "The company's pre-tax losses decreased from RM15.49 million in September 2025 to RM5.64 million in September 2026, representing a reduction of approximately 64%.",
+          "Are consumers returning?",
+          "According to the company's financial report, sales at existing Starbucks stores in Malaysia improved despite the company operating fewer stores.",
+          "However, the financial improvement was also connected to lower operating costs and changes in business operations.",
+          "## Is the boycott losing its influence?",
+          "The recovery of one company does not mean that the international boycott movement has ended.",
+          "Boycotts remain a form of political and economic pressure, but their impact can differ between countries, businesses and industries.",
+          "Three years later, the main question remains: can consumer activism create lasting political change, or will businesses eventually adapt to the pressure?",
+          "International campaigns continue",
+          "In November 2026, the BDS movement continued publishing calls for cultural boycotts, including campaigns involving international film festivals. A European conference was also scheduled in Barcelona from 18 to 20 November, bringing together campaign organisations to discuss future strategies.",
+          "These developments show that organised boycott efforts continue, even as some businesses report signs of financial recovery."
+        ],
+        "data": [
+          {
+            "title": "Berjaya Food: Signs of Financial Recovery",
+            "unit": "Million MYR",
+            "source": "Berjaya Food — Quarterly Financial Report, November 2026",
+            "url": "https://www.berjaya.com/pdf/bfood/quarterly-reports/bfood_q1_2027.pdf?utm_source=chatgpt.com#page=9",
+            "values": [
+              {
+                "label": "September 2025",
+                "value": 15.49
+              },
+              {
+                "label": "September 2026 Copy",
+                "value": 5.64
+              }
+            ]
+          },
+          {
+            "title": "Berjaya Food: Quarterly Revenue",
+            "unit": "Million MYR",
+            "source": "Berjaya Food — Quarterly Financial Report, November 2026",
+            "url": "https://www.berjaya.com/pdf/bfood/quarterly-reports/bfood_q1_2027.pdf?utm_source=chatgpt.com#page=9",
+            "values": [
+              {
+                "label": "September 2025",
+                "value": 128.25
+              },
+              {
+                "label": "September 2026 ",
+                "value": 128.54
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "The Global Boycott: Signs of Recovery?",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/2c9d098b-24fe-4e27-b7cd-50d79c9e8f6a.png",
+            "caption": "A comparison of Berjaya Food’s quarterly financial losses and revenue between September 2025 and September 2026.",
+            "credit": "UNFILTERED | Adele Bazzi — AI-assisted infographic.",
+            "alt": "Two statistical charts comparing financial losses and quarterly revenue in Malaysia."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Berjaya Food — Official Financial Report, November 2026",
+            "url": "https://www.berjaya.com/pdf/bfood/quarterly-reports/bfood_q1_2027.pdf?utm_source=chatgpt.com#page=9"
+          },
+          {
+            "title": "The Star — Berjaya Food's Financial Recovery",
+            "url": "https://www.thestar.com.my/business/business-news/2026/11/25/berjaya-food-narrows-1q-net-loss-to-rm466mil?utm_source=chatgpt.com"
+          },
+          {
+            "title": "BDS Movement — International Campaign Updates",
+            "url": "https://www.bdsmovement.net/news?utm_source=chatgpt.com"
+          },
+          {
+            "title": "BDS — European Conference, November 2026",
+            "url": "https://bdsmovement.net/sites/default/files/2026-10/BDS20%20Press%20Kit%20Draft%20English_29102026.pdf?utm_source=chatgpt.com#page=2"
+          }
+        ]
       }
     ]
   }
