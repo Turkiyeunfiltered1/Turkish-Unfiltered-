@@ -599,7 +599,60 @@ const stories = [
         "credit": "ANKA News Agency — Original news footage."
       }
     ],
-    "sources": []
+    "sources": [
+      {
+        "title": "Ministry of Labour — 2026 Minimum Wage and Employer Costs",
+        "url": "https://csgb.gov.tr/tr/poco-pages/asgari-ucret/?utm_source=chatgpt.com"
+      },
+      {
+        "title": "Ministry of Labour — Historical Wage Statistics and Annual Salary Increases",
+        "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/eylul-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com"
+      },
+      {
+        "title": "Central Bank of Türkiye — Historical and Current Inflation Statistics",
+        "url": "https://tcmb.gov.tr/wps/wcm/connect/EN/TCMB%2BEN/Main%2BMenu/Statistics/Inflation%2BData?utm_source=chatgpt.com"
+      },
+      {
+        "title": "TÜRK-İŞ — Hunger, Poverty and Living Costs, November 2026",
+        "url": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/?utm_source=chatgpt.com"
+      },
+      {
+        "title": "TÜRK-İŞ — November 2026 Full Statistical Report (PDF)",
+        "url": "https://www.turkis.org.tr/storage/2026/11/AYA_2026-11.pdf?utm_source=chatgpt.com#page=1"
+      },
+      {
+        "title": "TÜİK — Consumer Price Index and Essential Expenses, November 2026",
+        "url": "https://veriportali.tuik.gov.tr/en/press/58299?utm_source=chatgpt.com"
+      },
+      {
+        "title": "OECD — Türkiye's Inflation in an International Perspective",
+        "url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/02/consumer-prices-oecd-updated-9-february-2026.html?utm_source=chatgpt.com"
+      },
+      {
+        "title": "World Bank — International Consumer Price Inflation Database",
+        "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"
+      },
+      {
+        "title": "Reuters — Thousands Protest Against Rising Costs and Working Conditions",
+        "url": "https://www.reutersconnect.com/item/thousands-of-turkish-leftists-protest-against-rising-costs-working-conditions/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMjAwNzI5MTEyMDI2UlAx?utm_source=chatgpt.com"
+      },
+      {
+        "title": "Deutsche Welle — Istanbul Workers Protest Against Low Wages",
+        "url": "https://amp.dw.com/tr/sendikalardan-kartalda-ortak-eylem-g%C3%BCndem-fon-krizi-ve-asgari-%C3%BCcret/a-80090770?utm_source=chatgpt.com"
+      },
+      {
+        "title": "ANKA News Agency — Workers Demand a Decent Living Wage",
+        "url": "https://ankahaber.net/haber/101-kurumdan-29-kasim-da-kartal-da-miting-cagrisi-edc610aa?utm_source=chatgpt.com"
+      },
+      {
+        "title": "Bloomberg HT — Türkiye's Rising Poverty Threshold",
+        "url": "https://www.bloomberght.com/turk-is-yoksulluk-siniri-128-bin-690-tlye-yukseldi-3796049?utm_source=chatgpt.com"
+      },
+      {
+        "title": "Habertürk — Türkiye's Increasing Cost of Living",
+        "url": "https://www.haberturk.com/ekonomi/turk-is-acikladi-yoksulluk-siniri-130-bin-tl-ye-yaklasti-3931143?utm_source=chatgpt.com"
+      }
+    ]
   },
   {
     "id": "boycott",
