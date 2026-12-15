@@ -258,15 +258,271 @@ const stories = [
     "category": "Economy",
     "status": "Not ready yet - ADEL BAZZI ",
     "title": "Working to Survive: Is a Salary Still Enough in Türkiye?",
-    "summary": "Exploring how rising prices, rent and inflation affect workers in Istanbul. Is a monthly salary still enough to live a decent life?",
+    "summary": "Rising living costs, financial insecurity and the growing gap between what employees earn and what they need to survive.",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/5148764f-2254-40d6-8f09-7f3b6fa87a44.png",
-    "alt": "Food market",
-    "credit": "Illustrative placeholder — replace with original photograph.",
-    "byline": "ADEL BAZZI - UNFILTERED",
-    "article": [],
+    "alt": "An investigation into Türkiye's growing salary crisis, rising living costs and declining purchasing power. Through economic data and a debate between HR and employees, UNFILTERED explores whether working full-time is still enough to live a decent life — or simply a way to survive.",
+    "credit": "Written and investigated by Adele Bazzi | UNFILTERED — Beyond the Headlines.",
+    "byline": "By Adele Bazzi — UNFILTERED 15 December 2026 | Istanbul, Türkiye",
+    "article": [
+      "When payday is no longer enough",
+      "Payday is supposed to bring financial relief. However, for workers facing rising living costs, receiving a salary can simply mean paying rent, covering bills and calculating how to survive until the following month.",
+      "The salary crisis in Türkiye raises a difficult question: if a person works full-time but cannot afford a decent standard of living, is employment still providing financial security?",
+      "The numbers behind the crisis",
+      "In 2026, Türkiye's net monthly minimum wage stands at 28,075.50 Turkish lira, compared with approximately 22,104 lira in 2025.",
+      "Although this represents an increase of around 27%, rising living expenses continue to put pressure on household budgets.",
+      "According to the Confederation of Turkish Trade Unions (TÜRK-İŞ), the estimated monthly cost of living for a single worker reached 50,998.76 lira in November 2026.",
+      "This means that the minimum wage covers only around 55% of that estimated living cost.",
+      "Working below the poverty threshold",
+      "The November 2026 TÜRK-İŞ report estimated that a family of four living in Ankara needed approximately 39,508 lira per month for food alone.",
+      "When housing, transportation, education, healthcare and other essential expenses were included, the estimated household requirement reached 128,690 lira.",
+      "These figures raise serious concerns about the ability of low-income households to maintain a decent standard of living, particularly when they depend on a single salary.",
+      "The hidden cost of living in Istanbul",
+      "In a major city like Istanbul, financial pressure extends beyond food prices. Rent, transportation, electricity and everyday expenses can consume a significant part of an employee's income.",
+      "Workers facing these pressures may have to reduce their social activities, share accommodation, depend on family support or postpone important personal plans.",
+      "Saving money, buying a home or planning a family can become increasingly difficult.",
+      "The crisis is therefore not only about surviving today. It is also about losing the ability to plan for tomorrow.",
+      "Are companies paying enough?",
+      "The responsibility of employers remains one of the most controversial aspects of the salary crisis.",
+      "Companies face their own financial challenges, including operational expenses, taxes and increasing employment costs. However, employees also expect their salaries to reflect their responsibilities and the actual cost of living.",
+      "This creates a difficult conflict between business sustainability and employee welfare.",
+      "Should a company increase salaries even if doing so reduces its profits? And should employees accept financial hardship to protect the financial stability of their employers?",
+      "The fear of speaking up",
+      "Salary negotiations involve more than money. They also involve power.",
+      "Employees may hesitate to demand higher salaries because they fear damaging their professional relationships or losing their jobs.",
+      "This raises questions about whether salary negotiations are genuinely equal when one side controls employment opportunities and the other depends on a monthly income.",
+      "A healthy working environment should allow employees to discuss financial concerns without fear of unfair treatment.",
+      "A generation putting its future on hold",
+      "For young workers, financial insecurity can affect major life decisions.",
+      "Moving out of the family home, getting married, travelling or continuing higher education all require financial stability.",
+      "When most of a salary is spent on essential needs, these goals can become harder to achieve.",
+      "The consequences of the salary crisis may therefore extend beyond the economy, influencing personal relationships, mental well-being and expectations for the future.",
+      "What needs to change?",
+      "Increasing salaries is one possible response, but it is not the only solution.",
+      "Controlling inflation, improving housing affordability, protecting employee rights and creating more transparent salary policies are also important.",
+      "Employers, workers and government institutions all have different responsibilities in addressing the crisis.",
+      "The challenge is finding a balance that protects businesses without sacrificing the dignity and financial security of employees.",
+      "Working to live, or living to work?",
+      "A salary should provide more than the ability to survive until the next payday. It should allow people to build a future, maintain their dignity and participate in society.",
+      "The salary crisis in Türkiye leaves one fundamental question unanswered:",
+      "If working full-time is no longer enough to live a decent life, what exactly are people working for?",
+      "UNFILTERED — Beyond the Headlines."
+    ],
     "voices": [],
     "gallery": [],
-    "data": [],
+    "data": [
+      {
+        "title": "Minimum Wage in Türkiye — 2019–2025",
+        "unit": "TRY",
+        "source": "Ministry of Labour and Social Security",
+        "url": "https://www.csgb.gov.tr/",
+        "values": [
+          {
+            "label": "2019",
+            "value": 2020.9
+          },
+          {
+            "label": "2020",
+            "value": 2324.7
+          },
+          {
+            "label": "2021",
+            "value": 2825.9
+          },
+          {
+            "label": "January 2022",
+            "value": 4253.4
+          },
+          {
+            "label": "July 2022",
+            "value": 5500.35
+          },
+          {
+            "label": "January 2023",
+            "value": 8506.8
+          },
+          {
+            "label": "July 2023",
+            "value": 11402
+          },
+          {
+            "label": "2024",
+            "value": 17002.12
+          },
+          {
+            "label": "2025",
+            "value": 22104.67
+          },
+          {
+            "label": "2026",
+            "value": 28075.5
+          }
+        ]
+      },
+      {
+        "title": "Annual Inflation in Türkiye — 2020–2026 (November)",
+        "unit": "%",
+        "source": "Central Bank of Türkiye / TÜİK",
+        "url": "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Enflasyon%2BVerileri/Tuketici%2BFiyatlari?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "2020",
+            "value": 14.03
+          },
+          {
+            "label": "2021",
+            "value": 21.31
+          },
+          {
+            "label": "2022",
+            "value": 84.39
+          },
+          {
+            "label": "2023",
+            "value": 61.98
+          },
+          {
+            "label": "2024",
+            "value": 47.09
+          },
+          {
+            "label": "2025",
+            "value": 31.07
+          },
+          {
+            "label": "2026",
+            "value": 30.08
+          }
+        ]
+      },
+      {
+        "title": "Annual Inflation and Essential Expenses — November 2026",
+        "unit": "%",
+        "source": "TÜİK — Consumer Price Index",
+        "url": "https://veriportali.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Kasim-2026-58299&utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "General inflation",
+            "value": 30.08
+          },
+          {
+            "label": "Food and non-alcoholic beverages",
+            "value": 31.5
+          },
+          {
+            "label": "Transportation*",
+            "value": 35.03
+          },
+          {
+            "label": "Housing and utilities*",
+            "value": 39.82
+          }
+        ]
+      },
+      {
+        "title": "Monthly Evolution of Annual Inflation — 2026",
+        "unit": "%",
+        "source": "Central Bank of Türkiye / TÜİK",
+        "url": "https://tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Enflasyon%2BVerileri/Tuketici%2BFiyatlari?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "January",
+            "value": 30.65
+          },
+          {
+            "label": "February",
+            "value": 31.53
+          },
+          {
+            "label": "March",
+            "value": 30.87
+          },
+          {
+            "label": "April",
+            "value": 32.37
+          },
+          {
+            "label": "May",
+            "value": 32.61
+          },
+          {
+            "label": "June",
+            "value": 32.11
+          },
+          {
+            "label": "July",
+            "value": 31.75
+          },
+          {
+            "label": "August",
+            "value": 31.51
+          },
+          {
+            "label": "September",
+            "value": 29.73
+          },
+          {
+            "label": "October",
+            "value": 29.77
+          },
+          {
+            "label": "November",
+            "value": 30.08
+          }
+        ]
+      },
+      {
+        "title": "Minimum Wage vs. Single Worker's Living Costs — November 2026",
+        "unit": "TRY (₺)",
+        "source": "TÜRK-İŞ / Ministry of Labour",
+        "url": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "Minimum wage",
+            "value": 28075.5
+          },
+          {
+            "label": "Single worker's living costs",
+            "value": 50999
+          },
+          {
+            "label": "Financial shortfall",
+            "value": 22923.5
+          }
+        ]
+      },
+      {
+        "title": "Monthly Cost of Supporting a Family of Four in Ankara — November 2026",
+        "unit": " TRY (₺)",
+        "source": "TÜRK-İŞ",
+        "url": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "Food expenses — hunger threshold",
+            "value": 39508
+          },
+          {
+            "label": "Total living expenses — poverty threshold",
+            "value": 128690
+          }
+        ]
+      },
+      {
+        "title": "How Much of a Single Worker's Living Costs Does the Minimum Wage Cover?",
+        "unit": "%",
+        "source": "UNFILTERED calculations based on TÜRK-İŞ and Ministry of Labour data",
+        "url": "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/?utm_source=chatgpt.com",
+        "values": [
+          {
+            "label": "Covered by salary",
+            "value": 55.05
+          },
+          {
+            "label": "Uncovered expenses",
+            "value": 44.95
+          }
+        ]
+      }
+    ],
     "interviewVideos": [],
     "documentary": [],
     "sources": []
