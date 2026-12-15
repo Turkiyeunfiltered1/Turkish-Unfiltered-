@@ -255,7 +255,7 @@ const stories = [
     "latestUpdates": [
       {
         "title": "The Future of Turkish Dental Tourism",
-        "draft": true,
+        "draft": false,
         "date": "15 December 2026",
         "article": [
           "## Beyond the Perfect Smile: What Comes Next?",
