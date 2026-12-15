@@ -707,6 +707,60 @@ const stories = [
             "url": "https://bdsmovement.net/sites/default/files/2026-10/BDS20%20Press%20Kit%20Draft%20English_29102026.pdf?utm_source=chatgpt.com#page=2"
           }
         ]
+      },
+      {
+        "title": "",
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [
+          {
+            "title": "The Disney+ Boycott Campaign",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/dacfcbb6-0502-4e0a-a323-a5a93814faf1.jpg",
+            "caption": "PACBI renewed calls for a consumer boycott of Disney+ on 29 October 2026.",
+            "credit": "PACBI / BDS Movement — Official campaign material",
+            "alt": "Campaign graphic calling for a boycott of Disney+."
+          },
+          {
+            "title": "The Berlinale 2027 Boycott Campaign",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/48df620e-5519-4e6f-a6a4-aeaf44dc95c5.jpg",
+            "caption": "Film Workers for Palestine published a statement discouraging participation in Berlinale 2027.",
+            "credit": "Film Workers for Palestine / BDS Movement",
+            "alt": "Campaign material concerning the boycott of the Berlin International Film Festival."
+          },
+          {
+            "title": "Cultural Boycotts Reach Streaming Platforms",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1aad3340-f03e-4ba7-94f4-0352c0069d1b.jpg",
+            "caption": "PACBI renewed its campaign against the Israeli television series Fauda in October 2026.",
+            "credit": "PACBI / BDS Movement — Official campaign material",
+            "alt": "Campaign graphic concerning the Netflix series Fauda."
+          },
+          {
+            "title": "Palestine Solidarity Across University Campuses",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/eb6fdab0-3f08-4efa-8717-7b2f99b988f8.jpg",
+            "caption": "The 2026 Israeli Apartheid Week campaign announced international campus activities under the theme Palestine Frees Us All.",
+            "credit": "BDS Movement — Israeli Apartheid Week 2026",
+            "alt": "Official campaign poster promoting international university solidarity activities."
+          }
+        ],
+        "sources": [
+          {
+            "title": "PACBI / BDS Movement",
+            "url": "https://bdsmovement.net/"
+          },
+          {
+            "title": "Film Workers for Palestine",
+            "url": "https://bdsmovement.net/"
+          },
+          {
+            "title": "PACBI / BDS Movement",
+            "url": "https://bdsmovement.net/"
+          },
+          {
+            "title": "Israeli Apartheid Week / BDS Movement",
+            "url": "https://bdsmovement.net/"
+          }
+        ]
       }
     ]
   }
