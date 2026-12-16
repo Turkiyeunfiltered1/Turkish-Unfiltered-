@@ -1249,6 +1249,179 @@ const stories = [
         "title": "Habertürk — Türkiye's Increasing Cost of Living",
         "url": "https://www.haberturk.com/ekonomi/turk-is-acikladi-yoksulluk-siniri-130-bin-tl-ye-yaklasti-3931143?utm_source=chatgpt.com"
       }
+    ],
+    "latestUpdates": [
+      {
+        "title": "The 2027 Minimum Wage Battle",
+        "draft": false,
+        "date": "16 December 2026",
+        "article": [
+          "## The Battle Over the Next Paycheck",
+          "Türkiye has entered a new round of minimum wage negotiations as workers prepare for another year of economic uncertainty.",
+          "The discussions officially began on 9 December 2026, with a second meeting taking place on 15 December. However, disagreement over the negotiation process has already created tension between workers, employers and government representatives.",
+          "## Workers Demand 46,000 Lira",
+          "The Confederation of Turkish Trade Unions (TÜRK-İŞ) is demanding a net monthly minimum wage of 46,000 Turkish lira for 2027.",
+          "Compared with the current minimum wage of 28,075.50 lira, this would represent an increase of approximately 64%.",
+          "The union is also requesting another adjustment in July, linked to inflation, to protect workers' purchasing power throughout the year.",
+          "## Negotiations Without Workers' Representatives",
+          "TÜRK-İŞ did not participate in the first two commission meetings, objecting to the structure of the decision-making process.",
+          "The commission consists of 15 representatives, divided equally between the government, employers and workers.",
+          "The union's absence raises questions about how effectively workers' interests can be represented during negotiations that directly affect their financial future.",
+          "## The Employer's Financial Burden",
+          "Increasing salaries also creates additional expenses for businesses.",
+          "According to the Ministry of Labour and Social Security, a minimum-wage employee receives 28,075.50 lira in 2026, while the monthly cost to an employer can exceed 40,000 lira, depending on applicable social security discounts.",
+          "Employers must balance salaries with operational expenses, taxation and business sustainability.",
+          "However, workers facing financial difficulties argue that employment should provide enough income to maintain a decent standard of living.",
+          "## The Government's Difficult Decision",
+          "The government faces the challenge of protecting workers' purchasing power while maintaining employment, investment and economic stability.",
+          "A substantial wage increase could provide financial relief to employees but would also increase employment costs.",
+          "A smaller increase could reduce pressure on businesses while leaving workers struggling with everyday expenses.",
+          "## What Happens Next?",
+          "The second commission meeting concluded on 15 December, with economic reports presented by several government institutions.",
+          "The final 2027 minimum wage has not yet been confirmed in the reports reviewed for this article.",
+          "For millions of workers, the outcome will influence their ability to pay rent, purchase food and plan their financial future.",
+          "The question is no longer simply how much salaries should increase. It is whether the new minimum wage will provide genuine financial security."
+        ],
+        "data": [
+          {
+            "title": "Current Minimum Wage vs. TÜRK-İŞ Demand for 2027",
+            "unit": "TRY (₺)",
+            "source": "Hürriyet Daily News — 9 December 2026",
+            "url": "https://www.hurriyetdailynews.com/amp/turkiye-opens-2027-minimum-wage-negotiations-230349?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "2026 minimum wage",
+                "value": 28075.5
+              },
+              {
+                "label": "2027 union demand",
+                "value": 46000
+              },
+              {
+                "label": "Requested additional income",
+                "value": 17924.5
+              }
+            ]
+          },
+          {
+            "title": "Minimum Wage Growth and Proposed Increase",
+            "unit": "%",
+            "source": "Ministry of Labour / TÜRK-İŞ demand reported by Hürriyet Daily News",
+            "url": "https://www.hurriyetdailynews.com/amp/turkiye-opens-2027-minimum-wage-negotiations-230349?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Actual increase in 2026",
+                "value": 27.01
+              },
+              {
+                "label": "Requested increase for 2027",
+                "value": 63.84
+              }
+            ]
+          },
+          {
+            "title": "Monthly Minimum-Wage Employment Costs Without Contribution Discounts",
+            "unit": "TRY (₺",
+            "source": "Ministry of Labour and Social Security — September 2026 Statistical Bulletin",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/eylul-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "2025",
+                "value": 30621.43
+              },
+              {
+                "label": "2026",
+                "value": 40874.63
+              }
+            ]
+          },
+          {
+            "title": "Representation in the Minimum Wage Determination Commission",
+            "unit": "Representatives",
+            "source": "Hürriyet Daily News — December 2026",
+            "url": "https://www.hurriyetdailynews.com/amp/process-to-set-new-minimum-wage-begins-230106?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Government",
+                "value": 5
+              },
+              {
+                "label": "Employers",
+                "value": 5
+              },
+              {
+                "label": "Workers",
+                "value": 5
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "The Minimum Wage Negotiations",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/64fbb76f-199f-471b-829b-2e548c586b89.jpg",
+            "caption": "Government and employer representatives discuss the minimum wage for 2027.",
+            "credit": "AI GENERATED ",
+            "alt": "Government and employer representatives discuss the minimum wage for 2027."
+          },
+          {
+            "title": "Workers Demand Better Salaries",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/3d1c313b-0543-412d-8d5a-e27787346ef4.jpg",
+            "caption": "TÜRK-İŞ is calling for higher wages to protect workers' purchasing power.",
+            "credit": "AI GENERATED ",
+            "alt": "TÜRK-İŞ is calling for higher wages to protect workers' purchasing power."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Hürriyet Daily News — Türkiye Opens 2027 Minimum Wage Negotiations",
+            "url": "https://www.hurriyetdailynews.com/amp/turkiye-opens-2027-minimum-wage-negotiations-230349?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Ministry of Labour — Minister Meets TÜRK-İŞ Representatives",
+            "url": "https://csgb.gov.tr/cgm/haberler/09122026-1/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Ministry of Labour — Official Minimum Wage and Employer Costs",
+            "url": "https://csgb.gov.tr/tr/poco-pages/asgari-ucret/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Ministry of Labour — Historical Wage and Employment Statistics",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/eylul-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Anadolu Agency — 2027 Minimum Wage Negotiations Begin",
+            "url": "https://anadoluajansi.gov.tr/tr/gundem/yeni-asgari-ucret-icin-gorusmeler-basladi/4152585?utm_source=chatgpt.com"
+          }
+        ]
+      },
+      {
+        "title": "A Salary That Cannot Pay the Rent",
+        "draft": true,
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [],
+        "sources": []
+      },
+      {
+        "title": "Workers Take to the Streets",
+        "draft": true,
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [],
+        "sources": []
+      },
+      {
+        "title": "Employers Under Pressure",
+        "draft": true,
+        "date": "",
+        "article": [],
+        "data": [],
+        "gallery": [],
+        "sources": []
+      }
     ]
   },
   {
