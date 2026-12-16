@@ -2,7 +2,7 @@ const stories = [
   {
     "id": "dental",
     "category": "Healthcare",
-    "status": "Not ready yet - ADEL BAZZI ",
+    "status": "Published",
     "title": "Behind the perfect smile.",
     "summary": "Exploring Türkiye’s booming dental tourism industry, its economic benefits, treatment quality and patient safety. What is the real price of a perfect smile?",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1c82849d-ca1b-4ae1-9138-b2906edc3ae3.png",
@@ -853,7 +853,7 @@ const stories = [
   {
     "id": "salary",
     "category": "Economy",
-    "status": "Not ready yet - ADEL BAZZI ",
+    "status": "Published",
     "title": "Working to Survive: Is a Salary Still Enough in Türkiye?",
     "summary": "Rising living costs, financial insecurity and the growing gap between what employees earn and what they need to survive.",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/5148764f-2254-40d6-8f09-7f3b6fa87a44.png",
@@ -1966,7 +1966,7 @@ const stories = [
   {
     "id": "boycott",
     "category": "Society",
-    "status": "Not ready yet - ADEL BAZZI ",
+    "status": "Published",
     "title": "The Boycott Ripple: Who Really Pays the Price?",
     "summary": "Exploring how boycotts linked to the Israel – Palestine conflict affect businesses, workers and consumers in Türkiye. Who really pays the price?",
     "image": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/90b9cb00-1963-44c2-86af-8e92f56752b5.jpg",
