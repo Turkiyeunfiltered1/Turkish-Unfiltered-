@@ -904,8 +904,98 @@ const stories = [
       "If working full-time is no longer enough to live a decent life, what exactly are people working for?",
       "UNFILTERED — Beyond the Headlines."
     ],
-    "voices": [],
-    "gallery": [],
+    "voices": [
+      {
+        "person": "Adele Bazzi — UNFILTERED -  CHAYMA",
+        "questions": [
+          {
+            "question": "Q1. Do you feel that your salary reflects the amount of work you do?",
+            "answer": "Not really. I feel that employees are expected to work harder every year, but salaries do not always reflect that effort. Prices increase much faster than our financial comfort"
+          },
+          {
+            "question": "Q2. How has inflation changed your personal lifestyle?",
+            "answer": "I have become more careful about everything. Going out, shopping and even buying groceries require planning. Things that were once normal now feel like luxuries."
+          },
+          {
+            "question": "Q3. Do you believe employees remain in their jobs because they are satisfied or because they fear unemployment?",
+            "answer": "I think many people stay because they need financial security. Leaving a job without another opportunity is a risk that many employees cannot afford."
+          }
+        ]
+      },
+      {
+        "person": "Adele Bazzi — UNFILTERED- TARIK",
+        "questions": [
+          {
+            "question": "Q1. Can someone working full-time in Türkiye still build a financially stable future?",
+            "answer": "It is becoming increasingly difficult. Having a job does not necessarily mean having financial stability. After paying rent, bills and daily expenses, saving money can be almost impossible."
+          },
+          {
+            "question": "Q2. When companies increase their prices but employees' salaries remain unchanged, do you consider that unfair?",
+            "answer": "Yes, especially when a company is performing well financially. Employees contribute to that success, so they should also benefit from it."
+          },
+          {
+            "question": "Q3. Would you accept a better salary abroad, even if it meant leaving your life in Türkiye behind?",
+            "answer": "I would seriously consider it. People want to build a future, not spend their entire lives worrying about the next payday."
+          }
+        ]
+      },
+      {
+        "person": "Adele Bazzi — UNFILTERED -  SOHAIL",
+        "questions": [
+          {
+            "question": "Q1. What is more exhausting today: working long hours or worrying about money after work?",
+            "answer": "Worrying about money. Work eventually ends, but financial stress follows you home. It affects your personal life, motivation and mental well-being."
+          },
+          {
+            "question": "Q2. Do you think employers genuinely understand the financial struggles of their employees?",
+            "answer": "Some do, but understanding a problem and taking action are different things. Employees need practical solutions, not only sympathy."
+          },
+          {
+            "question": "Q3. Should a company that cannot provide a decent living wage continue operating?",
+            "answer": "Businesses have their own financial difficulties, but employees should not carry the entire burden. There needs to be a fair balance between business survival and workers' dignity."
+          }
+        ]
+      },
+      {
+        "person": "Adele Bazzi — UNFILTERED - HR MANAGER ",
+        "questions": [
+          {
+            "question": "Q1. When a company knows that its employees cannot comfortably survive on their salaries, is maintaining those wages a business decision or exploitation?",
+            "answer": "It depends on the company's financial situation. Businesses face rising operational costs, but employers also have a responsibility to provide fair compensation. Financial difficulties should not become a permanent excuse for underpaying employees."
+          },
+          {
+            "question": "Q2. Why are employees expected to understand a company's financial difficulties, while companies sometimes fail to understand their employees' struggles?",
+            "answer": "That is a legitimate criticism. Communication must work both ways. Companies should listen to employees and consider their living conditions when making salary decisions."
+          },
+          {
+            "question": "Q3. Would you personally accept living for one month on the lowest salary your company offers?",
+            "answer": "That would be a valuable experience for any manager. Understanding what employees can actually afford could help management make more realistic and responsible salary decisions."
+          }
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/dd0aa8ed-4bc4-4631-ba54-f2cfb5ddb80f.jpg",
+        "caption": "",
+        "credit": "GOOGLE.COM"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/839eb341-6acb-4d01-bb28-7411e81738eb.jpg",
+        "caption": "",
+        "credit": "GOOGLE.COM"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/7d4e2fcb-9f08-4ec8-9140-97613a8d0e3a.jpg",
+        "caption": "",
+        "credit": "GOOGLE.COM"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/e3d1d3cc-3513-4fb1-ac4a-8077b6c96acf.jpg",
+        "caption": "",
+        "credit": "GOOGLE.COM"
+      }
+    ],
     "data": [
       {
         "title": "Minimum Wage in Türkiye — 2019–2025",
