@@ -534,7 +534,7 @@ const stories = [
       },
       {
         "title": "The Battle for International Patients",
-        "draft": true,
+        "draft": false,
         "date": "16 December 2026",
         "article": [
           "## A Global Competition for Patients",
