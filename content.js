@@ -370,11 +370,167 @@ const stories = [
       {
         "title": "Is Cheap Dentistry Worth the Risk?",
         "draft": true,
-        "date": "",
-        "article": [],
-        "data": [],
-        "gallery": [],
-        "sources": []
+        "date": "15 December 2026",
+        "article": [
+          "## The Price of a Perfect Smile",
+          "Affordable dental treatment has become one of the main attractions of medical tourism. However, the difference between the advertised price and the long-term cost of treatment deserves greater attention.",
+          "For international patients travelling to Türkiye, the promise of an affordable smile can be attractive. But what happens when treatment does not go according to plan?",
+          "## International Concerns",
+          "A 2022 British Dental Association survey involving approximately 1,000 UK dentists revealed concerns about dental treatment abroad.",
+          "Among dentists who had examined patients treated overseas, 86% reported encountering complications. Crowns and implants were frequently identified as treatments requiring additional attention.",
+          "These findings raise questions about treatment planning, clinical standards and the responsibility of healthcare providers.",
+          "## When Cheap Treatment Becomes Expensive",
+          "The initial price of dental treatment does not always reflect its final cost.",
+          "Patients experiencing complications may face additional dental expenses, international flights, accommodation and time away from work.",
+          "The British Dental Association survey also highlighted cases where corrective treatment cost patients thousands of pounds.",
+          "## The British Government's Warning",
+          "The UK government's travel guidance advises people considering medical or dental treatment in Türkiye to consult their healthcare professionals and independently research their chosen provider.",
+          "Patients should not rely exclusively on promotional material from businesses selling treatment packages.",
+          "## Is Türkiye Being Unfairly Judged?",
+          "International criticism should not automatically be interpreted as evidence that all Turkish dental clinics provide poor treatment.",
+          "Healthcare standards vary between individual providers, both in Türkiye and internationally. The British Dental Association survey concerns overseas dental treatment generally and does not establish a complication rate specifically for Türkiye.",
+          "Affordable treatment and professional healthcare are not necessarily incompatible.",
+          "## Beyond the Price Tag",
+          "Patients should consider professional qualifications, treatment alternatives, written agreements and aftercare arrangements before making a decision.",
+          "The debate surrounding dental tourism is ultimately about balancing affordability with medical responsibility.",
+          "A perfect smile should not come at the expense of long-term oral health."
+        ],
+        "data": [
+          {
+            "title": "Common Problems Reported by UK Dentists Following Overseas Dental Treatment",
+            "unit": "%",
+            "source": "British Dental Association — 2022 Survey",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Failing or failed treatment",
+                "value": 86
+              },
+              {
+                "label": "Pain",
+                "value": 76
+              },
+              {
+                "label": "Poorly executed treatment",
+                "value": 72
+              }
+            ]
+          },
+          {
+            "title": "Dental Treatments Identified as Most Likely to Require Follow-Up Work",
+            "unit": "%",
+            "source": "British Dental Association — 2022 Survey",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Crowns",
+                "value": 87
+              },
+              {
+                "label": "Implants",
+                "value": 85
+              }
+            ]
+          },
+          {
+            "title": "UK Dentists' Concerns About Dental Tourism",
+            "unit": "%",
+            "source": "British Dental Association — 2022 Survey",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Continuity of care",
+                "value": 93
+              },
+              {
+                "label": "Quality of treatment",
+                "value": 79
+              },
+              {
+                "label": "Difficulty making complaints",
+                "value": 77
+              },
+              {
+                "label": "Communication problems",
+                "value": 66
+              }
+            ]
+          },
+          {
+            "title": "Reported Costs of Repairing Overseas Dental Treatment",
+            "unit": "%",
+            "source": "British Dental Association — 2022 Survey",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "At least £500",
+                "value": 65
+              },
+              {
+                "label": "More than £1,000",
+                "value": 51
+              },
+              {
+                "label": "More than £5,000",
+                "value": 20
+              }
+            ]
+          },
+          {
+            "title": "Reasons for Seeking Dental Treatment Abroad According to UK Dentists",
+            "unit": "%",
+            "source": "British Dental Association — 2022 Survey",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Lower treatment costs",
+                "value": 98
+              },
+              {
+                "label": "Perceived shorter waiting times",
+                "value": 31
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "Beyond the Perfect Smile",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/b7d24767-7702-42a3-a429-84a5e7dab8ef.jpg",
+            "caption": "Dental examinations and diagnostic imaging play an important role in identifying potential treatment risks.",
+            "credit": "ONLINE ",
+            "alt": "Dental examinations and diagnostic imaging play an important role in identifying potential treatment risks."
+          },
+          {
+            "title": "The Hidden Cost of Dental Treatment",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/cac307b7-3e56-4287-9195-c65436f6dd3e.jpg",
+            "caption": "google.com",
+            "credit": "Dental crowns and implants are among the treatments identified by British dentists as frequently requiring follow-up work after overseas treatment.",
+            "alt": "Dental crowns and implants are among the treatments identified by British dentists as frequently requiring follow-up work after overseas treatment."
+          }
+        ],
+        "sources": [
+          {
+            "title": "British Dental Association — UK Dentists Picking Up the Pieces from Dental Tourism",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "UK Government — Türkiye Medical Tourism and Health Advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/turkey/health?utm_source=chatgpt.com"
+          },
+          {
+            "title": "British Dental Journal — Contemporary Dental Tourism: A Review of UK News Media",
+            "url": "https://www.nature.com/articles/s41415-025-8330-2?utm_source=chatgpt.com"
+          },
+          {
+            "title": "BDJ In Practice — A Novel Approach to Tackling Dental Tourism, July 2026",
+            "url": "https://www.nature.com/articles/s41404-026-3604-1?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Government of Canada — Türkiye Medical Tourism Advice",
+            "url": "https://travel.gc.ca/destinations/turkiye?utm_source=chatgpt.com"
+          }
+        ]
       },
       {
         "title": "The Battle for International Patients",
