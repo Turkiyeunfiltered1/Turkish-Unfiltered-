@@ -693,12 +693,160 @@ const stories = [
       },
       {
         "title": "What Happens After Patients Return Home?",
-        "draft": true,
-        "date": "",
-        "article": [],
-        "data": [],
-        "gallery": [],
-        "sources": []
+        "draft": false,
+        "date": "16 December 2026",
+        "article": [
+          "## When the Treatment Ends but the Problems Begin",
+          "For international dental patients, returning home should mark the beginning of recovery. However, patients experiencing complications may find themselves thousands of kilometres away from the clinic responsible for their treatment.",
+          "This raises an important question: who takes responsibility when something goes wrong?",
+          "## The Distance Between Patient and Dentist",
+          "Unlike patients receiving treatment locally, international patients cannot always return to their original dentist for a routine examination.",
+          "Pain, damaged crowns, infections or implant complications may require additional professional care. Returning to Türkiye can also involve unexpected travel expenses, accommodation costs and time away from work.",
+          "## Why Local Dentists May Be Reluctant to Intervene",
+          "Dentists treating patients who have received treatment abroad may face difficulties obtaining complete medical records, identifying implant systems or understanding the original treatment plan.",
+          "They must also consider their professional responsibilities when correcting another provider's work.",
+          "However, this does not mean that all British or European dentists refuse to treat patients who have received dental treatment in Türkiye.",
+          "## Does a Warranty Really Protect the Patient?",
+          "Some international dental clinics offer treatment warranties. However, the conditions of these agreements can vary significantly.",
+          "A warranty may cover certain replacement procedures without covering flights, accommodation or treatment performed by another dentist.",
+          "Patients should understand exactly what their warranty includes before travelling abroad.",
+          "## The Responsibility of Turkish Clinics",
+          "International dental providers can improve patient confidence by maintaining communication after treatment, providing complete medical records and establishing clear procedures for handling complications.",
+          "Effective aftercare should not depend entirely on whether a patient can afford to return to Türkiye.",
+          "## A Shared Responsibility",
+          "Patients must follow professional advice and attend recommended examinations. Clinics must provide transparent information, appropriate treatment and realistic aftercare arrangements.",
+          "The success of dental tourism should not be measured only by the number of international patients or the revenue generated.",
+          "It should also be measured by what happens after those patients return home.",
+          "A successful smile is not simply one that looks good on the day of departure. It is one that remains healthy in the years that follow."
+        ],
+        "data": [
+          {
+            "title": "UK Dentists' Concerns About International Dental Aftercare — 2022",
+            "unit": "%",
+            "source": "British Dental Association",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Continuity of care",
+                "value": 93
+              },
+              {
+                "label": "Difficulty making complaints",
+                "value": 77
+              },
+              {
+                "label": "Communication difficulties",
+                "value": 66
+              }
+            ]
+          },
+          {
+            "title": "NHS vs. Private Corrective Dental Treatment — 2022",
+            "unit": "%",
+            "source": "BDA survey results — The Hippocratic Post",
+            "url": "https://www.hippocraticpost.com/aesthetic/uk-dentists-fixing-dental-tourism/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "NHS treatment",
+                "value": 42.5
+              },
+              {
+                "label": "Private treatment",
+                "value": 57.5
+              }
+            ]
+          },
+          {
+            "title": "Reported Costs of Corrective Dental Treatment in the UK — 2022",
+            "unit": "%",
+            "source": "BDA survey results — The Hippocratic Post",
+            "url": "https://www.hippocraticpost.com/aesthetic/uk-dentists-fixing-dental-tourism/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Below £100",
+                "value": 12.7
+              },
+              {
+                "label": "£100–£500",
+                "value": 22.4
+              },
+              {
+                "label": "£500–£1,000",
+                "value": 13.9
+              },
+              {
+                "label": "£1,000–£2,000",
+                "value": 11.7
+              },
+              {
+                "label": "£2,000–£5,000",
+                "value": 17.4
+              },
+              {
+                "label": "Above £5,000",
+                "value": 22
+              }
+            ]
+          },
+          {
+            "title": "UK Dentists Reporting Complications Among Patients Treated Abroad — 2022",
+            "unit": "%",
+            "source": "British Dental Association",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Reported treating complications",
+                "value": 86
+              },
+              {
+                "label": "Did not report treating complications",
+                "value": 14
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "Treatment Beyond Borders",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/312df0a5-0a59-4cfb-93ee-6144f322ab0c.jpg",
+            "caption": "Follow-up examinations are an important part of maintaining oral health after international dental treatment.",
+            "credit": "google.com",
+            "alt": "Follow-up examinations are an important part of maintaining oral health after international dental treatment."
+          },
+          {
+            "title": "The Importance of Medical Records",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/a0478d97-4e7c-49a5-a5eb-00d67751eb20.jpg",
+            "caption": "Access to dental records and diagnostic images can help dentists provide appropriate follow-up care.",
+            "credit": "google.com",
+            "alt": " Access to dental records and diagnostic images can help dentists provide appropriate follow-up care."
+          }
+        ],
+        "sources": [
+          {
+            "title": "British Dental Association — UK Dentists Picking Up the Pieces from Dental Tourism",
+            "url": "https://www.bda.org/media-centre/uk-dentists-picking-up-the-pieces-from-dental-tourism-boom/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "NHS — Treatment Abroad Checklist",
+            "url": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "British Government — Türkiye Medical Tourism Advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/turkey/health?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Dental Defence Society — Managing Follow-Up Care for Patients Treated Abroad",
+            "url": "https://www.dentaldefencesociety.com/2022/12/20/dental-tourism-how-to-manage-follow-up-care-for-patients-treated-abroad/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "TravelHealthPro — International Medical Treatment and Aftercare",
+            "url": "https://travelhealthpro.org.uk/news/travelling-abroad-for-treatment?utm_source=chatgpt.com"
+          },
+          {
+            "title": "The Hippocratic Post — Detailed BDA Dental Tourism Survey Results",
+            "url": "https://www.hippocraticpost.com/aesthetic/uk-dentists-fixing-dental-tourism/?utm_source=chatgpt.com"
+          }
+        ]
       }
     ]
   },
