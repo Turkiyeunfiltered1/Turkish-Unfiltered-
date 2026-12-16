@@ -1258,7 +1258,13 @@ const stories = [
         ]
       }
     ],
-    "interviewVideos": [],
+    "interviewVideos": [
+      {
+        "src": "https://unfiltered-video.adelsalibi16.workers.dev/econoimy.mp4",
+        "caption": "An exclusive UNFILTERED debate featuring three employees, Chayma, Tarik and Sohail, alongside an HR manager, exploring salary fairness, rising living costs, financial pressure and employer responsibility in",
+        "credit": "Interviewed, filmed and edited by Adele Bazzi | UNFILTERED — Beyond the Headlines."
+      }
+    ],
     "documentary": [
       {
         "src": "https://unfiltered-video.adelsalibi16.workers.dev/SALATY%20REPORT%201.mp4",
