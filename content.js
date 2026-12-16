@@ -1573,12 +1573,165 @@ const stories = [
       },
       {
         "title": "Workers Take to the Streets",
-        "draft": true,
-        "date": "",
-        "article": [],
-        "data": [],
-        "gallery": [],
-        "sources": []
+        "draft": false,
+        "date": "16 December 2026",
+        "article": [
+          "## When Workers Refuse to Stay Silent",
+          "For workers struggling with rising living costs, public demonstrations offer an opportunity to express concerns that may otherwise go unheard.",
+          "Across Türkiye, demands for fair salaries, better working conditions and financial security form part of a wider debate about the country's economic future.",
+          "## More Than a Demand for Higher Salaries",
+          "Workers' demands are not limited to receiving more money. They also concern purchasing power, employment security and the ability to afford essential needs.",
+          "A salary increase may provide temporary relief, but its benefits can gradually disappear if living costs continue to rise.",
+          "## The Fear of Speaking Out",
+          "Not every employee feels comfortable discussing financial difficulties with an employer.",
+          "Concerns about losing employment or damaging professional relationships can discourage workers from expressing dissatisfaction.",
+          "Trade unions and collective demonstrations provide an alternative way for employees to communicate their demands.",
+          "## The Role of Trade Unions",
+          "Trade unions represent workers in negotiations over salaries, employment conditions and workplace rights.",
+          "Their involvement in minimum wage discussions highlights the importance of including employees in decisions that directly affect their lives.",
+          "However, negotiations must also consider the financial challenges facing businesses.",
+          "## Can Employers and Workers Find Common Ground?",
+          "Businesses face expenses related to employment, rent, taxation and operational costs.",
+          "Workers, meanwhile, must manage housing expenses, food prices, transportation and family responsibilities.",
+          "Finding a balance between business sustainability and fair compensation remains one of the central challenges of Türkiye's economic debate.",
+          "## Looking Towards 2027",
+          "The upcoming minimum wage decision will influence the financial circumstances of millions of workers.",
+          "However, improving living standards requires more than a single annual salary adjustment. Controlling inflation, protecting employment rights and maintaining purchasing power are equally important.",
+          "Behind every protest is a broader question: should working full-time guarantee the ability to live with dignity?",
+          "## Thousands Demonstrate in Ankara",
+          "On 12 December 2026, thousands of workers and pensioners demonstrated in Ankara, demanding higher salaries, fairer taxation and greater investment in public services.",
+          "The demonstration was organised by DİSK, KESK, TMMOB and TTB, just three days after the opening of the 2027 minimum wage negotiations.",
+          "Meanwhile, official statistics show that only 13.8% of registered workers in Türkiye were trade union members in July 2026. The figure was considerably lower in the private sector, at approximately 6.5%.",
+          "These figures raise important questions about workers' representation and their ability to negotiate better employment conditions."
+        ],
+        "data": [
+          {
+            "title": "Trade Union Membership Among Registered Workers — July 2026",
+            "unit": "%",
+            "source": "Ministry of Labour and Social Security",
+            "url": ": https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/ekim-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Union members",
+                "value": 13.8
+              },
+              {
+                "label": "Non-union members",
+                "value": 86.2
+              }
+            ]
+          },
+          {
+            "title": "Trade Union Membership by Employment Sector — July 2026",
+            "unit": "%",
+            "source": "Ministry of Labour and Social Security",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/eylul-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Public sector",
+                "value": 76.29
+              },
+              {
+                "label": "Private sector",
+                "value": 6.48
+              },
+              {
+                "label": "Private sector",
+                "value": 6.48
+              }
+            ]
+          },
+          {
+            "title": "Trade Union Membership Rates in Türkiye — 2019–2026",
+            "unit": "%",
+            "source": "Ministry of Labour and Social Security",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/ekim-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "July 2019",
+                "value": 13.76
+              },
+              {
+                "label": "July 2020",
+                "value": 13.66
+              },
+              {
+                "label": "July 2021",
+                "value": 14.13
+              },
+              {
+                "label": "July 2022",
+                "value": 14.26
+              },
+              {
+                "label": "July 2023",
+                "value": 14.76
+              },
+              {
+                "label": "July 2024",
+                "value": 14.8
+              },
+              {
+                "label": "July 2025",
+                "value": 14.02
+              },
+              {
+                "label": "July 2025",
+                "value": 14.02
+              }
+            ]
+          },
+          {
+            "title": "Annual Consumer and Food Inflation — November 2026",
+            "unit": "%",
+            "source": "Official inflation figures reported by Turkish Minute, 12 December 2026",
+            "url": "https://www.turkishminute.com/2026/12/12/turkish-workers-rally-for-higher-wages-fairer-taxes/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "General inflation",
+                "value": 30.08
+              },
+              {
+                "label": "Food and non-alcoholic beverages",
+                "value": 31.5
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "Turkish Minute — Turkish Workers Rally for Higher Wages, Fairer Taxes, 12 December 2026",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/1d2d8d31-c4d5-468e-bc1a-1d9c8ba0fab7.webp",
+            "caption": "Turkish Minute — Turkish Workers Rally for Higher Wages, Fairer Taxes, 12 December 2026",
+            "credit": "",
+            "alt": "Turkish Minute — Turkish Workers Rally for Higher Wages, Fairer Taxes, 12 December 2026"
+          },
+          {
+            "title": "",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/5724c228-6c5c-4dbd-8ed9-9b3f9eac9ae7.jpg",
+            "caption": "Turkish Minute — Turkish Workers Rally for Higher Wages, Fairer Taxes, 12 December 2026",
+            "credit": "",
+            "alt": "Turkish Minute — Turkish Workers Rally for Higher Wages, Fairer Taxes, 12 December 2026"
+          }
+        ],
+        "sources": [
+          {
+            "title": "Turkish Minute — Turkish Workers Rally for Higher Wages, Fairer Taxes, 12 December 2026",
+            "url": "https://www.turkishminute.com/2026/12/12/turkish-workers-rally-for-higher-wages-fairer-taxes/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Ministry of Labour — October 2026 Wage and Trade Union Statistics",
+            "url": ": https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/ekim-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Ministry of Labour — September 2026 Employment and Union Statistics",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/eylul-2026/ucret-ve-sendikal-istatistikler.html?utm_source=chatgpt.com"
+          },
+          {
+            "title": "Ministry of Labour — November 2026 Statistical Bulletin",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/kasim-2026/index.html?utm_source=chatgpt.com"
+          }
+        ]
       },
       {
         "title": "Employers Under Pressure",
