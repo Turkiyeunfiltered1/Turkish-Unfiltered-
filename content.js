@@ -1397,12 +1397,179 @@ const stories = [
       },
       {
         "title": "A Salary That Cannot Pay the Rent",
-        "draft": true,
-        "date": "",
-        "article": [],
-        "data": [],
-        "gallery": [],
-        "sources": []
+        "draft": false,
+        "date": "16 December 2026",
+        "article": [
+          "## Working Full-Time but Struggling to Afford a Home",
+          "For workers in Istanbul, receiving a monthly salary does not necessarily guarantee financial independence. Housing expenses can consume a substantial portion of their income, leaving limited money for food, transportation and other essential needs.",
+          "The relationship between salaries and rent has become an important part of Türkiye's wider cost-of-living crisis.",
+          "## When Rent Consumes the Paycheck",
+          "Türkiye's net monthly minimum wage for 2026 is 28,075.50 Turkish lira.",
+          "For an employee paying 20,000 lira in monthly rent, approximately 71% of that salary would disappear before electricity, water, transportation or food expenses were considered.",
+          "This illustrative calculation demonstrates how housing costs can undermine financial security, even for someone working full-time.",
+          "## The Difference Between Existing and New Tenants",
+          "Existing tenants and people searching for new accommodation may face different financial pressures.",
+          "While existing rental agreements are subject to legal rules governing rent increases, people entering new agreements face current market prices.",
+          "Moving to another neighbourhood or changing jobs can therefore create additional financial difficulties.",
+          "## A Generation Unable to Move Out",
+          "Housing affordability can also influence the personal decisions of young workers.",
+          "Living independently, getting married or starting a family becomes more difficult when a large share of monthly income is required simply to secure accommodation.",
+          "Some workers may choose to share apartments, remain with their families or move farther away from their workplaces.",
+          "## The Hidden Cost of Cheaper Housing",
+          "Moving outside central Istanbul may reduce rental expenses, but it can also increase commuting time and transportation costs.",
+          "Workers may find themselves exchanging financial savings for longer journeys and less personal time.",
+          "The true cost of housing is therefore not limited to the monthly rent.",
+          "## Who Should Take Responsibility?",
+          "Employers cannot independently control the housing market, while landlords also face rising maintenance and ownership costs.",
+          "However, salary policies, affordable housing programmes and measures addressing inflation can all influence workers' ability to maintain a reasonable standard of living.",
+          "## More Than a Housing Crisis",
+          "Housing is a basic human need, not simply another monthly expense.",
+          "When employees cannot afford independent accommodation despite working full-time, the problem extends beyond individual budgeting.",
+          "It raises a fundamental question about the relationship between employment, financial security and dignity.",
+          "How can workers build a future when securing a place to live consumes most of their income?",
+          "According to BETAM's November 2026 rental market report, Istanbul's average advertised monthly rent reached 460 lira per square metre in October. Based on this figure, an 80-square-metre apartment would cost approximately 36,800 lira per month — more than the entire monthly minimum wage.",
+          "Advertised rents in Istanbul also increased by 38% compared with October 2025, highlighting the continuing financial pressure on people searching for accommodation."
+        ],
+        "data": [
+          {
+            "title": "Average Advertised Monthly Rent per Square Metre — October 2026",
+            "unit": "TRY/m²",
+            "source": "BETAM / sahibindex — November 2026 Report",
+            "url": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Türkiye",
+                "value": 294
+              },
+              {
+                "label": "Istanbul",
+                "value": 460
+              },
+              {
+                "label": "Ankara",
+                "value": 292.3
+              },
+              {
+                "label": "Izmir",
+                "value": 327.3
+              }
+            ]
+          },
+          {
+            "title": "Annual Increase in Advertised Rental Prices — October 2026",
+            "unit": "%",
+            "source": "BETAM / sahibindex",
+            "url": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "Türkiye",
+                "value": 22.7
+              },
+              {
+                "label": "Istanbul",
+                "value": 38
+              },
+              {
+                "label": "Ankara",
+                "value": 21.8
+              },
+              {
+                "label": "Izmir",
+                "value": 17.8
+              }
+            ]
+          },
+          {
+            "title": "Minimum Wage vs. Estimated Istanbul Rent by Apartment Size",
+            "unit": "TRY (₺) per month",
+            "source": "UNFILTERED calculations based on BETAM rental data",
+            "url": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/?utm_source=chatgpt.com",
+            "values": [
+              {
+                "label": "2026 minimum wage",
+                "value": 28075.5
+              },
+              {
+                "label": "50 m² apartment",
+                "value": 23000
+              },
+              {
+                "label": "60 m² apartment",
+                "value": 27600
+              },
+              {
+                "label": "80 m² apartment",
+                "value": 36800
+              },
+              {
+                "label": "100 m² apartment",
+                "value": 46000
+              }
+            ]
+          },
+          {
+            "title": "Annual New Tenant Rent Inflation — October 2026",
+            "unit": "%",
+            "source": "Central Bank of the Republic of Türkiye (CBRT)",
+            "url": "https://tcmb.gov.tr/wps/wcm/connect/21c8c007-4006-45ee-bbc2-852f396a23f0/RPPI.pdf?MOD=AJPERES&utm_source=chatgpt.com#page=5",
+            "values": [
+              {
+                "label": "Türkiye",
+                "value": 24.5
+              },
+              {
+                "label": "Istanbul",
+                "value": 31
+              },
+              {
+                "label": "Ankara",
+                "value": 26.6
+              },
+              {
+                "label": "Izmir",
+                "value": 20
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "The Cost of Living in Istanbul",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/114e0f77-f89b-4f8e-89d4-a79c437ee9e5.jpg",
+            "caption": "Residential buildings in Istanbul, where housing affordability remains a major concern for workers.",
+            "credit": "google.com",
+            "alt": "Residential buildings in Istanbul, where housing affordability remains a major concern for workers."
+          },
+          {
+            "title": "The Hidden Cost of Cheaper Housing",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/35857ba5-1505-43d5-9bee-03c7b91e4e39.jpg",
+            "caption": "Workers living farther from their workplaces may face longer journeys and additional transportation expenses.",
+            "credit": "google.com",
+            "alt": "Workers living farther from their workplaces may face longer journeys and additional transportation expenses."
+          }
+        ],
+        "sources": [
+          {
+            "title": "BETAM — Rental Housing Market Outlook, November 2026",
+            "url": "https://betam.bahcesehir.edu.tr/2026/11/sahibindex-kiralik-konut-piyasasi-gorunumu-kasim-2026/?utm_source=chatgpt.com"
+          },
+          {
+            "title": "sahibindex — Full Rental Housing Market Report, November 2026",
+            "url": "https://image5.sahibinden.com/staticContent/d6e5fc39/baa3/4a73/9d3f/79e55cb26b8d/1795157168.pdf?utm_source=chatgpt.com#page=3"
+          },
+          {
+            "title": "Central Bank of Türkiye — New Tenant Rent Index, October 2026",
+            "url": "https://tcmb.gov.tr/wps/wcm/connect/21c8c007-4006-45ee-bbc2-852f396a23f0/RPPI.pdf?MOD=AJPERES&utm_source=chatgpt.com#page=5"
+          },
+          {
+            "title": "BETAM — Rental Housing Market Outlook, October 2026",
+            "url": "https://betam.bahcesehir.edu.tr/2026/10/sahibindex-kiralik-konut-piyasasi-gorunumu-ekim-2026/?utm_source=chatgpt.com  Source 05"
+          },
+          {
+            "title": "Istanbul Rental Prices Across 39 Districts — November 2026",
+            "url": "https://www.i24haber.com/364-istanbul-ilcelere-gore-kira-fiyatlari?utm_source=chatgpt.com"
+          }
+        ]
       },
       {
         "title": "Workers Take to the Streets",
