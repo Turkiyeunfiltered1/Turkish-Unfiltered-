@@ -535,11 +535,161 @@ const stories = [
       {
         "title": "The Battle for International Patients",
         "draft": true,
-        "date": "",
-        "article": [],
-        "data": [],
-        "gallery": [],
-        "sources": []
+        "date": "16 December 2026",
+        "article": [
+          "## A Global Competition for Patients",
+          "Türkiye is not the only country attracting international patients. Mexico, Thailand, South Korea and several European countries are also competing in the international healthcare market.",
+          "For patients, travelling abroad for treatment offers more choices. For healthcare providers, however, it creates increasing competition over prices, quality and reputation.",
+          "## Türkiye vs. Mexico",
+          "According to the Bookimed Medical Tourism Index 2026, Mexico and Türkiye were the two most requested destinations among American users of the platform.",
+          "Between January and November 2026, Mexico received 9,172 treatment inquiries from American users, while Türkiye received 8,429.",
+          "Türkiye's inquiries increased by 58% compared with the same period in 2025, indicating growing interest among American consumers using the platform.",
+          "## The British Market",
+          "Türkiye also maintained a strong position among British users of Bookimed. Approximately 55.8% of their treatment inquiries concerned Türkiye in 2026, compared with 51.2% in 2025.",
+          "However, these figures represent inquiries submitted through a commercial medical tourism platform, rather than confirmed treatments or national patient totals.",
+          "## Competition Beyond Prices",
+          "Affordable treatment is an important attraction, but international patients must also consider medical qualifications, travel expenses, communication and aftercare.",
+          "For dental clinics, competing internationally requires more than offering attractive treatment packages. Establishing trust and providing reliable long-term care are equally important.",
+          "## International Competition Is Growing",
+          "The International Society of Aesthetic Plastic Surgery's 2025 survey also demonstrates the international nature of healthcare competition.",
+          "Countries including Mexico, Thailand and South Korea attract patients from different regions, while Germany, the United Kingdom and the United States were the most frequently reported international patient origins for surveyed practitioners in Türkiye.",
+          "Although these figures concern aesthetic procedures rather than dentistry, they provide useful context for the wider medical tourism industry.",
+          "## Can Türkiye Stay Ahead?",
+          "Türkiye's future position in dental tourism will depend on its ability to compete without compromising patient safety.",
+          "As international patients gain access to more destinations, competitive prices alone may not be enough.",
+          "The real competition is not simply about attracting patients. It is about earning their trust."
+        ],
+        "data": [
+          {
+            "title": ": Most Requested Medical Tourism Destinations Among US Bookimed Users — 2026",
+            "unit": "Treatment inquiries",
+            "source": "Bookimed Medical Tourism Index 2026",
+            "url": "https://us-uk.bookimed.com/article/medical-tourism-index-2026/",
+            "values": [
+              {
+                "label": "Mexico",
+                "value": 9172
+              },
+              {
+                "label": "Türkiye",
+                "value": 8429
+              },
+              {
+                "label": "Thailand",
+                "value": 2814
+              },
+              {
+                "label": "South Korea",
+                "value": 1587
+              },
+              {
+                "label": "Dominican Republic",
+                "value": 465
+              },
+              {
+                "label": "Spain",
+                "value": 448
+              }
+            ]
+          },
+          {
+            "title": "Growth in US Treatment Inquiries by Destination — 2025–2026",
+            "unit": "%",
+            "source": "Bookimed Medical Tourism Index 2026",
+            "url": "https://us-uk.bookimed.com/article/medical-tourism-index-2026/",
+            "values": [
+              {
+                "label": "Türkiye",
+                "value": 58
+              },
+              {
+                "label": "Mexico",
+                "value": 55.2
+              },
+              {
+                "label": "Thailand",
+                "value": 84.3
+              },
+              {
+                "label": "South Korea",
+                "value": 95.7
+              },
+              {
+                "label": "Spain",
+                "value": 43.6
+              }
+            ]
+          },
+          {
+            "title": "Türkiye's Share of UK Treatment Inquiries on Bookimed",
+            "unit": "%",
+            "source": "Bookimed Medical Tourism Index 2026",
+            "url": "https://us-uk.bookimed.com/article/medical-tourism-index-2026/",
+            "values": [
+              {
+                "label": "2025",
+                "value": 51.2
+              },
+              {
+                "label": "2026",
+                "value": 55.8
+              }
+            ]
+          },
+          {
+            "title": "US and UK Medical Tourism Inquiries on Bookimed",
+            "unit": "Treatment inquiries",
+            "source": "Bookimed Medical Tourism Index 2026",
+            "url": "https://us-uk.bookimed.com/article/medical-tourism-index-2026/",
+            "values": [
+              {
+                "label": "2025",
+                "value": 37568
+              },
+              {
+                "label": "2026",
+                "value": 50738
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "Mexico — An International Competitor",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/a5a05fa5-cdc6-4ffb-b533-30bd647c0678.jpg",
+            "caption": "Mexico is another destination attracting international patients seeking affordable dental and medical treatment.",
+            "credit": "google.com",
+            "alt": "Mexico is another destination attracting international patients seeking affordable dental and medical treatment."
+          },
+          {
+            "title": "Thailand's International Healthcare Market",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/24292201-4654-4e0c-91e2-13102591bbba.jpg",
+            "caption": "Thailand represents another competitor in the global medical tourism industry, attracting patients from different regions.",
+            "credit": "google.com",
+            "alt": "Thailand represents another competitor in the global medical tourism industry, attracting patients from different regions."
+          },
+          {
+            "title": "Türkiye's International Connections",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/4f887ee0-4684-4f6d-9e85-863937371f7b.jpg",
+            "caption": "International air travel connects Türkiye's healthcare industry with patients from Europe, North America and other regions.",
+            "credit": "google.com",
+            "alt": "International air travel connects Türkiye's healthcare industry with patients from Europe, North America and other regions."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Bookimed — Medical Tourism Index 2026: International Demand and Destination Competition",
+            "url": "https://us-uk.bookimed.com/article/medical-tourism-index-2026/"
+          },
+          {
+            "title": "ISAPS — International Survey 2025: Medical Tourism Statistics",
+            "url": "https://mmx.prnewswire.com/media/MS1996882/isaps-global-survey_2025.pdf?id=OA2972199&p=pdf&utm_source=chatgpt.com#page=111"
+          },
+          {
+            "title": "ISAPS — International Survey 2024: Medical Tourism Statistics",
+            "url": "https://www.isaps.org/media/30xldsyf/isaps-global-survey-2024.pdf?utm_source=chatgpt.com#page=80"
+          }
+        ]
       },
       {
         "title": "What Happens After Patients Return Home?",
