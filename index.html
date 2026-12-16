@@ -369,4 +369,9 @@ body.dark-mode #app>.story .uf73-live{color:#ff8589!important}
 }
 </style><script id="mobile-article-03-js">
 (()=>{const mq=matchMedia('(max-width:700px)'),app=document.querySelector('#app');document.addEventListener('click',e=>{if(mq.matches&&app.querySelector(':scope > .story')&&e.target.closest('a[href="#home"]')){window.uf03LeavingStory=true;setTimeout(()=>window.uf03LeavingStory=false,700)}},true);function enhance(){const story=app.querySelector(':scope > .story');if(!story)return;const list=story.querySelector('.uf73-list');if(!list)return;let pager=story.querySelector('.uf03-pager');if(!mq.matches){pager?.remove();return}if(pager)return;const buttons=[...list.querySelectorAll('[data-news]')],idx=buttons.findIndex(b=>b.getAttribute('aria-pressed')==='true');if(idx<0)return;pager=document.createElement('div');pager.className='uf03-pager';pager.innerHTML='<button type="button" aria-label="Previous report">‹</button><span>Report '+(idx+1)+' / '+buttons.length+'</span><button type="button" aria-label="Next report">›</button>';const [prev,next]=pager.querySelectorAll('button');prev.disabled=idx===0;next.disabled=idx===buttons.length-1;prev.onclick=()=>buttons[idx-1]?.click();next.onclick=()=>buttons[idx+1]?.click();list.after(pager)}new MutationObserver(enhance).observe(app,{childList:true,subtree:true});mq.addEventListener('change',enhance);enhance();})();
-</script></body></html>
+</script><style id="mobile-title-size-only">
+@media (max-width:700px){
+#app > .lead > article > a > h2{font-size:22px!important}
+#app > .lead > .side > article > a > h3{font-size:16px!important}
+}
+</style></body></html>
