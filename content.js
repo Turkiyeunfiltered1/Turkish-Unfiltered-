@@ -1735,12 +1735,129 @@ const stories = [
       },
       {
         "title": "Employers Under Pressure",
-        "draft": true,
-        "date": "",
-        "article": [],
-        "data": [],
-        "gallery": [],
-        "sources": []
+        "draft": false,
+        "date": "16 December 2026",
+        "article": [
+          "## The Other Side of the Salary Crisis",
+          "While employees struggle with rising living costs, employers face their own financial challenges.",
+          "Increasing salaries, commercial rents, energy expenses and operational costs can place significant pressure on businesses, particularly small and medium-sized enterprises.",
+          "## The Real Cost of an Employee",
+          "The salary an employee receives is not the total amount an employer pays.",
+          "Social security contributions, unemployment insurance and other employment-related expenses increase the overall cost of maintaining a workforce.",
+          "When minimum wages increase, businesses must consider these additional expenses alongside their existing financial responsibilities.",
+          "## Small Businesses Under Pressure",
+          "Unlike large corporations, small businesses may have limited financial reserves and fewer opportunities to absorb rising costs.",
+          "Some may respond by increasing prices, reducing recruitment or reconsidering expansion plans.",
+          "However, these financial challenges should not automatically justify unfair employment conditions or violations of workers' rights.",
+          "## The Risk of Losing Experienced Employees",
+          "Businesses that cannot offer competitive salaries may struggle to retain experienced workers.",
+          "Replacing employees can create additional recruitment and training expenses, while frequent staff changes may affect productivity and service quality.",
+          "Fair compensation can therefore represent a long-term investment rather than simply an additional expense.",
+          "## Who Should Carry the Financial Burden?",
+          "Employees should not be expected to absorb the entire cost of inflation through declining purchasing power.",
+          "At the same time, employers cannot independently solve the country's wider economic problems.",
+          "Government policies, employment incentives and economic stability can help reduce pressure on both sides.",
+          "## Finding a Sustainable Balance",
+          "The salary crisis is not simply a conflict between employers and employees.",
+          "Both depend on an economy that allows businesses to remain operational while enabling workers to maintain a decent standard of living.",
+          "The real challenge is creating a system in which businesses can survive without their employees struggling to survive."
+        ],
+        "data": [
+          {
+            "title": "Monthly Cost of Employing a Minimum-Wage Worker in 2026",
+            "unit": "TRY (₺)",
+            "source": "Ministry of Labour and Social Security",
+            "url": "https://csgb.gov.tr/tr/poco-pages/asgari-ucret/",
+            "values": [
+              {
+                "label": "Manufacturing sector",
+                "value": 39223.13
+              },
+              {
+                "label": "Other sectors",
+                "value": 40214.03
+              },
+              {
+                "label": "Without contribution discounts",
+                "value": 40874.63
+              }
+            ]
+          },
+          {
+            "title": "Monthly Employer Costs Without Contribution Discounts — 2025 vs. 2026",
+            "unit": "TRY (₺)",
+            "source": "Ministry of Labour — November 2026 Statistical Bulletin",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/kasim-2026/index.html",
+            "values": [
+              {
+                "label": "2025",
+                "value": 30621.43
+              },
+              {
+                "label": "2026",
+                "value": 40874.63
+              }
+            ]
+          },
+          {
+            "title": "Breakdown of Monthly Employment Costs Without Discounts — 2026",
+            "unit": "TRY (₺)",
+            "source": "Ministry of Labour and Social Security",
+            "url": "https://csgb.gov.tr/tr/poco-pages/asgari-ucret/",
+            "values": [
+              {
+                "label": "Employee take-home salary",
+                "value": 28075.5
+              },
+              {
+                "label": "Employee social security contribution",
+                "value": 4624.2
+              },
+              {
+                "label": "Employee unemployment insurance",
+                "value": 330.3
+              },
+              {
+                "label": "Employer social security contribution",
+                "value": 7184.03
+              },
+              {
+                "label": "Employer unemployment insurance",
+                "value": 660.6
+              }
+            ]
+          }
+        ],
+        "gallery": [
+          {
+            "title": "Small businesses must balance employee salaries with operational expenses and financial sustainability.",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/86fb2eef-810a-4cca-a6ac-862b3d57380d.png",
+            "caption": "Small businesses must balance employee salaries with operational expenses and financial sustainability.",
+            "credit": "",
+            "alt": "Small businesses must balance employee salaries with operational expenses and financial sustainability."
+          },
+          {
+            "title": "Small businesses must balance employee salaries with operational expenses and financial sustainability.",
+            "src": "https://raw.githubusercontent.com/Turkiyeunfiltered1/Turkish-Unfiltered-/main/media/0f144819-5581-4c09-bc0a-dc273a0c13e4.jpg",
+            "caption": "Small businesses must balance employee salaries with operational expenses and financial sustainability.",
+            "credit": "",
+            "alt": "Small businesses must balance employee salaries with operational expenses and financial sustainability."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Ministry of Labour — Official Minimum Wage and Employer Costs 2026",
+            "url": " https://csgb.gov.tr/tr/poco-pages/asgari-ucret/"
+          },
+          {
+            "title": "Ministry of Labour — November 2026 Employment and Wage Statistics",
+            "url": "https://www.csgb.gov.tr/yayinlar/calisma-hayati-istatistikleri-e-bulteni/kasim-2026/index.html"
+          },
+          {
+            "title": "Ministry of Labour — Official 2026 Minimum Wage Calculation (PDF)",
+            "url": "https://www.csgb.gov.tr/Media/gm2fekds/asgari-%C3%BCcret-2026.pdf"
+          }
+        ]
       }
     ]
   },
