@@ -1859,7 +1859,13 @@ const stories = [
           }
         ]
       }
-    ]
+    ],
+    "wageTracker": {
+      "amount": "Current official minimum wage",
+      "date": "Date you checked the information",
+      "status": "Latest news about the 2027 wage negotiations",
+      "url": "https://www.csgb.gov.tr/"
+    }
   },
   {
     "id": "boycott",
