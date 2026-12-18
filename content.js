@@ -1957,10 +1957,10 @@ const stories = [
       }
     ],
     "wageTracker": {
-      "amount": "Current official minimum wage",
-      "date": "Date you checked the information",
-      "status": "Latest news about the 2027 wage negotiations",
-      "url": "https://www.csgb.gov.tr/"
+      "amount": "28075.50",
+      "date": "2026-12-18",
+      "status": "The current 2026 net minimum wage is ₺28,075.50. The third meeting is expected next week. The 2027 wage has not yet been announced.\n",
+      "url": "- Official source URL: https://www.trthaber.com/haber/gundem/asgari-ucret-ucuncu-toplantisi-haftaya-yapilacak-966747.html"
     }
   },
   {
