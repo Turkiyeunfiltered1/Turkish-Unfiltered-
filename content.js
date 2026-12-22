@@ -848,7 +848,104 @@ const stories = [
           }
         ]
       }
-    ]
+    ],
+    "liveNews": {
+      "enabled": true,
+      "items": [
+        {
+          "category": "ECONOMY",
+          "date": "22 December 2026",
+          "ticker": "2027 minimum wage: ₺36,521",
+          "title": "Türkiye sets 2027 net minimum wage at ₺36,521",
+          "article": [
+            "Türkiye Today reported on December 22 that the monthly net minimum wage for 2027 has been set at 36,521 Turkish lira, an increase of about 30.1 percent over 2026.",
+            "The Minimum Wage Determination Commission began its negotiations on December 9. Before the decision, Labour Minister Vedat Işıkhan met representatives of the Türk-İş and Hak-İş labour confederations on December 21 to discuss their proposals.",
+            "The ministry had previously stated that the negotiations would consider workers’ purchasing power alongside employers’ ability to maintain production and registered employment. The 2026 net minimum wage was approximately 28,075 lira."
+          ],
+          "sources": [
+            {
+              "title": "Türkiye Today",
+              "url": "https://www.turkiyetoday.com/business/turkiye-sets-2027-net-minimum-wage-at-36521-lira-a-301-increase-over-2026-3235073"
+            },
+            {
+              "title": "Labour Ministry — negotiations",
+              "url": "https://www.csgb.gov.tr/haberler/bakan-isikhan-asgari-ucret-tespit-komisyonu-gorusmeleri-kapsaminda-turkis-ve-hakis-konfederasyonlarini-ziyaret-etti/"
+            }
+          ],
+          "draft": true
+        },
+        {
+          "category": "PUBLIC SAFETY",
+          "date": "22 December 2026",
+          "ticker": "Van hit by 5.7 and 5.4 earthquakes",
+          "title": "Schools close in Van after two strong earthquakes",
+          "article": [
+            "Two earthquakes struck Muradiye in eastern Türkiye on December 20 and 21, measuring 5.7 and 5.4 respectively. Five people were reported injured following the first tremor.",
+            "Authorities recorded 234 aftershocks following the first earthquake, according to reporting on December 21. The second major tremor was recorded at a depth of 13.73 kilometres, Anadolu Agency reported.",
+            "The district governor’s office suspended classes across Muradiye from December 22 through December 25 for safety reasons. Disaster management expert Bülent Özmen told Anadolu Agency that the second earthquake was a separate event rather than an aftershock. Both occurred along the Erciş Fault."
+          ],
+          "sources": [
+            {
+              "title": "Hürriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/earthquake-swarm-disrupts-schools-in-eastern-turkiyes-van-230875"
+            },
+            {
+              "title": "Anadolu Agency",
+              "url": "https://f.aa.com.tr/en/turkiye/magnitude-54-earthquake-strikes-eastern-turkiye/4166073"
+            },
+            {
+              "title": "Türkiye Today",
+              "url": "https://www.turkiyetoday.com/nation/turkiye-records-234-aftershocks-following-magnitude-57-van-earthquake-3234948"
+            },
+            {
+              "title": "Daily Sabah",
+              "url": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news"
+            }
+          ],
+          "draft": true
+        },
+        {
+          "category": "ECONOMY",
+          "date": "21 December 2026",
+          "ticker": "Company closures rise 15.9%",
+          "title": "2,875 companies closed in Türkiye in November",
+          "article": [
+            "Figures attributed to TOBB and reported by Institude show that 2,875 companies shut down in November 2026, up 15.9 percent from the same month last year. New registrations dropped 6.5 percent to 8,880.",
+            "Across the first eleven months of 2026, closures totalled 25,960, marginally below the corresponding 2025 figure. During that period, 103,256 new companies were registered, up 2.2 percent.",
+            "Liquidation proceedings involved 29,005 companies over the eleven months, an annual increase of 6.7 percent. Liquidation is the process of winding up a company’s affairs and is reported separately from completed closures."
+          ],
+          "sources": [
+            {
+              "title": "Institude — weekly bulletin",
+              "url": "https://www.institude.org/news-bulletins/weekly-news-bulletin-on-turkey-december-21-2026"
+            }
+          ],
+          "draft": true
+        },
+        {
+          "category": "INVESTIGATION",
+          "date": "21 December 2026",
+          "ticker": "Over 18,000 tonnes of wheat missing",
+          "title": "Investigation launched over missing wheat valued at ₺340 million",
+          "article": [
+            "Authorities discovered shortages of state-owned wheat at two licensed warehouses in Muş and Van. Institude reported that the missing stock amounted to 18,365 tonnes, valued at around 340 million lira.",
+            "The Trade Ministry said foam blocks were allegedly used to disguise shortages during stock measurements. Two executives were arrested, and investigators suspect that grain was processed and sold to cover debts. The allegations remain under investigation.",
+            "Agriculture Minister İbrahim Yumaklı confirmed the incident during parliamentary budget discussions. He said financial losses had been compensated and that the government was considering stronger storage regulations. The judicial process remains ongoing."
+          ],
+          "sources": [
+            {
+              "title": "Institude — weekly bulletin",
+              "url": "https://www.institude.org/news-bulletins/weekly-news-bulletin-on-turkey-december-21-2026"
+            },
+            {
+              "title": "Hürriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/amp/turkiye-plans-tighter-grain-storage-rules-after-wheat-loss-230790"
+            }
+          ],
+          "draft": true
+        }
+      ]
+    }
   },
   {
     "id": "salary",
