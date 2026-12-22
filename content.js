@@ -872,7 +872,7 @@ const stories = [
               "url": "https://www.csgb.gov.tr/haberler/bakan-isikhan-asgari-ucret-tespit-komisyonu-gorusmeleri-kapsaminda-turkis-ve-hakis-konfederasyonlarini-ziyaret-etti/"
             }
           ],
-          "draft": true
+          "draft": false
         },
         {
           "category": "PUBLIC SAFETY",
@@ -902,7 +902,7 @@ const stories = [
               "url": "https://www.dailysabah.com/turkiye/57-magnitude-earthquake-hits-eastern-turkiye-injuring-5-people/news"
             }
           ],
-          "draft": true
+          "draft": false
         },
         {
           "category": "ECONOMY",
@@ -920,7 +920,7 @@ const stories = [
               "url": "https://www.institude.org/news-bulletins/weekly-news-bulletin-on-turkey-december-21-2026"
             }
           ],
-          "draft": true
+          "draft": false
         },
         {
           "category": "INVESTIGATION",
@@ -942,7 +942,7 @@ const stories = [
               "url": "https://www.hurriyetdailynews.com/amp/turkiye-plans-tighter-grain-storage-rules-after-wheat-loss-230790"
             }
           ],
-          "draft": true
+          "draft": false
         }
       ]
     }
