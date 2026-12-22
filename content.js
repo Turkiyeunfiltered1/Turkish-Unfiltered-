@@ -1957,9 +1957,9 @@ const stories = [
       }
     ],
     "wageTracker": {
-      "amount": "28075.50",
-      "date": "2026-12-18",
-      "status": "The current 2026 net minimum wage is ₺28,075.50. The third meeting is expected next week. The 2027 wage has not yet been announced.\n",
+      "amount": "₺36,521",
+      "date": "2026-12-22",
+      "status": "## Türkiye’s 2027 Minimum Wage: What It Means for Workers\n\n**22 December 2026 | Economic Update**\n\nTürkiye’s new minimum wage for 2027 is a major concern for millions of workers struggling with rising living costs.\n\nWhile a salary increase may provide some financial relief, rising rent, food, transportation and electricity costs remain serious challenges.\n\nThe main question is whether the new minimum wage will genuinely improve workers’ purchasing power or whether inflation will quickly reduce its value.\n\nFor millions of employees, the issue is no longer simply how much they earn, but how much they can afford.",
       "url": "- Official source URL: https://www.trthaber.com/haber/gundem/asgari-ucret-ucuncu-toplantisi-haftaya-yapilacak-966747.html"
     }
   },
