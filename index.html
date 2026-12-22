@@ -448,16 +448,23 @@ header>nav>a svg{box-sizing:content-box!important;width:21px!important;height:21
 @media(max-width:700px){#uf-breaking .uf-breaking-label{padding:8px;font-size:9px}#uf-breaking{font-size:11px}}
 @media(prefers-reduced-motion:reduce){#uf-breaking .uf-breaking-track,#uf-breaking .uf-breaking-dot{animation:none}#uf-breaking .uf-breaking-window{overflow-x:auto}#uf-breaking .uf-breaking-pause{display:none}}
 </style>
+<style id="uf-news-dialog-style">
+#uf-news-dialog{width:min(740px,calc(100% - 24px));max-height:88dvh;overflow:auto;padding:clamp(20px,5vw,40px);border:0;border-top:4px solid #b51e25;background:#fff;color:#171717;text-align:left;box-shadow:0 12px 60px #0005}#uf-news-dialog::backdrop{background:#0009}body.dark-mode #uf-news-dialog{background:#171717;color:#eee}#uf-news-dialog .uf-news-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #8887;padding-bottom:12px;margin-bottom:20px;font:bold 11px Arial;letter-spacing:1px}#uf-news-dialog .uf-news-top span{color:#b51e25}body.dark-mode #uf-news-dialog .uf-news-top span{color:#ff8589}#uf-news-dialog h2{font: bold clamp(26px,5vw,42px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:12px 0}#uf-news-dialog p{font:17px/1.7 Georgia,serif}#uf-news-dialog .uf-news-meta{font:11px Arial;letter-spacing:1px;opacity:.8}#uf-news-dialog .uf-news-sources{border-top:1px solid #8887;padding-top:16px;margin-top:24px;font:13px/1.7 Arial}#uf-news-dialog .uf-news-sources a{display:block;text-decoration:underline;margin:8px 0}#uf-news-dialog button{background:transparent;color:inherit;border:1px solid #8887;padding:8px 12px;letter-spacing:0}#uf-news-dialog .uf-news-back{width:100%;margin-top:20px}
+</style>
 <script id="uf-breaking-script">
 (()=>{
- const header=document.querySelector('body > header');
- if(!header||document.getElementById('uf-breaking'))return;
- const banner=document.createElement('div');banner.id='uf-breaking';banner.setAttribute('role','region');banner.setAttribute('aria-label','Breaking news');
- const headline="2027 MINIMUM WAGE — Latest developments in Türkiye • 22 December 2026 •";
- banner.innerHTML='<span class="uf-breaking-label"><span class="uf-breaking-dot" aria-hidden="true">●</span> BREAKING NEWS</span><div class="uf-breaking-window"><div class="uf-breaking-track"><a href="#salary"></a><a href="#salary" aria-hidden="true" tabindex="-1"></a></div></div><button type="button" class="uf-breaking-pause" aria-label="Pause breaking news" aria-pressed="false">Ⅱ</button>';
- banner.querySelectorAll('a').forEach(a=>a.textContent=headline);
- const pause=banner.querySelector('button');pause.onclick=()=>{const paused=banner.classList.toggle('uf-breaking-paused');pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?'Resume breaking news':'Pause breaking news');};
- const nav=header.querySelector(':scope > nav');if(nav)nav.after(banner);else header.prepend(banner);
+const config=typeof stories!=='undefined'?stories[0]?.liveNews:null;
+const news=config?.enabled&&Array.isArray(config.items)?config.items.filter(n=>!n.draft&&n.title&&n.ticker).map(n=>[n.category,n.date,n.ticker,n.title,n.article||[],(n.sources||[]).filter(s=>/^https?:\/\//i.test(s.url)).map(s=>[s.title,s.url])]):[];
+if(!news.length)return;
+const header=document.querySelector('body > header');if(!header||document.getElementById('uf-breaking'))return;
+const banner=document.createElement('div');banner.id='uf-breaking';banner.setAttribute('role','region');banner.setAttribute('aria-label','Live news');
+banner.innerHTML='<span class="uf-breaking-label"><span class="uf-breaking-dot" aria-hidden="true">●</span> LIVE NEWS</span><div class="uf-breaking-window"><div class="uf-breaking-track"></div></div><button type="button" class="uf-breaking-pause" aria-label="Pause news" aria-pressed="false">Ⅱ</button>';
+const track=banner.querySelector('.uf-breaking-track');track.style.animationDuration='40s';
+const dialog=document.createElement('dialog');dialog.id='uf-news-dialog';dialog.setAttribute('aria-labelledby','uf-news-title');document.body.append(dialog);
+let trigger=null;function openNews(i,a){trigger=a;const n=news[i];dialog.replaceChildren();const el=(tag,text,cls,parent=dialog)=>{const x=document.createElement(tag);x.textContent=text;if(cls)x.className=cls;parent.append(x);return x;};const top=el('div','','uf-news-top');el('span','● UNFILTERED / NEWS DESK','',top);const close=el('button','×','',top);close.setAttribute('aria-label','Close article');close.onclick=()=>dialog.close();el('div',n[0]+' · '+n[1],'uf-news-meta');el('h2',n[3]).id='uf-news-title';el('div','UNFILTERED News Desk · Compiled from published reporting','uf-news-meta');n[4].forEach(p=>el('p',p));const sources=el('div','','uf-news-sources');el('strong','SOURCES','',sources);n[5].forEach(s=>{const link=el('a',s[0]+' ↗','',sources);link.href=s[1];link.target='_blank';link.rel='noopener noreferrer';});el('button','← Return to UNFILTERED','uf-news-back').onclick=()=>dialog.close();dialog.showModal();dialog.scrollTop=0;track.style.animationPlayState='paused';}
+for(let copy=0;copy<2;copy++)news.forEach((n,i)=>{const a=document.createElement('a');a.href='#';a.textContent=n[2]+'  •';if(copy){a.tabIndex=-1;a.setAttribute('aria-hidden','true');}a.onclick=e=>{e.preventDefault();openNews(i,a);};track.append(a);});
+dialog.addEventListener('close',()=>{track.style.animationPlayState='';trigger?.focus({preventScroll:true});});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+const pause=banner.querySelector('button');pause.onclick=()=>{const paused=banner.classList.toggle('uf-breaking-paused');pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?'Resume news':'Pause news');};const nav=header.querySelector(':scope > nav');if(nav)nav.after(banner);else header.prepend(banner);
 })();
 </script>
 <!-- End UNFILTERED breaking news -->
