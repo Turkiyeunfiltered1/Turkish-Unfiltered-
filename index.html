@@ -431,4 +431,34 @@ header>nav>a svg{box-sizing:content-box!important;width:21px!important;height:21
 }
 @keyframes ufStudioFloat{50%{transform:translateY(-4px)}}
 @media(max-width:700px) and (prefers-reduced-motion:reduce){#app .uf105-card .uf105-art,#app .uf104-toolnav button.uf105-card:before,#app .uf107-orbit,header>nav>a svg{animation:none!important}}
-</style></body></html>
+</style>
+<!-- UNFILTERED breaking news: remove this block to disable -->
+<style id="uf-breaking-style">
+#uf-breaking{display:flex;align-items:stretch;min-height:36px;margin:10px 0 12px;background:#b51d30;color:#fff;font:600 12px/1.4 Arial,sans-serif;text-align:left;overflow:hidden}
+#uf-breaking .uf-breaking-label{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#890f20;white-space:nowrap;flex:none;font-size:10px;letter-spacing:.6px}
+#uf-breaking .uf-breaking-dot{animation:ufBreakingPulse 1.5s ease-in-out infinite}
+#uf-breaking .uf-breaking-window{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center}
+#uf-breaking .uf-breaking-track{display:flex;width:max-content;flex:none;animation:ufBreakingScroll 22s linear infinite}
+#uf-breaking .uf-breaking-track a{color:#fff;padding:8px 24px;white-space:nowrap;text-decoration:none}
+#uf-breaking .uf-breaking-track a:hover{text-decoration:underline}
+#uf-breaking:hover .uf-breaking-track,#uf-breaking:focus-within .uf-breaking-track,#uf-breaking.uf-breaking-paused .uf-breaking-track{animation-play-state:paused}
+#uf-breaking .uf-breaking-pause{background:transparent;color:white;border:0;border-left:1px solid #ffffff55;padding:0 10px;font:14px Arial;letter-spacing:0;cursor:pointer}
+@keyframes ufBreakingPulse{50%{opacity:.35}}
+@keyframes ufBreakingScroll{to{transform:translateX(-50%)}}
+@media(max-width:700px){#uf-breaking .uf-breaking-label{padding:8px;font-size:9px}#uf-breaking{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#uf-breaking .uf-breaking-track,#uf-breaking .uf-breaking-dot{animation:none}#uf-breaking .uf-breaking-window{overflow-x:auto}#uf-breaking .uf-breaking-pause{display:none}}
+</style>
+<script id="uf-breaking-script">
+(()=>{
+ const header=document.querySelector('body > header');
+ if(!header||document.getElementById('uf-breaking'))return;
+ const banner=document.createElement('div');banner.id='uf-breaking';banner.setAttribute('role','region');banner.setAttribute('aria-label','Breaking news');
+ const headline="2027 MINIMUM WAGE — Latest developments in Türkiye • 22 December 2026 •";
+ banner.innerHTML='<span class="uf-breaking-label"><span class="uf-breaking-dot" aria-hidden="true">●</span> BREAKING NEWS</span><div class="uf-breaking-window"><div class="uf-breaking-track"><a href="#salary"></a><a href="#salary" aria-hidden="true" tabindex="-1"></a></div></div><button type="button" class="uf-breaking-pause" aria-label="Pause breaking news" aria-pressed="false">Ⅱ</button>';
+ banner.querySelectorAll('a').forEach(a=>a.textContent=headline);
+ const pause=banner.querySelector('button');pause.onclick=()=>{const paused=banner.classList.toggle('uf-breaking-paused');pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?'Resume breaking news':'Pause breaking news');};
+ const nav=header.querySelector(':scope > nav');if(nav)nav.after(banner);else header.prepend(banner);
+})();
+</script>
+<!-- End UNFILTERED breaking news -->
+</body></html>
